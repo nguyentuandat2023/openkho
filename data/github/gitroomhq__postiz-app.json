@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-11-28T10:25:59.429Z",
+ "fetched_at": "2026-11-28T18:58:46.378Z",
  "meta": {
   "name": "postiz-app",
   "owner": "gitroomhq",
@@ -19,6 +19,10 @@
   "language": "TypeScript",
   "languages": null,
   "topics": [
+   "agents",
+   "ai-agents",
+   "cli",
+   "mcp",
    "nextjs",
    "open-source",
    "open-source-social-media-scheduling-tool",
@@ -34,14 +38,14 @@
    "spdx": "AGPL-3.0",
    "name": "GNU Affero General Public License v3.0"
   },
-  "stars": 42570,
-  "forks": 8155,
+  "stars": 42588,
+  "forks": 8163,
   "watchers": 152,
-  "open_issues": 203,
+  "open_issues": 207,
   "open_prs": null,
   "created_at": "2023-07-08T17:24:22Z",
   "pushed_at": "2026-11-27T11:01:45Z",
-  "updated_at": "2026-11-28T10:18:37Z",
+  "updated_at": "2026-11-28T18:52:37Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -84,7 +88,7 @@
   "headings": 10,
   "processor": 4,
   "fetched_at": "2026-11-17T11:56:20.416Z",
-  "checked_at": "2026-11-28T10:29:49.748Z"
+  "checked_at": "2026-11-28T19:02:53.805Z"
  },
  "contributors": {
   "count": 75,
@@ -92,5 +96,5 @@
   "anon": true,
   "fetched_at": "2026-11-23T09:06:33.762Z"
  },
- "details_checked_at": "2026-11-28T10:29:49.748Z"
+ "details_checked_at": "2026-11-28T19:02:53.805Z"
 }
