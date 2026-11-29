@@ -1,13 +1,12 @@
 {
- "computed_at": "2026-11-29T00:37:10.189Z",
+ "computed_at": "2026-11-29T08:54:13.401Z",
  "curated_missing_github_id": [],
- "missing_contributors": 2374,
+ "missing_contributors": 2373,
  "stale_over_48h": [
   "horizon-rust/horizon",
   "RustXNG/RustXNG",
   "bipro45/actual-multi-display-configurator",
   "abdulmannanmalik13-wq/adobe-substance-3d-studio",
-  "AbhiKamane/ai-app-builder-open",
   "hembramneeraj3-create/aida-64-extreme",
   "thiagoaureliomartins-programador/chief-architect-premier",
   "angelonyn/chimera-desktop-suite",
@@ -202,7 +201,8 @@
   "tomivanovops00n9/civilization-vii-ui-quick-deal-detailed-portable-x64",
   "artem-petrovlab04i2/counter-strike-2-inventory-skin-knife-glove-portable-x64",
   "anton-g-dev2099m4/escape-from-tarkov-spt-aki-10-profile-portable-x64",
-  "anton-ivanov-97x5/call-of-duty-black-ops-6-warzone-camo-blueprint-operator-l"
+  "anton-ivanov-97x5/call-of-duty-black-ops-6-warzone-camo-blueprint-operator-l",
+  "danx1905k8/war-thunder-realistic-tank-outline-thermal-portable-x64"
  ],
  "low_quality_coverage": 1,
  "insufficient_trending": 0,
@@ -244,11 +244,6 @@
   },
   {
    "id": "abdulmannanmalik13-wq/adobe-substance-3d-studio",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "AbhiKamane/ai-app-builder-open",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1618,6 +1613,11 @@
    "status": "not_found"
   },
   {
+   "id": "gigarectorpulse/Universal-Gaming-Hub",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "lenguyenkhang816792-arch/gta-6-pc-emulator",
    "origin": "radar",
    "status": "not_found"
@@ -1634,6 +1634,11 @@
   },
   {
    "id": "rowanbyte3329/stardew-valley-mod-manager",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "Indigo-0167/universal-game-mod-manager",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1658,12 +1663,42 @@
    "status": "not_found"
   },
   {
+   "id": "zm0kiemedia/Neptune_VI",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "Belobug/VIctory-Belobug-AMD",
    "origin": "radar",
    "status": "not_found"
   },
   {
    "id": "avatarmanz/VIctory-7900XTX",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "Pixel679-cmyk/windows-titlebar-blur-customizer",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "lindawu10389/stable-cascade-stage-a-pro-patcher-installer",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "ryu61903/rpcs3-pro-patcher-installer",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "Ruiz481/totk-optimizer-nx-pro-patcher-installer",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "sergeijang/windows-11-activator",
    "origin": "radar",
    "status": "not_found"
   }
@@ -1760,21 +1795,27 @@
  ],
  "anomalies": [
   {
+   "id": "supabase/supabase",
+   "reasons": [
+    "+345 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
    "id": "ChromeDevTools/chrome-devtools-mcp",
    "reasons": [
-    "+1.037 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.006 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Stirling-Tools/Stirling-PDF",
    "reasons": [
-    "+494 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+486 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "shadcn-ui/ui",
    "reasons": [
-    "+651 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+648 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1810,7 +1851,7 @@
   {
    "id": "ifixai-ai/iFixAi",
    "reasons": [
-    "+1.045 sao nhưng chỉ +2 fork trong cùng kỳ"
+    "+982 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
@@ -1864,7 +1905,7 @@
   {
    "id": "byted-technologies/.github",
    "reasons": [
-    "repo mới với 3.979 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 3.978 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -2026,7 +2067,7 @@
   {
    "id": "Gosu-x/multimodal-threat-dataset",
    "reasons": [
-    "+499 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+500 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2050,7 +2091,7 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+589 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+590 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2278,13 +2319,7 @@
   {
    "id": "peak85-sketch/stardew-valley-mod-manager",
    "reasons": [
-    "+530 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "Indigo-0167/universal-game-mod-manager",
-   "reasons": [
-    "+1.373 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "repo mới với 1.411 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -2308,19 +2343,13 @@
   {
    "id": "umbradev315/ffmpeg-video-audio-converter",
    "reasons": [
-    "+392 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "repo mới với 1.328 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "Umbra9179/clipboard-history-manager-windows",
    "reasons": [
     "repo mới với 1.274 sao nhưng gần như không có fork (1) và chưa có issue nào"
-   ]
-  },
-  {
-   "id": "Pixel679-cmyk/windows-titlebar-blur-customizer",
-   "reasons": [
-    "repo mới với 1.510 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
@@ -2332,85 +2361,85 @@
   {
    "id": "quartzdev666/windows-pdf-editor",
    "reasons": [
-    "+1.277 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+753 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Ash793318/windows-hardware-monitor",
    "reasons": [
-    "+616 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 1.150 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Loris-593/notebook-fan-control-windows",
    "reasons": [
-    "+766 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 1.285 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "flint63-code/gitdesk-windows",
    "reasons": [
-    "+889 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+354 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "hollow-445/windows-keyboard-manager",
    "reasons": [
-    "+1.148 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+625 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Red2076-arch/waifu2x-image-upscaler-windows",
    "reasons": [
-    "+566 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 1.116 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Riven-639/windows-dwm-blur-glass-customizer",
    "reasons": [
-    "+708 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 1.239 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "riveran0226/windows-explorer-blur-mica",
    "reasons": [
-    "+1.019 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+497 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Leaf82770/windows-mica-backdrop-customizer",
    "reasons": [
-    "+1.305 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+787 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "mist-8659/windows-mouse-keyboard-sharing-kvm",
    "reasons": [
-    "+1.020 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+495 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Codelab781/windows-clipboard-sync-manager",
    "reasons": [
-    "+1.232 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+709 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "leaf7684/windows-modern-media-player",
    "reasons": [
-    "+586 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 1.136 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Quill400/windows-image-viewer",
    "reasons": [
-    "+1.120 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+587 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "nocta1554/windows-video-downloader-gui",
    "reasons": [
-    "+788 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "repo mới với 1.323 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   }
  ],
