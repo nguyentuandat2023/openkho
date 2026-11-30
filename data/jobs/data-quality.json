@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-11-30T00:18:14.961Z",
+ "computed_at": "2026-11-30T08:23:29.590Z",
  "curated_missing_github_id": [],
  "missing_contributors": 2366,
  "stale_over_48h": [
@@ -12,7 +12,6 @@
   "ayanprob/coreldraw-desktop-installer",
   "tss878/grand-six",
   "ebtsamalhakmy-sketch/desktop-backup-suite",
-  "Vesuvio1/GTA-VI",
   "farhodzodatojiddin5-cpu/exitlag-optimizer",
   "abhijot11/fabfilter-total",
   "Paulinho182/hitfilm-desktop-installer",
@@ -50,6 +49,8 @@
   "briskember13/adobe-acrobat-pdf-desktop",
   "brisk-thrush-husky/malware-defender-desktop",
   "zgraham1981/Stablecoin-Payment-Gateway",
+  "Chairul30/binance-trading-bot",
+  "Wilfriedbkt/interview-copilot-edtech-app",
   "gylive/google-ultra",
   "hasan6969macho-bit/vectorbt-avoria-analysis",
   "bothaggsigym1988/frameglide",
@@ -201,8 +202,7 @@
   "max-clarkdev2097g3/arc-raiders-weapon-recoil-spread-compensation-portable-x64",
   "danielrops99q3/deadlock-minimap-cooldown-jungle-timer-portable-x64",
   "dave-wilsoncode1999d3/elden-ring-nightreign-standalone-trainer-relic-murk-portab",
-  "benhhq1993s5/dune-awakening-external-player-ornithopter-radar-portable",
-  "kyle-moore-code2001v1/marvel-rivals-hitscan-projectile-smoothing-assistant-porta"
+  "benhhq1993s5/dune-awakening-external-player-ornithopter-radar-portable"
  ],
  "low_quality_coverage": 1,
  "insufficient_trending": 0,
@@ -264,11 +264,6 @@
   },
   {
    "id": "ebtsamalhakmy-sketch/desktop-backup-suite",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Vesuvio1/GTA-VI",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1730,6 +1725,10 @@
  ],
  "renamed": [
   {
+   "from": "ace-step/ACE-Step-1.5",
+   "to": "ACE-Music/ACE-Step-1.5"
+  },
+  {
    "from": "Vialibrex/FlClash",
    "to": "concord-net/FlClash"
   },
@@ -1756,10 +1755,6 @@
   {
    "from": "YoKONCy/TriviumDB",
    "to": "Astrmira/TriviumDB"
-  },
-  {
-   "from": "Michaelliv/runline",
-   "to": "shift-labs-ai/codemode"
   },
   {
    "from": "kgoedecke/doop",
@@ -1798,10 +1793,6 @@
    "to": "tss878/grand-six"
   },
   {
-   "from": "Vesuvio1/display-fusion",
-   "to": "Vesuvio1/GTA-VI"
-  },
-  {
    "from": "huami-dev/GestaltX",
    "to": "huami1314/GestaltX"
   },
@@ -1824,6 +1815,10 @@
   {
    "from": "ubiquitarianism/leonida",
    "to": "ProjectLeonida/mandy"
+  },
+  {
+   "from": "viante-ai/face-recognition-sdk",
+   "to": "viante-ai/face-recognition"
   }
  ],
  "anomalies": [
@@ -1836,19 +1831,25 @@
   {
    "id": "Stirling-Tools/Stirling-PDF",
    "reasons": [
-    "+461 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+469 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "shadcn-ui/ui",
    "reasons": [
-    "+666 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+672 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "junegunn/fzf",
+   "reasons": [
+    "+313 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "BurntSushi/ripgrep",
    "reasons": [
-    "+380 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+373 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1878,7 +1879,7 @@
   {
    "id": "ifixai-ai/iFixAi",
    "reasons": [
-    "+793 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+756 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1932,7 +1933,7 @@
   {
    "id": "byted-technologies/.github",
    "reasons": [
-    "repo mới với 3.976 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 3.974 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -2068,6 +2069,12 @@
    ]
   },
   {
+   "id": "ersinkoc/phonebox",
+   "reasons": [
+    "rất ít người đóng góp (19) so với tốc độ tăng sao"
+   ]
+  },
+  {
    "id": "huami1314/GestaltX",
    "reasons": [
     "rất ít người đóng góp (17) so với tốc độ tăng sao"
@@ -2094,7 +2101,7 @@
   {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+439 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+442 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2106,7 +2113,7 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+592 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+593 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2202,49 +2209,49 @@
   {
    "id": "olive527/steam-library-manager-windows",
    "reasons": [
-    "repo mới với 1.076 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.170 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Basil0879/steam-game-idler",
    "reasons": [
-    "+1.284 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.365 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
    "id": "peak85-sketch/stardew-valley-mod-manager",
    "reasons": [
-    "repo mới với 1.462 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.529 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "solv4626/steam-achievement-manager-windows",
    "reasons": [
-    "repo mới với 1.278 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 1.347 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "kai415-debug/ffmpeg-video-audio-converter",
    "reasons": [
-    "repo mới với 1.189 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.266 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Nebula4207/av1-video-encoder-gui",
    "reasons": [
-    "repo mới với 1.162 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 1.241 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "umbradev315/ffmpeg-video-audio-converter",
    "reasons": [
-    "repo mới với 1.374 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 1.446 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "Umbra9179/clipboard-history-manager-windows",
    "reasons": [
-    "repo mới với 1.318 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 1.400 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
@@ -2256,85 +2263,283 @@
   {
    "id": "quartzdev666/windows-pdf-editor",
    "reasons": [
-    "repo mới với 1.803 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.843 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "Ash793318/windows-hardware-monitor",
    "reasons": [
-    "repo mới với 1.210 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.290 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Loris-593/notebook-fan-control-windows",
    "reasons": [
-    "repo mới với 1.327 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.400 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "flint63-code/gitdesk-windows",
    "reasons": [
-    "+1.473 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+1.524 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
    "id": "hollow-445/windows-keyboard-manager",
    "reasons": [
-    "repo mới với 1.701 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.747 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Red2076-arch/waifu2x-image-upscaler-windows",
    "reasons": [
-    "repo mới với 1.168 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.271 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "Riven-639/windows-dwm-blur-glass-customizer",
    "reasons": [
-    "repo mới với 1.287 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.369 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "riveran0226/windows-explorer-blur-mica",
    "reasons": [
-    "+1.606 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+1.657 sao nhưng chỉ +2 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Leaf82770/windows-mica-backdrop-customizer",
    "reasons": [
-    "repo mới với 1.836 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.890 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "mist-8659/windows-mouse-keyboard-sharing-kvm",
    "reasons": [
-    "+1.593 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+1.646 sao nhưng chỉ +2 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Codelab781/windows-clipboard-sync-manager",
    "reasons": [
-    "repo mới với 1.766 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.821 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "leaf7684/windows-modern-media-player",
    "reasons": [
-    "repo mới với 1.199 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.291 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Quill400/windows-image-viewer",
    "reasons": [
-    "repo mới với 1.653 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 1.718 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "nocta1554/windows-video-downloader-gui",
    "reasons": [
-    "repo mới với 1.362 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 1.424 sao nhưng gần như không có fork (2) và chưa có issue nào"
+   ]
+  },
+  {
+   "id": "Graysons504/liveportrait-webui",
+   "reasons": [
+    "+617 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "cirquegilding2943/dont-splash-script-hub",
+   "reasons": [
+    "+445 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "lichencove/depth-incremental-script",
+   "reasons": [
+    "+423 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "PabloGriffin226/mini-war-script-hub",
+   "reasons": [
+    "+409 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "fuseairflow57/codex-executor",
+   "reasons": [
+    "+469 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "lenagoddard18/qbittorrent-pro",
+   "reasons": [
+    "+418 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "statorwander4815/reaper-daw",
+   "reasons": [
+    "+670 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "chunkbuffer/gemma-3-local-ai-win64",
+   "reasons": [
+    "+747 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "gateway2385/7-zip-pro",
+   "reasons": [
+    "+413 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "RogelioVillanueva93/obsidian-utility",
+   "reasons": [
+    "+439 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "sparktart87/localsend-pro",
+   "reasons": [
+    "+684 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "forth288/code-blocks-session-manager",
+   "reasons": [
+    "+427 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "hedgerowriverbed/rustdesk-pro",
+   "reasons": [
+    "+446 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "enameldrift/gpt-fdisk-setup",
+   "reasons": [
+    "+429 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "lupes37511/pkg-config-lite-setup",
+   "reasons": [
+    "+417 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "vellumkilnwork9432/net-snmp-portable",
+   "reasons": [
+    "+435 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "elderrampart/automatic1111-local-ai",
+   "reasons": [
+    "+409 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "mays69426/oobabooga-webui",
+   "reasons": [
+    "+625 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "catherinehosseini/trellis-3d-cuda",
+   "reasons": [
+    "+509 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "syscall879/nsp-box-emulator-x64",
+   "reasons": [
+    "+764 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "Mata60/jupiter-trading-bot",
+   "reasons": [
+    "+565 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "douglas3554/uniswap-v4-mev-bot",
+   "reasons": [
+    "+698 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "sienna247/binance-trading-bot-sniper",
+   "reasons": [
+    "+460 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "marblekilnwork/metamask-sniper-bot",
+   "reasons": [
+    "+445 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "egretprairie62787/solana-bot-cli",
+   "reasons": [
+    "+711 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "rickhayashi296/codex-executor-luau",
+   "reasons": [
+    "+617 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "merlindrawbridge/ability-wars-script-hub",
+   "reasons": [
+    "+409 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "AttilaHuff/roblox-executor-x64",
+   "reasons": [
+    "+774 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "owl663/minecraft-overlay-x64",
+   "reasons": [
+    "+547 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "gatehouse10/elite-dangerous-overlay-x64",
+   "reasons": [
+    "+635 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "tantivyassembly/american-truck-simulator-companion-x64",
+   "reasons": [
+    "+679 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "kendrick4327/do-not-stop-script-x64",
+   "reasons": [
+    "+479 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "oatraven/pro-tools-audio-x64",
+   "reasons": [
+    "+788 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   }
  ],
@@ -2623,6 +2828,37 @@
     "rockford007/xyplorer-file-manager",
     "praseesh369/youtube-ai-video-editing-system",
     "aathreynair22-bit/wifi-password-tester"
+   ]
+  },
+  {
+   "cluster": "campaign-2026-11-30-409",
+   "reason": "Một trong 14 repo khác tên do 14 tài khoản tạo gần như cùng lúc, cùng khoảng 409–446 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "repos": [
+    "cirquegilding2943/dont-splash-script-hub",
+    "lichencove/depth-incremental-script",
+    "PabloGriffin226/mini-war-script-hub",
+    "lenagoddard18/qbittorrent-pro",
+    "gateway2385/7-zip-pro",
+    "RogelioVillanueva93/obsidian-utility",
+    "forth288/code-blocks-session-manager",
+    "hedgerowriverbed/rustdesk-pro",
+    "enameldrift/gpt-fdisk-setup",
+    "lupes37511/pkg-config-lite-setup",
+    "vellumkilnwork9432/net-snmp-portable",
+    "elderrampart/automatic1111-local-ai",
+    "marblekilnwork/metamask-sniper-bot",
+    "merlindrawbridge/ability-wars-script-hub"
+   ]
+  },
+  {
+   "cluster": "campaign-2026-11-30-670",
+   "reason": "Một trong 5 repo khác tên do 5 tài khoản tạo gần như cùng lúc, cùng khoảng 670–711 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "repos": [
+    "statorwander4815/reaper-daw",
+    "sparktart87/localsend-pro",
+    "douglas3554/uniswap-v4-mev-bot",
+    "egretprairie62787/solana-bot-cli",
+    "tantivyassembly/american-truck-simulator-companion-x64"
    ]
   }
  ]
