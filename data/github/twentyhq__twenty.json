@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-11-30T08:18:25.439Z",
+ "fetched_at": "2026-11-30T21:34:25.377Z",
  "meta": {
   "name": "twenty",
   "owner": "twentyhq",
@@ -41,14 +41,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 61680,
-  "forks": 10236,
+  "stars": 61713,
+  "forks": 10248,
   "watchers": 238,
-  "open_issues": 147,
+  "open_issues": 177,
   "open_prs": null,
   "created_at": "2022-12-01T13:04:40Z",
-  "pushed_at": "2026-11-30T08:14:52Z",
-  "updated_at": "2026-11-30T08:15:31Z",
+  "pushed_at": "2026-11-30T21:26:43Z",
+  "updated_at": "2026-11-30T21:28:56Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -57,30 +57,30 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 3410111,
+  "size_kb": 3473388,
   "og_image": "https://opengraph.githubassets.com/1/twentyhq/twenty",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 12071,
+  "length": 11891,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
   "sections": {
    "install": {
     "title": "Installation",
-    "html": "<h5><img src=\"https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-website/public/images/readme/globe-icon.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"14\" height=\"14\" /> Cloud</h5>\n<p>The fastest way to get started. Sign up at <a href=\"https://twenty.com\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">twenty.com</a> and spin up a workspace in under a minute, with no infrastructure to manage and always up to date.</p>\n<h5><img src=\"https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-website/public/images/readme/book-icon.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"14\" height=\"14\" /> Build an app</h5>\n<p>Scaffold a new app with the Twenty CLI:</p>\n<pre><code class=\"language-bash\">npm install -g twenty\ntwenty app init my-app\ncd my-app\nyarn install\n</code></pre>\n<p>Define objects, fields, and views as code:</p>\n<pre><code class=\"language-ts\">import { defineObject, FieldType } from 'twenty-sdk/define';\n\nexport default defineObject({\n  nameSingular: 'deal',\n  namePlural: 'deals',\n  labelSingular: 'Deal',\n  labelPlural: 'Deals',\n  fields: [\n    { name: 'name', label: 'Name', type: FieldType.TEXT },\n    { name: 'amount', label: 'Amount', type: FieldType.CURRENCY },\n    { name: 'closeDate', label: 'Close Date', type: FieldType.DATE_TIME },\n  ],\n});\n</code></pre>\n<p>Then ship it to your workspace:</p>\n<pre><code class=\"language-bash\">twenty auth login --url https://your-workspace.twenty.com\ntwenty app publish --private\n</code></pre>\n<p>See the <a href=\"https://docs.twenty.com/developers/extend/apps/getting-started\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">app development guide</a> for objects, views, agents, and logic functions.</p>\n<p>Building with a coding agent? Install the official <a href=\"https://github.com/twentyhq/twenty/blob/main/packages/twenty-agent-skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Twenty app skills</a>, which work in Claude Code, Codex, Cursor, Pi, and any other harness supported by the <code>skills</code> CLI:</p>\n<pre><code class=\"language-bash\">npx skills add https://github.com/twentyhq/twenty/tree/agent-skills --list\n</code></pre>\n<p>The <code>agent-skills</code> branch is created by the first successful publish from <code>main</code>. Until then, use the <a href=\"https://github.com/twentyhq/twenty/blob/main/packages/twenty-agent-skills#local-development\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">local build instructions</a>. <a href=\"https://github.com/twentyhq/twenty/blob/main/SKILLS.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>SKILLS.md</code></a> explains the other skill families in this repository and who they are for.</p>\n<h5><img src=\"https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-website/public/images/readme/rocket-icon.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"14\" height=\"14\" /> Self-hosting</h5>\n<p>Run Twenty on your own infrastructure with <a href=\"https://docs.twenty.com/developers/self-host/capabilities/docker-compose\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Docker Compose</a>, or contribute locally via the <a href=\"https://docs.twenty.com/developers/contribute/capabilities/local-setup\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">local setup guide</a>.</p>\n<br />\n<br />",
+    "html": "<h5><img src=\"https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-website/public/images/readme/globe-icon.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"14\" height=\"14\" /> Cloud</h5>\n<p>The fastest way to get started. Sign up at <a href=\"https://twenty.com\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">twenty.com</a> and spin up a workspace in under a minute, with no infrastructure to manage and always up to date.</p>\n<h5><img src=\"https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-website/public/images/readme/book-icon.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"14\" height=\"14\" /> Build an app</h5>\n<p>Scaffold a new app with the Twenty CLI:</p>\n<pre><code class=\"language-bash\">npm install -g twenty\ntwenty app init my-app\ncd my-app\nyarn install\n</code></pre>\n<p>Define objects, fields, and views as code:</p>\n<pre><code class=\"language-ts\">import { defineObject, FieldType } from 'twenty-sdk/define';\n\nexport default defineObject({\n  nameSingular: 'deal',\n  namePlural: 'deals',\n  labelSingular: 'Deal',\n  labelPlural: 'Deals',\n  fields: [\n    { name: 'name', label: 'Name', type: FieldType.TEXT },\n    { name: 'amount', label: 'Amount', type: FieldType.CURRENCY },\n    { name: 'closeDate', label: 'Close Date', type: FieldType.DATE_TIME },\n  ],\n});\n</code></pre>\n<p>Then ship it to your workspace:</p>\n<pre><code class=\"language-bash\">twenty auth login --url https://your-workspace.twenty.com\ntwenty app publish --private\n</code></pre>\n<p>See the <a href=\"https://docs.twenty.com/developers/extend/apps/getting-started\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">app development guide</a> for objects, views, agents, and logic functions.</p>\n<p>Building with a coding agent? Install the official <a href=\"https://github.com/twentyhq/twenty/blob/main/packages/twenty-agent-skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Twenty app skills</a>, which work in Claude Code, Codex, Cursor, Pi, and any other harness supported by the <code>skills</code> CLI:</p>\n<pre><code class=\"language-bash\">npx skills add https://github.com/twentyhq/twenty/tree/agent-skills --list\n</code></pre>\n<p><a href=\"https://github.com/twentyhq/twenty/blob/main/SKILLS.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>SKILLS.md</code></a> explains the other skill families in this repository and who they are for.</p>\n<h5><img src=\"https://raw.githubusercontent.com/twentyhq/twenty/main/packages/twenty-website/public/images/readme/rocket-icon.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\" width=\"14\" height=\"14\" /> Self-hosting</h5>\n<p>Run Twenty on your own infrastructure with <a href=\"https://docs.twenty.com/developers/self-host/capabilities/docker-compose\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Docker Compose</a>, or contribute locally via the <a href=\"https://docs.twenty.com/developers/contribute/capabilities/local-setup\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">local setup guide</a>.</p>\n<br />\n<br />",
     "truncated": false,
-    "chars": 2234
+    "chars": 2054
    },
    "usage": null,
    "features": null
   },
   "headings": 10,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:22.697Z",
-  "checked_at": "2026-11-30T08:21:48.389Z"
+  "fetched_at": "2026-11-30T21:38:01.174Z",
+  "checked_at": "2026-11-30T21:38:01.174Z"
  },
  "contributors": {
   "count": 807,
@@ -88,5 +88,5 @@
   "anon": true,
   "fetched_at": "2026-11-24T17:50:11.429Z"
  },
- "details_checked_at": "2026-11-30T08:21:48.389Z"
+ "details_checked_at": "2026-11-30T21:38:01.174Z"
 }

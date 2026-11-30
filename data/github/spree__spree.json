@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-11-30T08:19:37.807Z",
+ "fetched_at": "2026-11-30T21:35:45.478Z",
  "meta": {
   "name": "spree",
   "owner": "spree",
@@ -19,7 +19,9 @@
   "language": "Ruby",
   "languages": null,
   "topics": [
+   "ai-agents",
    "b2b-commerce",
+   "docker",
    "e-commerce",
    "ecommerce",
    "ecommerce-api",
@@ -29,24 +31,27 @@
    "headless-commerce",
    "headless-ecommerce",
    "marketplace",
+   "mcp-server",
    "multi-tenant",
    "multi-vendor",
    "multi-vendor-ecommerce",
    "open-source",
-   "spree-commerce"
+   "rest-api",
+   "spree-commerce",
+   "typescript"
   ],
   "license": {
    "spdx": "BSD-3-Clause",
    "name": "BSD 3-Clause \"New\" or \"Revised\" License"
   },
-  "stars": 15861,
-  "forks": 5323,
+  "stars": 15860,
+  "forks": 5324,
   "watchers": 78,
-  "open_issues": 235,
+  "open_issues": 232,
   "open_prs": null,
   "created_at": "2008-03-10T14:45:35Z",
-  "pushed_at": "2026-11-30T08:15:02Z",
-  "updated_at": "2026-11-30T01:54:12Z",
+  "pushed_at": "2026-11-30T21:05:45Z",
+  "updated_at": "2026-11-30T17:48:48Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -55,13 +60,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 381960,
+  "size_kb": 380760,
   "og_image": "https://opengraph.githubassets.com/1/spree/spree",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 17153,
+  "length": 16873,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
@@ -82,8 +87,8 @@
   },
   "headings": 15,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:25.667Z",
-  "checked_at": "2026-11-30T08:21:51.684Z"
+  "fetched_at": "2026-11-30T21:38:04.790Z",
+  "checked_at": "2026-11-30T21:38:04.790Z"
  },
  "contributors": {
   "count": 1251,
@@ -91,5 +96,5 @@
   "anon": true,
   "fetched_at": "2026-11-24T17:50:16.610Z"
  },
- "details_checked_at": "2026-11-30T08:21:51.684Z"
+ "details_checked_at": "2026-11-30T21:38:04.790Z"
 }

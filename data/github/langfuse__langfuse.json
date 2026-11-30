@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-11-30T08:20:30.154Z",
+ "fetched_at": "2026-11-30T21:36:37.441Z",
  "meta": {
   "name": "langfuse",
   "owner": "langfuse",
@@ -44,14 +44,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 37995,
-  "forks": 4346,
+  "stars": 38020,
+  "forks": 4351,
   "watchers": 111,
-  "open_issues": 1274,
+  "open_issues": 1252,
   "open_prs": null,
   "created_at": "2023-05-18T17:47:09Z",
-  "pushed_at": "2026-11-30T08:18:21Z",
-  "updated_at": "2026-11-30T08:13:27Z",
+  "pushed_at": "2026-11-30T20:27:28Z",
+  "updated_at": "2026-11-30T21:34:40Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,13 +60,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 299415,
+  "size_kb": 302341,
   "og_image": "https://opengraph.githubassets.com/1/langfuse/langfuse",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 58271,
+  "length": 58720,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
@@ -80,15 +80,15 @@
    "usage": null,
    "features": {
     "title": "Core Features",
-    "html": "<img src=\"https://github.com/user-attachments/assets/0fad3dee-f3ad-423c-9f0d-7ccd0f26cc2d\" alt=\"features\" loading=\"lazy\" decoding=\"async\" width=\"2400\" /><ul>\n<li><p><a href=\"https://langfuse.com/docs/observability/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AI Observability</a>: Instrument your app and start ingesting traces to Langfuse, thereby tracking LLM calls and other relevant logic in your app such as retrieval, embedding, or agent actions. Inspect and debug complex logs and user sessions. Built on OpenTelemetry. Try the interactive <a href=\"https://langfuse.com/docs/demo\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">demo</a> to see this in action.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/prompt-management/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Prompt Management</a> helps you centrally manage, version control, and collaboratively iterate on your prompts. Thanks to strong caching on server and client side, you can iterate on prompts without adding latency to your application. The <a href=\"https://langfuse.com/docs/prompt-management/features/playground\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LLM Playground</a> lets you test prompts and model configurations; when you see a bad result in tracing, you can jump straight to the playground to iterate on it.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/skill-management/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Skill Management</a> (beta) brings versioning and labels to agent skills: a <code>SKILL.md</code> with task instructions plus optional supporting files. Promote or roll back versions without changing application code, and link skill versions to the traces they produced.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/evaluation/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Evaluations</a> are key to the AI agent development workflow, and Langfuse adapts to your needs. It supports LLM-as-a-judge, code evaluators, user feedback collection, manual labeling, and custom evaluation pipelines via APIs/SDKs. Use <a href=\"https://langfuse.com/docs/evaluation/experiments/datasets\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Datasets and Experiments</a> to build test sets and benchmarks for pre-deployment testing and continuous improvement.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/gateway/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AI Gateway</a> (beta) gives your organization one endpoint for calls to your model providers. Keep provider credentials in one place, hand out per-user or service account gateway keys, approve models centrally, track AI spend per user, key, and model, and record every call as a Langfuse trace.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/metrics/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Metrics and Dashboards</a>: Track latency, cost, and quality across any dimension with <a href=\"https://langfuse.com/docs/metrics/features/custom-dashboards\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">custom dashboards</a>, the metrics API, and alerts.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/api-and-data-platform/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Comprehensive API</a>: Langfuse is frequently used to power bespoke AI engineering workflows while using the building blocks provided by Langfuse via the API. An OpenAPI spec, typed SDKs for Python and JS/TS, the <a href=\"https://langfuse.com/docs/api-and-data-platform/features/cli\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse CLI</a>, and the <a href=\"https://langfuse.com/docs/api-and-data-platform/features/agent-skill\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse Agent Skill</a> for coding agents are available.</p>\n</li>\n</ul>",
+    "html": "<img src=\"https://github.com/user-attachments/assets/0fad3dee-f3ad-423c-9f0d-7ccd0f26cc2d\" alt=\"features\" loading=\"lazy\" decoding=\"async\" width=\"2400\" /><ul>\n<li><p><a href=\"https://langfuse.com/docs/observability/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AI Observability</a>: Instrument your app and start ingesting traces to Langfuse, thereby tracking LLM calls and other relevant logic in your app such as retrieval, embedding, or agent actions. Inspect and debug complex logs and user sessions. Built on OpenTelemetry. Try the interactive <a href=\"https://langfuse.com/docs/demo\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">demo</a> to see this in action.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/observability/features/topics\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Topics</a> (beta) continuously clusters production traces into named topics across Intent, Sentiment, Outcome, and Issues, so you can see how your agent is used and where it breaks without reading every trace. Explore live maps and one-off snapshots in the UI, or query topics via the API, MCP, and CLI. Read <a href=\"https://langfuse.com/blog/introducing-topics\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Introducing Topics</a> to learn more.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/prompt-management/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Prompt Management</a> helps you centrally manage, version control, and collaboratively iterate on your prompts. Thanks to strong caching on server and client side, you can iterate on prompts without adding latency to your application. The <a href=\"https://langfuse.com/docs/prompt-management/features/playground\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LLM Playground</a> lets you test prompts and model configurations; when you see a bad result in tracing, you can jump straight to the playground to iterate on it.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/skill-management/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Skill Management</a> (beta) brings versioning and labels to agent skills: a <code>SKILL.md</code> with task instructions plus optional supporting files. Promote or roll back versions without changing application code, and link skill versions to the traces they produced.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/evaluation/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Evaluations</a> are key to the AI agent development workflow, and Langfuse adapts to your needs. It supports LLM-as-a-judge, code evaluators, user feedback collection, manual labeling, and custom evaluation pipelines via APIs/SDKs. Use <a href=\"https://langfuse.com/docs/evaluation/experiments/datasets\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Datasets and Experiments</a> to build test sets and benchmarks for pre-deployment testing and continuous improvement.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/gateway/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AI Gateway</a> (beta) gives your organization one endpoint for calls to your model providers. Keep provider credentials in one place, hand out per-user or service account gateway keys, approve models centrally, track AI spend per user, key, and model, and record every call as a Langfuse trace.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/metrics/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Metrics and Dashboards</a>: Track latency, cost, and quality across any dimension with <a href=\"https://langfuse.com/docs/metrics/features/custom-dashboards\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">custom dashboards</a>, the metrics API, and alerts.</p>\n</li>\n<li><p><a href=\"https://langfuse.com/docs/api-and-data-platform/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Comprehensive API</a>: Langfuse is frequently used to power bespoke AI engineering workflows while using the building blocks provided by Langfuse via the API. An OpenAPI spec, typed SDKs for Python and JS/TS, the <a href=\"https://langfuse.com/docs/api-and-data-platform/features/cli\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse CLI</a>, and the <a href=\"https://langfuse.com/docs/api-and-data-platform/features/agent-skill\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse Agent Skill</a> for coding agents are available.</p>\n</li>\n</ul>",
     "truncated": false,
-    "chars": 2887
+    "chars": 3336
    }
   },
   "headings": 21,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:27.774Z",
-  "checked_at": "2026-11-30T08:21:53.853Z"
+  "fetched_at": "2026-11-30T21:38:07.260Z",
+  "checked_at": "2026-11-30T21:38:07.260Z"
  },
  "contributors": {
   "count": 237,
@@ -96,5 +96,5 @@
   "anon": true,
   "fetched_at": "2026-11-24T17:50:19.495Z"
  },
- "details_checked_at": "2026-11-30T08:21:53.853Z"
+ "details_checked_at": "2026-11-30T21:38:07.260Z"
 }
