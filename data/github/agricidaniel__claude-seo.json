@@ -6,13 +6,13 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-11-30T21:36:18.104Z",
+ "fetched_at": "2026-12-01T10:59:46.423Z",
  "meta": {
   "name": "claude-seo",
   "owner": "AgriciDaniel",
   "owner_type": "User",
   "avatar_url": "https://avatars.githubusercontent.com/u/223140489?v=4",
-  "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+  "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
   "homepage": "skool.com/ai-marketing-hub-pro",
   "html_url": "https://github.com/AgriciDaniel/claude-seo",
   "default_branch": "main",
@@ -31,14 +31,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 33577,
-  "forks": 4043,
-  "watchers": 174,
+  "stars": 33764,
+  "forks": 4063,
+  "watchers": 172,
   "open_issues": 54,
   "open_prs": null,
   "created_at": "2026-02-07T08:17:38Z",
-  "pushed_at": "2026-11-30T06:20:43Z",
-  "updated_at": "2026-11-30T21:34:39Z",
+  "pushed_at": "2026-12-01T02:24:56Z",
+  "updated_at": "2026-12-01T10:50:46Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -47,13 +47,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 9767,
+  "size_kb": 11593,
   "og_image": "https://opengraph.githubassets.com/1/AgriciDaniel/claude-seo",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 24103,
+  "length": 25311,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [
@@ -76,9 +76,9 @@
   "sections": {
    "install": {
     "title": "Install",
-    "html": "<img src=\"https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/assets/readme/v3/install.svg\" alt=\"Installing Claude SEO: add the marketplace, install the plugin, 29 skills and 20 agents arrive, /seo setup readies the browser, then /seo audit starts the first level.\" loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"420\" /><p>You need <a href=\"https://claude.com/product/claude-code\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Claude Code</a> 1.0.33 or newer. Run these three commands inside it:</p>\n<pre><code class=\"language-bash\">/plugin marketplace add AgriciDaniel/claude-seo\n/plugin install claude-seo@agricidaniel-claude-seo\n/seo setup\n</code></pre>\n<p><code>/seo setup</code> prepares everything Claude SEO needs (its own Python environment and a headless browser) without touching the rest of your system. Run <code>/seo doctor</code> any time to check it.</p>\n<details>\n<summary><b>Manual install: macOS and Linux</b></summary>\n<br /><img src=\"https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/assets/readme/v3/plat-unix.svg\" alt=\"Manual install: macOS and Linux: the install typed out in a terminal\" loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"260\" /><pre><code class=\"language-bash\">git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git\nbash claude-seo/install.sh\n</code></pre>\n<p>One-liner (curl, review then run):</p>\n<pre><code class=\"language-bash\">curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/install.sh &gt; install.sh\ncat install.sh        # review before running\nbash install.sh\nrm install.sh\n</code></pre>\n</details><details>\n<summary><b>Manual install: Windows (PowerShell)</b></summary>\n<br /><img src=\"https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/assets/readme/v3/plat-win.svg\" alt=\"Manual install: Windows (PowerShell): the install typed out in a terminal\" loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"260\" /><pre><code class=\"language-powershell\">git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git\npowershell -ExecutionPolicy Bypass -File claude-seo\\install.ps1\n</code></pre>\n<blockquote>\n<p><strong>Why <code>git clone</code> instead of <code>irm | iex</code>?</strong> Claude Code's own security guardrails flag <code>irm ... | iex</code> as a supply chain risk: downloading and executing remote code without verification. The <code>git clone</code> approach lets you inspect <code>claude-seo\\install.ps1</code> before running it.</p>\n</blockquote>\n</details><blockquote>\n<p><strong>Two versions.</strong> This public version is MIT licensed and free for everyone. <a href=\"https://www.skool.com/ai-marketing-hub-pro\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AI Marketing Hub Pro</a> members also get a private version with early access to new features. Members install it with:</p>\n<pre><code class=\"language-bash\">/plugin marketplace add AI-Marketing-Hub/claude-seo\n/plugin install claude-seo@ai-marketing-hub-claude-seo\n/seo setup\n</code></pre>\n</blockquote>\n<p><strong>Your first audit:</strong></p>\n<pre><code class=\"language-bash\">claude                                   # start Claude Code\n\n/seo audit https://example.com           # full site audit with a prioritized plan\n/seo page https://example.com/pricing    # one page, in depth\n/seo geo https://example.com             # how ready you are for AI search\n/seo schema https://example.com          # check and generate structured data\n/seo local https://example.com           # local SEO and Google Business Profile\n</code></pre>",
+    "html": "<img src=\"https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/assets/readme/v3/install.svg\" alt=\"Installing Claude SEO: add the marketplace, install the plugin, 29 skills and 20 agents arrive, /seo setup readies the browser, then /seo audit starts the first level.\" loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"420\" /><p>You need <a href=\"https://claude.com/product/claude-code\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Claude Code</a> 1.0.33 or newer. Run these three commands inside it:</p>\n<pre><code class=\"language-bash\">/plugin marketplace add AgriciDaniel/claude-seo\n/plugin install claude-seo@agricidaniel-claude-seo\n/seo setup\n</code></pre>\n<p><code>/seo setup</code> prepares everything Claude SEO needs (its own Python environment and a headless browser) without touching the rest of your system. Run <code>/seo doctor</code> any time to check it.</p>\n<details>\n<summary><b>Manual install: macOS and Linux</b></summary>\n<br /><img src=\"https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/assets/readme/v3/plat-unix.svg\" alt=\"Manual install: macOS and Linux: the install typed out in a terminal\" loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"260\" /><pre><code class=\"language-bash\">git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git\nbash claude-seo/install.sh\n</code></pre>\n<p>The clone is there so you can read <code>install.sh</code> first. The script does not install from that clone: it downloads the release tag pinned inside it and installs those files. Set <code>CLAUDE_SEO_TAG</code> to install another tag or branch.</p>\n<p>Download, review, then run (curl):</p>\n<pre><code class=\"language-bash\">curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/v2.7.1/install.sh &gt; install.sh\ncat install.sh        # review before running\nbash install.sh\nrm install.sh\n</code></pre>\n</details><details>\n<summary><b>Manual install: Windows (PowerShell)</b></summary>\n<br /><img src=\"https://raw.githubusercontent.com/AgriciDaniel/claude-seo/main/assets/readme/v3/plat-win.svg\" alt=\"Manual install: Windows (PowerShell): the install typed out in a terminal\" loading=\"lazy\" decoding=\"async\" width=\"1200\" height=\"260\" /><pre><code class=\"language-powershell\">git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git\npowershell -ExecutionPolicy Bypass -File claude-seo\\install.ps1\n</code></pre>\n<blockquote>\n<p><strong>Why <code>git clone</code> instead of <code>irm | iex</code>?</strong> Claude Code's own security guardrails flag <code>irm ... | iex</code> as a supply chain risk: downloading and executing remote code without verification. The <code>git clone</code> approach lets you inspect <code>claude-seo\\install.ps1</code> before running it.</p>\n</blockquote>\n</details><blockquote>\n<p><strong>Free, and complete on its own.</strong> Claude SEO is MIT licensed. Everything in this README is in the free version.</p>\n<p><strong>Want the whole team, not just SEO?</strong> <a href=\"https://www.skool.com/ai-marketing-hub-pro\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AI Marketing Hub Pro</a> members get <strong>Home</strong>: your entire AI marketing team. Clients, checklists, a team of AI agents you start and watch, schedules, sites, maps, and keyword and rank tracking with your own Search Console data. Joining Pro is also the best way to support this project. A star helps too.</p>\n</blockquote>\n<p><strong>Your first audit:</strong></p>\n<pre><code class=\"language-bash\">claude                                   # start Claude Code\n\n/seo audit https://example.com           # full site audit with a prioritized plan\n/seo page https://example.com/pricing    # one page, in depth\n/seo geo https://example.com             # how ready you are for AI search\n/seo schema https://example.com          # check and generate structured data\n/seo local https://example.com           # local SEO and Google Business Profile\n</code></pre>",
     "truncated": false,
-    "chars": 2767
+    "chars": 3119
    },
    "usage": {
     "title": "Commands",
@@ -90,8 +90,8 @@
   },
   "headings": 14,
   "processor": 4,
-  "fetched_at": "2026-11-26T05:07:50.254Z",
-  "checked_at": "2026-11-30T21:38:06.296Z"
+  "fetched_at": "2026-12-01T11:01:46.059Z",
+  "checked_at": "2026-12-01T11:01:46.059Z"
  },
  "contributors": {
   "count": 52,
@@ -99,5 +99,5 @@
   "anon": true,
   "fetched_at": "2026-11-24T17:50:18.229Z"
  },
- "details_checked_at": "2026-11-30T21:38:06.296Z"
+ "details_checked_at": "2026-12-01T11:01:46.059Z"
 }
