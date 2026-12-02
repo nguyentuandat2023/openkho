@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-01T10:58:35.528Z",
+ "fetched_at": "2026-12-02T09:05:30.967Z",
  "meta": {
   "name": "excalidraw",
   "owner": "excalidraw",
@@ -31,14 +31,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 136665,
-  "forks": 16396,
-  "watchers": 529,
-  "open_issues": 3652,
+  "stars": 136738,
+  "forks": 16433,
+  "watchers": 531,
+  "open_issues": 3654,
   "open_prs": null,
   "created_at": "2020-01-02T01:04:43Z",
-  "pushed_at": "2026-11-30T18:15:07Z",
-  "updated_at": "2026-12-01T10:52:04Z",
+  "pushed_at": "2026-12-02T08:48:39Z",
+  "updated_at": "2026-12-02T08:39:45Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -47,22 +47,22 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 109976,
+  "size_kb": 110191,
   "og_image": "https://opengraph.githubassets.com/1/excalidraw/excalidraw",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 11886,
+  "length": 11992,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Quick start",
-    "html": "<p><strong>Note:</strong> the following instructions are for installing the Excalidraw <a href=\"https://www.npmjs.com/package/@excalidraw/excalidraw\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">npm package</a> when integrating Excalidraw into your own app. To run the repository locally for development, please refer to our <a href=\"https://plus.excalidraw.com/docs/sdk/development\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Development Guide</a>.</p>\n<pre><code class=\"language-bash\">npm install react react-dom @excalidraw/excalidraw\n# or\nyarn add react react-dom @excalidraw/excalidraw\n</code></pre>\n<p>To try unreleased changes, use <code>@excalidraw/excalidraw@next</code>.</p>\n<pre><code class=\"language-tsx\">import { Excalidraw } from \"@excalidraw/excalidraw\";\nimport \"@excalidraw/excalidraw/index.css\";\n\nexport default function App() {\n  return (\n    &lt;div style={{ height: \"100vh\" }}&gt;\n      &lt;Excalidraw /&gt;\n    &lt;/div&gt;\n  );\n}\n</code></pre>\n<p>Excalidraw fills its parent, so the parent needs a height. See <a href=\"https://plus.excalidraw.com/docs/sdk/excalidraw/installation\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">installation</a> and <a href=\"https://plus.excalidraw.com/docs/sdk/excalidraw/integration\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">integration</a> for Next.js and other setups.</p>",
+    "html": "<p><strong>Note:</strong> the following instructions are for installing the Excalidraw <a href=\"https://www.npmjs.com/package/@excalidraw/excalidraw\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">npm package</a> when integrating Excalidraw into your own app. To run the repository locally for development, please refer to our <a href=\"https://plus.excalidraw.com/docs/sdk/development\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Development Guide</a>.</p>\n<p>Use <code>npm</code>, <code>yarn</code> or <code>pnpm</code> to install the package.</p>\n<pre><code class=\"language-bash\">npm install react react-dom @excalidraw/excalidraw\n# or\nyarn add react react-dom @excalidraw/excalidraw\n# or\npnpm add react react-dom @excalidraw/excalidraw\n</code></pre>\n<p>To try unreleased changes, use <code>@excalidraw/excalidraw@next</code>.</p>\n<pre><code class=\"language-tsx\">import { Excalidraw } from \"@excalidraw/excalidraw\";\nimport \"@excalidraw/excalidraw/index.css\";\n\nexport default function App() {\n  return (\n    &lt;div style={{ height: \"100vh\" }}&gt;\n      &lt;Excalidraw /&gt;\n    &lt;/div&gt;\n  );\n}\n</code></pre>\n<p>Excalidraw fills its parent, so the parent needs a height. See <a href=\"https://plus.excalidraw.com/docs/sdk/excalidraw/installation\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">installation</a> and <a href=\"https://plus.excalidraw.com/docs/sdk/excalidraw/integration\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">integration</a> for Next.js and other setups.</p>",
     "truncated": false,
-    "chars": 986
+    "chars": 1092
    },
    "usage": null,
    "features": {
@@ -74,14 +74,14 @@
   },
   "headings": 11,
   "processor": 4,
-  "fetched_at": "2026-11-27T19:04:35.730Z",
-  "checked_at": "2026-12-01T11:01:42.475Z"
+  "fetched_at": "2026-12-02T09:08:30.080Z",
+  "checked_at": "2026-12-02T09:08:30.080Z"
  },
  "contributors": {
   "count": 381,
   "capped": false,
   "anon": true,
-  "fetched_at": "2026-11-24T17:50:14.075Z"
+  "fetched_at": "2026-12-02T09:08:42.677Z"
  },
- "details_checked_at": "2026-12-01T11:01:42.475Z"
+ "details_checked_at": "2026-12-02T09:08:30.080Z"
 }

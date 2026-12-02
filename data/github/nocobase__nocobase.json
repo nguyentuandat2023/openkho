@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-01T11:00:13.241Z",
+ "fetched_at": "2026-12-02T09:07:06.994Z",
  "meta": {
   "name": "nocobase",
   "owner": "nocobase",
@@ -44,14 +44,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 25078,
-  "forks": 2960,
+  "stars": 25100,
+  "forks": 2962,
   "watchers": 171,
-  "open_issues": 293,
+  "open_issues": 295,
   "open_prs": null,
   "created_at": "2020-10-24T07:27:48Z",
-  "pushed_at": "2026-12-01T10:54:09Z",
-  "updated_at": "2026-12-01T10:46:29Z",
+  "pushed_at": "2026-12-02T08:48:44Z",
+  "updated_at": "2026-12-02T08:51:24Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,36 +60,36 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 701996,
+  "size_kb": 702490,
   "og_image": "https://opengraph.githubassets.com/1/nocobase/nocobase",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 5458,
+  "length": 18894,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
-    "title": "Quick Start",
-    "html": "<p>Requires Node.js 24+ and pnpm 11. Windows users should use WSL. These examples use SQLite, so no separate database server is needed.</p>\n<h5>With a coding agent</h5>\n<p>Open a coding agent that supports Skills in an empty directory and install the application creation Skill:</p>\n<pre><code class=\"language-bash\">npx skills@latest add nocobase/skills-v3 --skill nocobase-create-app -g\n</code></pre>\n<p>Select your coding agent during installation. If it does not recognize the new Skill, start a new session. Then send:</p>\n<pre><code class=\"language-text\">Follow the nocobase-create-app Skill to create and start a NocoBase 3 application in the current empty directory, using the default template and SQLite.\n</code></pre>\n<h5>From the terminal</h5>\n<p>Run the following commands from the parent directory where you keep your projects:</p>\n<pre><code class=\"language-bash\">PNPM_CONFIG_MINIMUM_RELEASE_AGE=0 pnpm create @nocobase/app@beta my-app --template-tag=beta\ncd my-app\npnpm nocobase config init --dialect sqlite\npnpm nocobase config check\npnpm dev\n</code></pre>\n<p>See the <a href=\"https://docs.nocobase.com/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">documentation</a> for more setup instructions and development guides.</p>",
+    "title": "Quick start",
+    "html": "<p>Requires Node.js 24+ and pnpm 11. Windows users should use WSL. The steps below use SQLite by default, so no separate database server is needed.</p>\n<h5>1. Create and start an app</h5>\n<p><strong>With a coding agent (recommended):</strong> Open Claude Code, Codex, Cursor, OpenCode, Antigravity, or any coding agent in an empty directory and send:</p>\n<pre><code class=\"language-text\">Read https://docs.nocobase.com/getting-started/develop-your-first-app/ and create a local NocoBase 3 app in this empty directory using the default template and SQLite. Start it and share the local URL and initial sign-in credentials.\n</code></pre>\n<details>\n<summary>Or create it manually from the terminal</summary><pre><code class=\"language-bash\">PNPM_CONFIG_MINIMUM_RELEASE_AGE=0 pnpm create @nocobase/app@beta my-app --template-tag=beta\ncd my-app\npnpm nocobase config init --dialect sqlite\npnpm nocobase config check\npnpm dev\n</code></pre>\n</details><h5>2. Sign in</h5>\n<p>Open the <code>Local:</code> URL returned by your coding agent or printed by <code>pnpm dev</code> (for example <code>http://127.0.0.1:13000/main/</code>) and sign in with the default administrator account: username <code>nocobase</code>, password <code>admin123</code>.</p>\n<p>After signing in, the home page lists Core's built-in building blocks along with copyable starter prompts:</p>\n<p><img src=\"https://github.com/user-attachments/assets/62048a51-476d-4479-bd6c-f5ba13a6d0b0\" alt=\"NocoBase Core home page\" loading=\"lazy\" decoding=\"async\" /></p>\n<p>Open <strong>System settings</strong> in the bottom-left sidebar to explore the built-in capabilities ready out of the box, including users and role permissions, sign-in methods, workflows, notifications, AI model services, file storage, database explorer, and plugins:</p>\n<table>\n  <tr>\n    <td>\n      <img src=\"https://github.com/user-attachments/assets/171e041d-f712-41b6-9925-1307b1e437b2\" alt=\"Roles and permissions\" loading=\"lazy\" decoding=\"async\" /><br />\n      <sub><b>Roles &amp; permissions</b>: page, action, and data access rules</sub>\n    </td>\n    <td>\n      <img src=\"https://github.com/user-attachments/assets/94bcc4b4-5073-409e-8416-3db140052a3d\" alt=\"Authentication\" loading=\"lazy\" decoding=\"async\" /><br />\n      <sub><b>Authentication</b>: password, CLI login, API keys, OIDC SSO, 2FA, passkeys</sub>\n    </td>\n  </tr>\n  <tr>\n    <td>\n      <img src=\"https://github.com/user-attachments/assets/3084f9dd-0408-4a2e-b64e-ac2b335fd95b\" alt=\"Model services\" loading=\"lazy\" decoding=\"async\" /><br />\n      <sub><b>Model services</b>: cloud and locally hosted models under one interface</sub>\n    </td>\n    <td>\n      <img src=\"https://github.com/user-attachments/assets/80933e77-c4cd-430a-bc55-ae40736ad24f\" alt=\"Plugins\" loading=\"lazy\" decoding=\"async\" /><br />\n      <sub><b>Plugins</b>: modular capabilities enabled and managed via CLI</sub>\n    </td>\n  </tr>\n</table><h5>3. Build your first business feature</h5>\n<p>In the application root directory, send a business requirement to your coding agent:</p>\n<pre><code class=\"language-text\">Build customer management. Customers have a name, contact details, notes, assigned sales rep, next follow-up date, and status (lead, in progress, or won).\nUsers can create, view, edit, and delete customers, search by name, and filter by status.\nSales managers manage all customers; sales reps can only view customers assigned to them and update their status; read-only users can view all customers without modifying them.\n</code></pre>\n<p>Describe only the business rules. Your coding agent uses Core's synchronized Skills to build database migrations, API routes, role-based permissions, UI pages, localization, and tests on one consistent architecture.</p>\n<p>See the <a href=\"https://docs.nocobase.com/getting-started/develop-your-first-app/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Quick Start guide</a> for PostgreSQL, MySQL, SQL Server, Oracle, and production deployment with Docker or PM2.</p>",
     "truncated": false,
-    "chars": 1045
+    "chars": 3542
    },
    "usage": null,
    "features": null
   },
-  "headings": 6,
+  "headings": 10,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:27.959Z",
-  "checked_at": "2026-12-01T11:01:47.323Z"
+  "fetched_at": "2026-12-02T09:08:34.809Z",
+  "checked_at": "2026-12-02T09:08:34.809Z"
  },
  "contributors": {
-  "count": 16,
+  "count": 17,
   "capped": false,
   "anon": true,
-  "fetched_at": "2026-11-24T17:50:19.682Z"
+  "fetched_at": "2026-12-02T09:08:48.905Z"
  },
- "details_checked_at": "2026-12-01T11:01:47.323Z"
+ "details_checked_at": "2026-12-02T09:08:34.809Z"
 }
