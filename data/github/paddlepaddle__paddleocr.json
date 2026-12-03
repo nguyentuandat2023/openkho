@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-02T09:04:03.822Z",
+ "fetched_at": "2026-12-03T11:36:27.090Z",
  "meta": {
   "name": "PaddleOCR",
   "owner": "PaddlePaddle",
@@ -37,14 +37,14 @@
    "spdx": "Apache-2.0",
    "name": "Apache License 2.0"
   },
-  "stars": 93606,
-  "forks": 11733,
+  "stars": 93683,
+  "forks": 11741,
   "watchers": 571,
-  "open_issues": 301,
+  "open_issues": 304,
   "open_prs": null,
   "created_at": "2020-05-08T10:38:16Z",
-  "pushed_at": "2026-09-16T03:31:50Z",
-  "updated_at": "2026-12-02T09:03:52Z",
+  "pushed_at": "2026-12-03T07:14:18Z",
+  "updated_at": "2026-12-03T11:17:12Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -53,13 +53,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 1970859,
+  "size_kb": 1956427,
   "og_image": "https://opengraph.githubassets.com/1/PaddlePaddle/PaddleOCR",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 25789,
+  "length": 26805,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
@@ -73,15 +73,15 @@
    "usage": null,
    "features": {
     "title": "Key Features",
-    "html": "<h5>📄 Intelligent Document Parsing (LLM-Ready)</h5>\n<blockquote>\n<p><em>Transforming messy visuals into structured data for the LLM era.</em></p>\n</blockquote>\n<ul>\n<li><strong>SOTA Document VLM</strong>: Featuring <strong>PaddleOCR-VL-1.6 (0.9B)</strong>, the industry's leading lightweight vision-language model for document parsing. It achieves 96.3% accuracy on OmniDocBench v1.6, leads in text, formula, and table recognition, and shows significantly enhanced capabilities in ancient documents, rare characters, seals, and charts, with structured outputs in <strong>Markdown</strong> and <strong>JSON</strong> formats.</li>\n<li><strong>Structure-Aware Conversion</strong>: Powered by <strong>PP-StructureV3</strong>, seamlessly convert complex PDFs and images into <strong>Markdown</strong> or <strong>JSON</strong>. Unlike the PaddleOCR-VL series models, it provides more fine-grained coordinate information, including table cell coordinates, text coordinates, and more.</li>\n<li><strong>Production-Ready Efficiency</strong>: Achieve commercial-grade accuracy with an ultra-small footprint. Outperforms numerous closed-source solutions in public benchmarks while remaining resource-efficient for edge/cloud deployment.</li>\n</ul>\n<h5>🔍 Universal Text Recognition (Scene OCR)</h5>\n<blockquote>\n<p><em>The global gold standard for high-speed, multilingual text spotting.</em></p>\n</blockquote>\n<ul>\n<li><strong>100+ Languages Supported</strong>: Native recognition for a vast global library. <strong>PP-OCRv6</strong> supports 50 languages with a single unified model (Chinese, English, Japanese, and 46 Latin-script languages) — no model switching needed for multilingual documents.</li>\n<li><strong>Complex Element Mastery</strong>: Beyond standard text recognition, we support <strong>natural scene text spotting</strong> across a wide range of environments, including IDs, street views, books, and industrial components</li>\n<li><strong>Performance Leap</strong>: PP-OCRv6 achieves <strong>+4.6% detection</strong> and <strong>+5.1% recognition</strong> accuracy over PP-OCRv5, surpassing mainstream Vision-Language Models. 5.2× CPU inference speedup end-to-end.</li>\n</ul>\n<div>\n  <p>\n      <img src=\"https://raw.githubusercontent.com/cuicheng01/PaddleX_doc_images/main/images/paddleocr/README/Arch.jpg\" alt=\"PaddleOCR Architecture\" loading=\"lazy\" decoding=\"async\" width=\"100%\" />\n  </p>\n</div><h5>🛠️ Developer-Centric Ecosystem</h5>\n<ul>\n<li><strong>Seamless Integration</strong>: The premier choice for the AI Agent ecosystem—deeply integrated with <strong>Dify, RAGFlow, Pathway, and Cherry Studio</strong>.</li>\n<li><strong>LLM Data Flywheel</strong>: A complete pipeline to build high-quality datasets, providing a sustainable \"Data Engine\" for fine-tuning Large Language Models.</li>\n<li><strong>One-Click Deployment</strong>: Supports various hardware backends (NVIDIA GPU, Intel CPU, Kunlunxin XPU, and diverse AI Accelerators).</li>\n</ul>",
+    "html": "<h5>📄 Intelligent Document Parsing (LLM-Ready)</h5>\n<blockquote>\n<p><em>Transforming messy visuals into structured data for the LLM era.</em></p>\n</blockquote>\n<ul>\n<li><strong>Document VLM</strong>: <strong>PaddleOCR-VL-1.8 (0.9B)</strong> combines PP-DocLayoutV4 layout analysis with region-level recognition and multi-page post-processing. It converts PDFs and images into structured <strong>Markdown</strong> or <strong>JSON</strong>.</li>\n<li><strong>Structure-Aware Conversion</strong>: Powered by <strong>PP-StructureV3</strong>, seamlessly convert complex PDFs and images into <strong>Markdown</strong> or <strong>JSON</strong>. Unlike the PaddleOCR-VL series models, it provides more fine-grained coordinate information, including table cell coordinates, text coordinates, and more.</li>\n<li><strong>Production-Ready Efficiency</strong>: Achieve commercial-grade accuracy with an ultra-small footprint. Outperforms numerous closed-source solutions in public benchmarks while remaining resource-efficient for edge/cloud deployment.</li>\n</ul>\n<h5>🔍 Universal Text Recognition (Scene OCR)</h5>\n<blockquote>\n<p><em>The global gold standard for high-speed, multilingual text spotting.</em></p>\n</blockquote>\n<ul>\n<li><strong>100+ Languages Supported</strong>: Native recognition for a vast global library. <strong>PP-OCRv6</strong> supports 50 languages with a single unified model (Chinese, English, Japanese, and 46 Latin-script languages) — no model switching needed for multilingual documents.</li>\n<li><strong>Complex Element Mastery</strong>: Beyond standard text recognition, we support <strong>natural scene text spotting</strong> across a wide range of environments, including IDs, street views, books, and industrial components</li>\n<li><strong>Performance Leap</strong>: PP-OCRv6 achieves <strong>+4.6% detection</strong> and <strong>+5.1% recognition</strong> accuracy over PP-OCRv5, surpassing mainstream Vision-Language Models. 5.2× CPU inference speedup end-to-end.</li>\n</ul>\n<div>\n  <p>\n      <img src=\"https://raw.githubusercontent.com/cuicheng01/PaddleX_doc_images/main/images/paddleocr/README/Arch.jpg\" alt=\"PaddleOCR Architecture\" loading=\"lazy\" decoding=\"async\" width=\"100%\" />\n  </p>\n</div><h5>🛠️ Developer-Centric Ecosystem</h5>\n<ul>\n<li><strong>Seamless Integration</strong>: The premier choice for the AI Agent ecosystem—deeply integrated with <strong>Dify, RAGFlow, Pathway, and Cherry Studio</strong>.</li>\n<li><strong>LLM Data Flywheel</strong>: A complete pipeline to build high-quality datasets, providing a sustainable \"Data Engine\" for fine-tuning Large Language Models.</li>\n<li><strong>One-Click Deployment</strong>: Supports various hardware backends (NVIDIA GPU, Intel CPU, Kunlunxin XPU, and diverse AI Accelerators).</li>\n</ul>",
     "truncated": false,
-    "chars": 2502
+    "chars": 2317
    }
   },
   "headings": 22,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:21.141Z",
-  "checked_at": "2026-12-02T09:08:26.009Z"
+  "fetched_at": "2026-12-03T11:40:46.447Z",
+  "checked_at": "2026-12-03T11:40:46.447Z"
  },
  "contributors": {
   "count": 295,
@@ -89,5 +89,5 @@
   "anon": true,
   "fetched_at": "2026-11-30T21:25:55.971Z"
  },
- "details_checked_at": "2026-12-02T09:08:26.009Z"
+ "details_checked_at": "2026-12-03T11:40:46.447Z"
 }
