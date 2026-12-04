@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-04T08:00:37.437Z",
+ "fetched_at": "2026-12-04T17:06:11.661Z",
  "meta": {
   "name": "dokploy",
   "owner": "Dokploy",
@@ -34,6 +34,7 @@
    "mysql",
    "nextjs",
    "postgresql",
+   "railway",
    "self-hosted",
    "vps"
   ],
@@ -41,14 +42,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 38882,
-  "forks": 3221,
+  "stars": 38890,
+  "forks": 3224,
   "watchers": 106,
-  "open_issues": 826,
+  "open_issues": 811,
   "open_prs": null,
   "created_at": "2024-04-19T07:49:30Z",
-  "pushed_at": "2026-12-04T06:20:06Z",
-  "updated_at": "2026-12-04T07:56:35Z",
+  "pushed_at": "2026-12-04T15:46:37Z",
+  "updated_at": "2026-12-04T16:50:39Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -57,13 +58,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 35570,
+  "size_kb": 35939,
   "og_image": "https://opengraph.githubassets.com/1/Dokploy/dokploy",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 2931,
+  "length": 5694,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [
@@ -88,15 +89,15 @@
    },
    "features": {
     "title": "Features",
-    "html": "<p>Dokploy includes multiple features to make your life easier.</p>\n<ul>\n<li><strong>Applications</strong>: Deploy any type of application (Node.js, PHP, Python, Go, Ruby, etc.).</li>\n<li><strong>Databases</strong>: Create and manage databases with support for MySQL, PostgreSQL, MongoDB, MariaDB, libsql, and Redis.</li>\n<li><strong>Backups</strong>: Automate backups for databases to an external storage destination.</li>\n<li><strong>Docker Compose</strong>: Native support for Docker Compose to manage complex applications.</li>\n<li><strong>Multi Node</strong>: Scale applications to multiple nodes using Docker Swarm to manage the cluster.</li>\n<li><strong>Templates</strong>: Deploy open-source templates (Plausible, Pocketbase, Calcom, etc.) with a single click +600 Templates.</li>\n<li><strong>Traefik Integration</strong>: Automatically integrates with Traefik for routing and load balancing.</li>\n<li><strong>Real-time Monitoring</strong>: Monitor CPU, memory, storage, and network usage for every resource.</li>\n<li><strong>Logs &amp; Metrics</strong>: Ship container logs and host/container metrics to Grafana (Loki, Prometheus/Mimir), Datadog, New Relic, InfluxDB, VictoriaMetrics, Better Stack, Elasticsearch/OpenSearch, Splunk, or AWS CloudWatch, tagged by project/environment/application.</li>\n<li><strong>Docker Management</strong>: Easily deploy and manage Docker containers.</li>\n<li><strong>CLI/API</strong>: Manage your applications and databases using the command line or through the API.</li>\n<li><strong>Notifications</strong>: Get notified when your deployments succeed or fail (via Slack, Discord, Telegram, Email, etc.).</li>\n<li><strong>Multi Server</strong>: Deploy and manage your applications remotely to external servers.</li>\n<li><strong>Self-Hosted</strong>: Self-host Dokploy on your VPS.</li>\n</ul>",
+    "html": "<p>Dokploy includes multiple features to make your life easier.</p>\n<ul>\n<li><strong>Applications</strong>: Deploy any type of application (Node.js, PHP, Python, Go, Ruby, etc.) using Nixpacks, Railpack, Heroku or Paketo Buildpacks, a Dockerfile, or as a static site.</li>\n<li><strong>Git &amp; Image Sources</strong>: Deploy from GitHub, GitLab, Bitbucket, Gitea, any Git repository, a Docker image, or a drag-and-drop upload, with automatic deploys on push.</li>\n<li><strong>Preview Deployments</strong>: Get an isolated preview deployment for every GitHub pull request.</li>\n<li><strong>Rollbacks</strong>: Roll back an application to a previous deployment in one click.</li>\n<li><strong>Databases</strong>: Create and manage databases with support for PostgreSQL, MySQL, MariaDB, MongoDB, Redis, and libSQL.</li>\n<li><strong>Backups</strong>: Schedule backups of databases, Docker volumes, and Dokploy itself to S3-compatible destinations, with optional encryption and restore.</li>\n<li><strong>Docker Compose</strong>: Native support for Docker Compose and Docker Swarm stacks to manage complex applications.</li>\n<li><strong>Templates</strong>: Deploy open-source templates (Plausible, Pocketbase, Calcom, etc.) with a single click +700 Templates.</li>\n<li><strong>AI Assistant</strong>: Describe what you want to run and get a ready-to-deploy setup, or let AI analyze your logs, using your own AI provider.</li>\n<li><strong>Domains &amp; HTTPS</strong>: Route traffic with Traefik, with automatic Let's Encrypt certificates, custom certificates, redirects, basic auth, and middlewares.</li>\n<li><strong>DNS Providers</strong>: Manage DNS records in Cloudflare, Route 53, OVH, Porkbun, and Infomaniak from the dashboard.</li>\n<li><strong>Projects &amp; Environments</strong>: Organize services into projects with separate environments (production, staging, etc.), and duplicate, export, or import them.</li>\n<li><strong>Environment Variables &amp; Secrets</strong>: Shared project and environment variables encrypted at rest, with secrets pulled from HashiCorp Vault, Infisical, AWS Secrets Manager, AWS Parameter Store, Doppler, Azure Key Vault, Scaleway, or Phase.</li>\n<li><strong>Volumes, Ports &amp; Networks</strong>: Manage mounts, published ports, and custom Docker networks for every service.</li>\n<li><strong>Patches</strong>: Modify files in your repository at build time without touching the source.</li>\n<li><strong>Schedules</strong>: Run cron jobs inside your applications, compose services, or directly on your servers.</li>\n<li><strong>Real-time Monitoring</strong>: Monitor CPU, memory, storage, and network usage for every resource, plus Traefik request logs.</li>\n<li><strong>Logs &amp; Metrics</strong>: Ship container logs and host/container metrics to Grafana (Loki, Prometheus/Mimir), Datadog, New Relic, InfluxDB, VictoriaMetrics, Better Stack, Elasticsearch/OpenSearch, Splunk, or AWS CloudWatch, tagged by project/environment/application.</li>\n<li><strong>Docker Management</strong>: Manage containers, images, and volumes, browse their files, and open a web terminal into any container.</li>\n<li><strong>Notifications</strong>: Get notified about deployments, backups, and server events via Slack, Discord, Telegram, Email, Resend, Gotify, Ntfy, Pushover, Mattermost, Microsoft Teams, Lark, or a custom webhook.</li>\n<li><strong>Multi Server</strong>: Deploy to remote servers, offload builds to dedicated build servers, move services between servers, and harden them with Fail2ban and SSH settings.</li>\n<li><strong>Multi Node &amp; High Availability</strong>: Scale applications across multiple nodes using Docker Swarm and run stateless apps with high availability.</li>\n<li><strong>Sandboxes</strong>: Launch ephemeral, isolated containers on demand through the API.</li>\n<li><strong>Built for AI Agents</strong>: Let agents like Claude, Cursor, or Codex deploy and operate your infrastructure through the official <a href=\"https://github.com/Dokploy/mcp\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">MCP server</a>, which exposes the Dokploy API as tools.</li>\n<li><strong>CLI/API/SDK</strong>: Manage everything from the <a href=\"https://github.com/Dokploy/cli\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">CLI</a>, the REST API (with OpenAPI docs and API keys), or the <a href=\"https://github.com/Dokploy/sdk\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">TypeScript SDK</a>, or run Dokploy headless with <code>DOKPLOY_HEADLESS=true</code> to serve only the API.</li>\n<li><strong>Users &amp; Permissions</strong>: Invite your team to organizations with owner, admin, and member roles, plus custom roles (Enterprise).</li>\n<li><strong>Authentication</strong>: Secure accounts with 2FA and passkeys, plus SSO (OIDC/SAML), SCIM provisioning, and SSO-protected services via forward auth (Enterprise).</li>\n<li><strong>Audit Logs &amp; Whitelabeling</strong>: Track every action in your organization and brand Dokploy as your own (Enterprise).</li>\n<li><strong>Self-Hosted</strong>: Self-host Dokploy on your VPS.</li>\n</ul>",
     "truncated": false,
-    "chars": 1536
+    "chars": 4251
    }
   },
   "headings": 5,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:29.552Z",
-  "checked_at": "2026-12-04T08:01:22.452Z"
+  "fetched_at": "2026-12-04T17:06:56.816Z",
+  "checked_at": "2026-12-04T17:06:56.816Z"
  },
  "contributors": {
   "count": 430,
@@ -104,5 +105,5 @@
   "anon": true,
   "fetched_at": "2026-12-03T11:40:59.217Z"
  },
- "details_checked_at": "2026-12-04T08:01:22.452Z"
+ "details_checked_at": "2026-12-04T17:06:56.816Z"
 }
