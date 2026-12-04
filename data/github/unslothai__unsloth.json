@@ -6,13 +6,13 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-03T11:36:29.419Z",
+ "fetched_at": "2026-12-04T07:57:12.126Z",
  "meta": {
   "name": "unsloth",
   "owner": "unslothai",
   "owner_type": "Organization",
   "avatar_url": "https://avatars.githubusercontent.com/u/150920049?v=4",
-  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
   "homepage": "https://unsloth.ai/docs",
   "html_url": "https://github.com/unslothai/unsloth",
   "default_branch": "main",
@@ -44,14 +44,14 @@
    "spdx": "Apache-2.0",
    "name": "Apache License 2.0"
   },
-  "stars": 80683,
-  "forks": 7558,
-  "watchers": 380,
-  "open_issues": 691,
+  "stars": 80754,
+  "forks": 7567,
+  "watchers": 379,
+  "open_issues": 712,
   "open_prs": null,
   "created_at": "2023-11-29T16:50:09Z",
-  "pushed_at": "2026-12-03T11:36:11Z",
-  "updated_at": "2026-12-03T11:16:47Z",
+  "pushed_at": "2026-12-04T07:44:12Z",
+  "updated_at": "2026-12-04T07:55:00Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,13 +60,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 838490,
+  "size_kb": 845233,
   "og_image": "https://opengraph.githubassets.com/1/unslothai/unsloth",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 25622,
+  "length": 24512,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
@@ -80,15 +80,15 @@
    "usage": null,
    "features": {
     "title": "⭐ Features",
-    "html": "<p>Unsloth works on <strong>Windows, Linux, WSL</strong> and <strong>macOS</strong>. We support <strong>Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs</strong> and the <strong>Vulkan</strong> backend.</p>\n<h5>Run &amp; Build with AI</h5>\n<ul>\n<li>Run and train LLMs, MLX, GGUF, diffusion, decision, embedding, audio models: <a href=\"https://unsloth.ai/docs/models/qwen3.8\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Qwen3.8</a>, <a href=\"https://unsloth.ai/docs/models/glm-5.3-flash\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">GLM-5.3-Flash</a>, <a href=\"https://unsloth.ai/docs/models/kimi-k3\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Kimi K3</a>, <a href=\"https://unsloth.ai/docs/models/qwen-image-2.1\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Qwen-Image-2.1</a>, MiniMax-H3, <a href=\"https://unsloth.ai/docs/models/deepseek-v4\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">DeepSeek-V4</a>, <a href=\"https://unsloth.ai/docs/models/gemma-4\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Gemma 4</a>.</li>\n<li><strong>Agents &amp; Tools:</strong> Use local models with <a href=\"https://unsloth.ai/docs/basics/claude-code\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Claude Code</a>, <a href=\"https://unsloth.ai/docs/basics/codex\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Codex</a>, and <a href=\"https://unsloth.ai/docs/basics/mcp\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">MCP</a>, including tool calling and code execution.</li>\n<li><strong>Browser &amp; Computer use:</strong> Have local LLMs <a href=\"https://unsloth.ai/docs/basics/computer-use\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">edit your desktop</a>, <a href=\"https://unsloth.ai/docs/basics/browser-use\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Edit files &amp; sites</a>, fill out forms, read PDFs</li>\n<li><strong>Sandboxing:</strong> <a href=\"https://unsloth.ai/docs/new/studio/sandboxing-in-unsloth\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Limit file access</a> for commands your model runs.</li>\n<li><strong>Search &amp; RAG:</strong> Use private and unlimited web search, deep research, auto-compaction (rolling context window) and RAG.</li>\n<li><strong>Image and video:</strong> Run and train <a href=\"https://unsloth.ai/docs/basics/diffusion-image\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">image</a> and video diffusion or multimodal models</li>\n<li><strong>Remote &amp; LAN:</strong> Access your local models from any device on <a href=\"https://unsloth.ai/docs/basics/lan\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LAN</a> or remotely through secure <a href=\"https://unsloth.ai/docs/basics/how-to-serve-local-llms-anywhere-secure-remote-access-with-cloudflare-and-unsloth\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Cloudflare</a> HTTPS.</li>\n<li><strong>API:</strong> Serve models through an <a href=\"https://unsloth.ai/docs/basics/api\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">OpenAI compatible API</a>. Connect your ChatGPT/Codex subscription, Claude and <a href=\"https://unsloth.ai/docs/integrations/connections\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">cloud providers</a></li>\n</ul>\n<h5>Train &amp; Deploy</h5>\n<ul>\n<li><strong>Fine-tuning:</strong> Train LLMs, diffusion, decision, TTS, and embedding models 2× faster with 70% less VRAM with <a href=\"https://unsloth.ai/blog#training\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">no accuracy loss</a></li>\n<li><strong>Complete support:</strong> Supports <a href=\"https://unsloth.ai/docs/get-started/reinforcement-learning-rl-guide\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">reinforcement learning</a>, LoRA, QLoRA, full fine tuning, pretraining, RL, GRPO, DPO, and FP8.</li>\n<li><strong>Export &amp; Deploy:</strong> <a href=\"https://unsloth.ai/docs/new/studio/export\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Export</a> or Deploy models including <a href=\"https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-gguf\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">GGUF</a>, NVFP4, FP8 and more formats.</li>\n<li><strong>Datasets:</strong> Build datasets from PDFs, CSVs, DOCX files, and more with <a href=\"https://unsloth.ai/docs/new/studio/data-recipe\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Data Recipes</a>.</li>\n</ul>",
+    "html": "<p>Unsloth works on <strong>Windows, Linux, WSL</strong> and <strong>macOS</strong>. We support <strong>Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs</strong> and the <strong>Vulkan</strong> backend.</p>\n<h5>Run &amp; Build with AI</h5>\n<ul>\n<li>Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, audio models: <a href=\"https://unsloth.ai/docs/models/qwen4\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Qwen4</a>, <a href=\"https://unsloth.ai/docs/models/qwen3.8\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Qwen3.8</a>, <a href=\"https://unsloth.ai/docs/models/glm-5.3-flash\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">GLM-5.3-Flash</a>, <a href=\"https://unsloth.ai/docs/models/kimi-k3\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Kimi K3</a>, <a href=\"https://unsloth.ai/docs/models/qwen-image-2.1\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Qwen-Image-2.1</a>, MiniMax-H3, <a href=\"https://unsloth.ai/docs/models/deepseek-v4\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">DeepSeek-V4</a>, <a href=\"https://unsloth.ai/docs/models/gemma-4\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Gemma 4</a>.</li>\n<li><strong>Agents &amp; Tools:</strong> Use local models with <a href=\"https://unsloth.ai/docs/basics/claude-code\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Claude Code</a>, <a href=\"https://unsloth.ai/docs/basics/codex\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Codex</a>, and <a href=\"https://unsloth.ai/docs/basics/mcp\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">MCP</a>, including tool calling and code execution.</li>\n<li><strong>Browser &amp; Computer use:</strong> Have local LLMs <a href=\"https://unsloth.ai/docs/basics/computer-use\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">edit your desktop</a>, <a href=\"https://unsloth.ai/docs/basics/browser-use\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Edit files &amp; sites</a>, fill out forms, read PDFs</li>\n<li><strong>Sandboxing:</strong> <a href=\"https://unsloth.ai/docs/new/studio/sandboxing-in-unsloth\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Limit file access</a> for commands your model runs.</li>\n<li><strong>Search &amp; RAG:</strong> Use private and unlimited web search, deep research, auto-compaction (rolling context window) and RAG.</li>\n<li><strong>Image and video:</strong> Run and train <a href=\"https://unsloth.ai/docs/basics/diffusion-image\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">image</a> and video diffusion or multimodal models</li>\n<li><strong>Remote &amp; LAN:</strong> Access your local models from any device on <a href=\"https://unsloth.ai/docs/basics/lan\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">LAN</a> or remotely through secure <a href=\"https://unsloth.ai/docs/basics/how-to-serve-local-llms-anywhere-secure-remote-access-with-cloudflare-and-unsloth\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Cloudflare</a> HTTPS.</li>\n<li><strong>API:</strong> Serve models through an <a href=\"https://unsloth.ai/docs/basics/api\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">OpenAI compatible API</a>. Connect your ChatGPT/Codex subscription, Claude and <a href=\"https://unsloth.ai/docs/integrations/connections\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">cloud providers</a></li>\n</ul>\n<h5>Train &amp; Deploy</h5>\n<ul>\n<li><strong>Fine-tuning:</strong> Train LLMs, diffusion, decision, TTS, and embedding models 2× faster with 70% less VRAM with <a href=\"https://unsloth.ai/blog#training\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">no accuracy loss</a></li>\n<li><strong>Complete support:</strong> Supports <a href=\"https://unsloth.ai/docs/get-started/reinforcement-learning-rl-guide\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">reinforcement learning</a>, LoRA, QLoRA, full fine tuning, pretraining, RL, GRPO, DPO, and FP8.</li>\n<li><strong>Export &amp; Deploy:</strong> <a href=\"https://unsloth.ai/docs/new/studio/export\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Export</a> or Deploy models including <a href=\"https://unsloth.ai/docs/basics/inference-and-deployment/saving-to-gguf\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">GGUF</a>, NVFP4, FP8 and more formats.</li>\n<li><strong>Datasets:</strong> Build datasets from PDFs, CSVs, DOCX files, and more with <a href=\"https://unsloth.ai/docs/new/studio/data-recipe\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Data Recipes</a>.</li>\n</ul>",
     "truncated": false,
-    "chars": 2646
+    "chars": 2705
    }
   },
-  "headings": 40,
+  "headings": 38,
   "processor": 4,
-  "fetched_at": "2026-11-25T12:58:01.477Z",
-  "checked_at": "2026-12-03T11:40:46.703Z"
+  "fetched_at": "2026-12-04T08:01:13.704Z",
+  "checked_at": "2026-12-04T08:01:13.704Z"
  },
  "contributors": {
   "count": 494,
@@ -96,5 +96,5 @@
   "anon": true,
   "fetched_at": "2026-11-30T21:25:58.645Z"
  },
- "details_checked_at": "2026-12-03T11:40:46.703Z"
+ "details_checked_at": "2026-12-04T08:01:13.704Z"
 }

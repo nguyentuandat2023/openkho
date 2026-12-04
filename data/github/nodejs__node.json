@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-03T11:38:10.397Z",
+ "fetched_at": "2026-12-04T07:58:46.905Z",
  "meta": {
   "name": "node",
   "owner": "nodejs",
@@ -33,14 +33,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 123829,
-  "forks": 37936,
-  "watchers": 3050,
+  "stars": 123858,
+  "forks": 37942,
+  "watchers": 3053,
   "open_issues": 1298,
   "open_prs": null,
   "created_at": "2014-11-26T19:57:11Z",
-  "pushed_at": "2026-12-03T09:41:22Z",
-  "updated_at": "2026-12-03T11:35:12Z",
+  "pushed_at": "2026-12-03T23:48:43Z",
+  "updated_at": "2026-12-04T07:46:12Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -49,30 +49,30 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 1713383,
+  "size_kb": 1713665,
   "og_image": "https://opengraph.githubassets.com/1/nodejs/node",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 42938,
+  "length": 43266,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Download",
-    "html": "<p>Binaries, installers, and source tarballs are available at\n<a href=\"https://nodejs.org/en/download/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/en/download/</a>.</p>\n<h6>Current and LTS releases</h6>\n<p><a href=\"https://nodejs.org/download/release/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/download/release/</a></p>\n<p>The <a href=\"https://nodejs.org/download/release/latest/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">latest</a> directory is an\nalias for the latest Current release. The latest-<em>codename</em> directory is an\nalias for the latest release from an LTS line. For example, the\n<a href=\"https://nodejs.org/download/release/latest-hydrogen/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">latest-hydrogen</a>\ndirectory contains the latest Hydrogen (Node.js 18) release.</p>\n<h6>Nightly releases</h6>\n<p><a href=\"https://nodejs.org/download/nightly/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/download/nightly/</a></p>\n<p>Each directory and filename includes the version (e.g., <code>v22.0.0</code>),\nfollowed by the UTC date (e.g., <code>20240424</code> for April 24, 2024),\nand the short commit SHA of the HEAD of the release (e.g., <code>ddd0a9e494</code>).\nFor instance, a full directory name might look like <code>v22.0.0-nightly20240424ddd0a9e494</code>.</p>\n<h6>API documentation</h6>\n<p>Documentation for the latest Current release is at <a href=\"https://nodejs.org/api/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/api/</a>.\nVersion-specific documentation is available in each release directory in the\n<em>docs</em> subdirectory. Version-specific documentation is also at\n<a href=\"https://nodejs.org/download/docs/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/download/docs/</a>.</p>",
+    "html": "<p>Binaries, installers, and source tarballs are available at\n<a href=\"https://nodejs.org/en/download/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/en/download/</a>.</p>\n<h6>LTS, Current and Alpha releases</h6>\n<p><a href=\"https://nodejs.org/download/release/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/download/release/</a></p>\n<p>The latest-<em>codename</em> directory is an alias for the latest LTS release.\nFor example, the\n<a href=\"https://nodejs.org/download/release/latest-lithium/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">latest-lithium</a>\ndirectory contains the latest Lithium (Node.js 26) release.</p>\n<p>The <a href=\"https://nodejs.org/download/release/latest/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">latest</a> directory is an\nalias for the latest release, not including Alpha releases. The latest release\nis also an LTS release during an active Alpha phase, otherwise it is the Current\nrelease.</p>\n<p>The latest-<em>vn.x</em> directories are aliases for the corresponding latest\nrelease of each <code>vn.x</code> release line. During an active Alpha phase,\nthe alias is equivalent to the latest Alpha release.</p>\n<h6>Nightly releases</h6>\n<p><a href=\"https://nodejs.org/download/nightly/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/download/nightly/</a></p>\n<p>Each directory and filename includes the version (e.g., <code>v22.0.0</code>),\nfollowed by the UTC date (e.g., <code>20240424</code> for April 24, 2024),\nand the short commit SHA of the HEAD of the release (e.g., <code>ddd0a9e494</code>).\nFor instance, a full directory name might look like <code>v22.0.0-nightly20240424ddd0a9e494</code>.</p>\n<h6>API documentation</h6>\n<p>Documentation for the latest Current release is at <a href=\"https://nodejs.org/api/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/api/</a>.\nVersion-specific documentation is available in each release directory in the\n<em>docs</em> subdirectory. Version-specific documentation is also at\n<a href=\"https://nodejs.org/download/docs/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">https://nodejs.org/download/docs/</a>.</p>",
     "truncated": false,
-    "chars": 1155
+    "chars": 1470
    },
    "usage": null,
    "features": null
   },
   "headings": 23,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:25.117Z",
-  "checked_at": "2026-12-03T11:40:51.220Z"
+  "fetched_at": "2026-12-04T08:01:17.850Z",
+  "checked_at": "2026-12-04T08:01:17.850Z"
  },
  "contributors": {
   "count": 4585,
@@ -80,5 +80,5 @@
   "anon": true,
   "fetched_at": "2026-12-02T09:08:43.916Z"
  },
- "details_checked_at": "2026-12-03T11:40:51.220Z"
+ "details_checked_at": "2026-12-04T08:01:17.850Z"
 }
