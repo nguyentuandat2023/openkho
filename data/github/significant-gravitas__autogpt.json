@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-05T07:43:23.766Z",
+ "fetched_at": "2026-12-05T17:14:21.732Z",
  "meta": {
   "name": "AutoGPT",
   "owner": "Significant-Gravitas",
@@ -20,8 +20,10 @@
   "languages": null,
   "topics": [
    "agentic-ai",
+   "agentic-workflow",
    "agents",
    "ai",
+   "ai-agent-builder",
    "ai-agents",
    "artificial-intelligence",
    "automation",
@@ -31,6 +33,7 @@
    "llama-api",
    "llm",
    "mcp",
+   "mcp-client",
    "no-code",
    "openai",
    "python",
@@ -41,14 +44,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 188280,
-  "forks": 45813,
+  "stars": 188288,
+  "forks": 45812,
   "watchers": 1518,
   "open_issues": 837,
   "open_prs": null,
   "created_at": "2023-03-16T09:21:07Z",
-  "pushed_at": "2026-12-05T07:39:45Z",
-  "updated_at": "2026-12-05T07:41:52Z",
+  "pushed_at": "2026-12-05T16:00:06Z",
+  "updated_at": "2026-12-05T16:43:54Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -57,7 +60,7 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": true,
-  "size_kb": 703458,
+  "size_kb": 704633,
   "og_image": "https://opengraph.githubassets.com/1/Significant-Gravitas/AutoGPT",
   "custom_og_image": false
  },
@@ -80,7 +83,7 @@
   "headings": 12,
   "processor": 4,
   "fetched_at": "2026-11-17T11:56:19.043Z",
-  "checked_at": "2026-12-05T07:47:23.302Z"
+  "checked_at": "2026-12-05T17:18:55.931Z"
  },
  "contributors": {
   "count": 882,
@@ -88,5 +91,5 @@
   "anon": true,
   "fetched_at": "2026-11-30T21:25:43.666Z"
  },
- "details_checked_at": "2026-12-05T07:47:23.302Z"
+ "details_checked_at": "2026-12-05T17:18:55.931Z"
 }

@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-12-05T07:49:09.471Z",
+ "computed_at": "2026-12-05T17:20:36.330Z",
  "curated_missing_github_id": [],
  "missing_contributors": 2362,
  "stale_over_48h": [
@@ -39,14 +39,10 @@
   "bookwjitchieni1986/blender-ai-mcp-addon",
   "umbra0688/windows-clipboard-manager-sync",
   "realdody/americas-recomp",
-  "ItsNotRexed/Leonida",
   "hatsunemiku-ai/google-one-tools",
   "LooperSalty/AnyXboxX",
   "cachedarknorth54/wolfram-alpha-pro-win",
-  "Fadiperez71/substance-painter-win",
-  "LongNorth1998/charles-proxy-win",
   "Jnikitin06/pioneer-dj-rekordbox-win",
-  "JieFedorov81/runway-ml-pro-win",
   "Mahmoudp06/serato-dj-suite-win",
   "darthvader097br-ctrl/acronis-standalone-bundle",
   "mohidur2005/abbyy-finereader-pdf",
@@ -72,7 +68,6 @@
   "samiirnor0-arch/clion-ide",
   "parthivvinod95-blip/clion-desktop",
   "WezTerp/daemon-pro",
-  "BhaveshPham/tableau-prep-win",
   "Speedydx/delta-force-trainer",
   "gaichayoubb-hub/directory-opus-utility",
   "Gobjb/directory-opus-launch",
@@ -93,7 +88,6 @@
   "bo-design8152/filmora-win",
   "Fitzner88/microsoft-project",
   "jorgezaltoo-design/microsoft-visio",
-  "Cloudcode04/runway-ml-pro-win",
   "Bagussa998/affinity-designer-2-win",
   "njoniktu5/microstation-utility",
   "emekayang2003/substance-painter-win",
@@ -106,15 +100,12 @@
   "rahul9350125/photo-commander",
   "dongarenikhilit047-star/portfolio-rebalancer",
   "Jxue907/mathcad-prime-win",
-  "bluepatchproxy/cableguys-shaperbox-3-win",
   "Juanlabs1989/descript-pro-win",
   "purvprajapati2504-design/premiere-pro-video-editor",
   "monicaellis48/jetbrains-intellij-idea-win",
   "alexeytarasov8/jetbrains-pycharm-professional-win",
   "Nilespand/tableau-desktop-win",
   "andrewpandey/total-commander-win",
-  "Clientplus1990/streamlabs-desktop-win",
-  "christinaarslan01/output-portal-win",
   "deep-patch-true/synchro-arts-revoice-pro-5-win",
   "loudonline/metatrader-5-pro-win",
   "YASIRCAMPBELL2/acrobat-pro-win",
@@ -152,6 +143,7 @@
   "Umbra9179/clipboard-history-manager-windows",
   "Marvisak/VIctory",
   "LeonidaReforge/Leonida",
+  "ProjectLeonidaL/leonida",
   "edsuuu/VI-BR-PORT",
   "ZigZagBoi1/ScarlettPort",
   "uiliannn/VItoriaBr",
@@ -202,7 +194,15 @@
   "Delta-0126/unity-game-modding-framework",
   "elkar5334/thunderstore-mod-manager",
   "grid576/windows-game-mod-manager",
-  "nova70-svg/windows-game-mod-manager"
+  "nova70-svg/windows-game-mod-manager",
+  "vigil58432/starfield-skyrim-fallout-mod-load-order-manager",
+  "Flintcode12-gif/windows-game-modlist-installer",
+  "Ivory153/path-of-exile-build-planner",
+  "willow58-lab/path-of-exile-price-checker",
+  "pixel-1396/oldschool-runescape-client",
+  "Nova0684/ffxiv-windows-launcher",
+  "Glyph209/multiworld-game-randomizer-windows",
+  "Zero-978/open-source-rts-game-engine"
  ],
  "low_quality_coverage": 8,
  "insufficient_trending": 0,
@@ -408,11 +408,6 @@
    "status": "blocked"
   },
   {
-   "id": "ItsNotRexed/Leonida",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "LooperSalty/AnyXboxX",
    "origin": "radar",
    "status": "blocked"
@@ -423,27 +418,12 @@
    "status": "not_found"
   },
   {
-   "id": "Fadiperez71/substance-painter-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "LongNorth1998/charles-proxy-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "brcly/TuxBox",
    "origin": "radar",
    "status": "blocked"
   },
   {
    "id": "Jnikitin06/pioneer-dj-rekordbox-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "JieFedorov81/runway-ml-pro-win",
    "origin": "radar",
    "status": "not_found"
   },
@@ -573,11 +553,6 @@
    "status": "not_found"
   },
   {
-   "id": "BhaveshPham/tableau-prep-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "Speedydx/delta-force-trainer",
    "origin": "radar",
    "status": "not_found"
@@ -678,11 +653,6 @@
    "status": "not_found"
   },
   {
-   "id": "Cloudcode04/runway-ml-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "Bagussa998/affinity-designer-2-win",
    "origin": "radar",
    "status": "not_found"
@@ -743,11 +713,6 @@
    "status": "not_found"
   },
   {
-   "id": "bluepatchproxy/cableguys-shaperbox-3-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "Juanlabs1989/descript-pro-win",
    "origin": "radar",
    "status": "not_found"
@@ -774,16 +739,6 @@
   },
   {
    "id": "andrewpandey/total-commander-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Clientplus1990/streamlabs-desktop-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "christinaarslan01/output-portal-win",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1809,21 +1764,9 @@
  ],
  "anomalies": [
   {
-   "id": "ohmyzsh/ohmyzsh",
-   "reasons": [
-    "+302 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "BurntSushi/ripgrep",
-   "reasons": [
-    "+353 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "sveltejs/svelte",
    "reasons": [
-    "+414 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+400 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1853,7 +1796,13 @@
   {
    "id": "alibaba/open-code-review",
    "reasons": [
-    "+1.332 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.315 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "beautifulrem/forge-neo-remi",
+   "reasons": [
+    "+1.364 sao nhưng chỉ +3 fork trong cùng kỳ"
    ]
   },
   {
@@ -1883,7 +1832,7 @@
   {
    "id": "Folkbench/folkbench",
    "reasons": [
-    "+2.050 sao nhưng chỉ +4 fork trong cùng kỳ"
+    "+2.100 sao nhưng chỉ +6 fork trong cùng kỳ"
    ]
   },
   {
@@ -1913,7 +1862,7 @@
   {
    "id": "byted-technologies/.github",
    "reasons": [
-    "repo mới với 3.966 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 3.965 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -2045,7 +1994,7 @@
   {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+459 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+461 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2057,7 +2006,7 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+619 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+622 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2159,13 +2108,13 @@
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "+318 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+351 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "vanh83ec-sys/aigc-paper-rewrite",
    "reasons": [
-    "repo mới với 318 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 319 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
@@ -2423,7 +2372,7 @@
   {
    "id": "syncproxybyte/crystaldiskinfo-pro",
    "reasons": [
-    "repo mới với 337 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 338 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -2551,23 +2500,30 @@
    "reasons": [
     "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
+  },
+  {
+   "id": "wrong-nebula/forma",
+   "reasons": [
+    "rất ít người đóng góp (12) so với tốc độ tăng sao"
+   ]
+  },
+  {
+   "id": "GTA-Vl-Port-PC/.github",
+   "reasons": [
+    "+713 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "okimesem1983/blender-ai-mcp-addon",
+   "reasons": [
+    "+730 sao nhưng chỉ +2 fork trong cùng kỳ"
+   ]
   }
  ],
  "published_changes": {
-  "added": [
-   {
-    "gid": "1479797392",
-    "full_name": "seeARMS/keystone"
-   }
-  ],
-  "removed": [
-   {
-    "gid": "1359963149",
-    "full_name": "qingjian-team/qingjian",
-    "why": "trạng thái not_found"
-   }
-  ],
-  "kept": 599
+  "added": [],
+  "removed": [],
+  "kept": 600
  },
  "suppressed_clusters": [
   {
@@ -2644,36 +2600,28 @@
   },
   {
    "cluster": "campaign-2026-11-21-436",
-   "reason": "Một trong 35 repo khác tên do 35 tài khoản tạo gần như cùng lúc, cùng khoảng 436–446 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "reason": "Một trong 27 repo khác tên do 27 tài khoản tạo gần như cùng lúc, cùng khoảng 436–446 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
    "repos": [
     "cachedarknorth54/wolfram-alpha-pro-win",
-    "Fadiperez71/substance-painter-win",
-    "LongNorth1998/charles-proxy-win",
     "Jnikitin06/pioneer-dj-rekordbox-win",
-    "JieFedorov81/runway-ml-pro-win",
     "Mahmoudp06/serato-dj-suite-win",
-    "BhaveshPham/tableau-prep-win",
     "Joanegorov01/capture-one-pro-win",
     "Morriswawan05/elevenlabs-pro-win",
     "Shellsmall/mathway-premium-win",
     "fernandeslokesh10/figma-desktop-win",
     "birddebug/cinema-4d-win",
     "bo-design8152/filmora-win",
-    "Cloudcode04/runway-ml-pro-win",
     "Bagussa998/affinity-designer-2-win",
     "emekayang2003/substance-painter-win",
     "Wojcik1999/rob-run-menu-win",
     "Mnowak64/iobit-uninstaller-pro-win",
     "NileshLiu/acrobat-dc-win",
     "Jxue907/mathcad-prime-win",
-    "bluepatchproxy/cableguys-shaperbox-3-win",
     "Juanlabs1989/descript-pro-win",
     "monicaellis48/jetbrains-intellij-idea-win",
     "alexeytarasov8/jetbrains-pycharm-professional-win",
     "Nilespand/tableau-desktop-win",
     "andrewpandey/total-commander-win",
-    "Clientplus1990/streamlabs-desktop-win",
-    "christinaarslan01/output-portal-win",
     "deep-patch-true/synchro-arts-revoice-pro-5-win",
     "loudonline/metatrader-5-pro-win",
     "YASIRCAMPBELL2/acrobat-pro-win",
@@ -2758,7 +2706,7 @@
   },
   {
    "cluster": "campaign-2026-11-28-327",
-   "reason": "Một trong 56 repo khác tên do 55 tài khoản tạo gần như cùng lúc, cùng khoảng 327–337 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "reason": "Một trong 56 repo khác tên do 55 tài khoản tạo gần như cùng lúc, cùng khoảng 327–338 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
    "repos": [
     "Proxylab2001/reclass-net",
     "vargaszachary/reason-13-suite",
