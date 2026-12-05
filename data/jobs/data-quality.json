@@ -1,7 +1,7 @@
 {
- "computed_at": "2026-12-05T00:02:58.461Z",
+ "computed_at": "2026-12-05T07:49:09.471Z",
  "curated_missing_github_id": [],
- "missing_contributors": 2363,
+ "missing_contributors": 2362,
  "stale_over_48h": [
   "waligoraamodio288-rgb/hongguo-desktop-releases",
   "shogunakatsukiremedy/capri-ai-desktop",
@@ -47,7 +47,6 @@
   "LongNorth1998/charles-proxy-win",
   "Jnikitin06/pioneer-dj-rekordbox-win",
   "JieFedorov81/runway-ml-pro-win",
-  "debugdigital677/descript-pro-win",
   "Mahmoudp06/serato-dj-suite-win",
   "darthvader097br-ctrl/acronis-standalone-bundle",
   "mohidur2005/abbyy-finereader-pdf",
@@ -85,7 +84,6 @@
   "Bishmendark123/frp-launch-tool",
   "23080960124/ibm-spss-statistics",
   "Joanegorov01/capture-one-pro-win",
-  "WebShort/unreal-5-4-win",
   "Morriswawan05/elevenlabs-pro-win",
   "abj-a11y/landr-plugin-bundle",
   "Shellsmall/mathway-premium-win",
@@ -93,42 +91,30 @@
   "ayux777/metatrader-5-bot",
   "birddebug/cinema-4d-win",
   "bo-design8152/filmora-win",
-  "bearclicache812/insomnia-pro-win",
   "Fitzner88/microsoft-project",
   "jorgezaltoo-design/microsoft-visio",
   "Cloudcode04/runway-ml-pro-win",
   "Bagussa998/affinity-designer-2-win",
   "njoniktu5/microstation-utility",
   "emekayang2003/substance-painter-win",
-  "samir-cai/nitro-pro-win",
   "Wojcik1999/rob-run-menu-win",
   "eastspaper6-cmyk/ninjatrader-bot",
   "Mnowak64/iobit-uninstaller-pro-win",
   "NileshLiu/acrobat-dc-win",
-  "Snow-clienT-best1/microsoft-excel-vcardconverter-win",
   "varunbumra09-bot/ph-downer",
-  "LuisDesai/trimble-sketchup-win",
   "vinujak/phantom-blade-zero-modifier",
-  "igwei/topaz-video-ai-win",
-  "pilpay29/izotope-nectar-4-win",
   "rahul9350125/photo-commander",
   "dongarenikhilit047-star/portfolio-rebalancer",
   "Jxue907/mathcad-prime-win",
-  "logbor2000/adobe-photoshop-elements-win",
   "bluepatchproxy/cableguys-shaperbox-3-win",
   "Juanlabs1989/descript-pro-win",
-  "Fire-snow-07/spectrasonics-stylus-rmx-win",
   "purvprajapati2504-design/premiere-pro-video-editor",
-  "NaHamilton/toontrack-superior-drummer-win",
   "monicaellis48/jetbrains-intellij-idea-win",
-  "Roagu1lar/autodesk-fusion-360-win",
   "alexeytarasov8/jetbrains-pycharm-professional-win",
   "Nilespand/tableau-desktop-win",
   "andrewpandey/total-commander-win",
   "Clientplus1990/streamlabs-desktop-win",
   "christinaarslan01/output-portal-win",
-  "Hasanturner/discord-nitro-premium-win",
-  "Cool-east811/presonus-studio-one-win",
   "deep-patch-true/synchro-arts-revoice-pro-5-win",
   "loudonline/metatrader-5-pro-win",
   "YASIRCAMPBELL2/acrobat-pro-win",
@@ -136,7 +122,6 @@
   "buildpixelwind/photoshop-win",
   "Aroralayla99/capcut-seedance-win",
   "Fast-black-tech5681/archicad-win",
-  "volkov-ping/camtasia-win",
   "cr4zyp4ul/quicken-deluxe",
   "jomicat1989-dotcom/rust-external-trainer-tool",
   "jshami391-bit/scrcpy-screen-mirroring",
@@ -202,11 +187,31 @@
   "soren92/gta-classic-fixes-windows",
   "Void0852/universal-game-upscaler",
   "Wolf4377/directx-game-enhancer",
-  "xeno646/windows-game-shader-injector"
+  "xeno646/windows-game-shader-injector",
+  "Pixel20646/vulkan-directx-compatibility-layer",
+  "raven8546/directdraw-compatibility-wrapper",
+  "Orixnova3899/windows-screen-upscaler",
+  "jadepixel6865/unreal-engine-vr-mod",
+  "Ivory-73/cyberpunk-2077-modding-framework",
+  "plume133/titanfall-2-northstar-client",
+  "Forge2104/subnautica-multiplayer-mod",
+  "teakcode837/skyrim-together-multiplayer",
+  "Orixnova0688/terraria-mod-loader-windows",
+  "Luna44493/dwarf-fortress-tools",
+  "indigo621/kerbal-mod-manager",
+  "Delta-0126/unity-game-modding-framework",
+  "elkar5334/thunderstore-mod-manager",
+  "grid576/windows-game-mod-manager",
+  "nova70-svg/windows-game-mod-manager"
  ],
  "low_quality_coverage": 8,
  "insufficient_trending": 0,
  "not_found": [
+  {
+   "id": "qingjian-team/qingjian",
+   "origin": "radar",
+   "status": "not_found"
+  },
   {
    "id": "waligoraamodio288-rgb/hongguo-desktop-releases",
    "origin": "radar",
@@ -443,11 +448,6 @@
    "status": "not_found"
   },
   {
-   "id": "debugdigital677/descript-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "Mahmoudp06/serato-dj-suite-win",
    "origin": "radar",
    "status": "not_found"
@@ -633,11 +633,6 @@
    "status": "not_found"
   },
   {
-   "id": "WebShort/unreal-5-4-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "Morriswawan05/elevenlabs-pro-win",
    "origin": "radar",
    "status": "not_found"
@@ -673,11 +668,6 @@
    "status": "not_found"
   },
   {
-   "id": "bearclicache812/insomnia-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "Fitzner88/microsoft-project",
    "origin": "radar",
    "status": "not_found"
@@ -708,11 +698,6 @@
    "status": "not_found"
   },
   {
-   "id": "samir-cai/nitro-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "Wojcik1999/rob-run-menu-win",
    "origin": "radar",
    "status": "not_found"
@@ -733,32 +718,12 @@
    "status": "not_found"
   },
   {
-   "id": "Snow-clienT-best1/microsoft-excel-vcardconverter-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "varunbumra09-bot/ph-downer",
    "origin": "radar",
    "status": "not_found"
   },
   {
-   "id": "LuisDesai/trimble-sketchup-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "vinujak/phantom-blade-zero-modifier",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "igwei/topaz-video-ai-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "pilpay29/izotope-nectar-4-win",
    "origin": "radar",
    "status": "not_found"
   },
@@ -778,11 +743,6 @@
    "status": "not_found"
   },
   {
-   "id": "logbor2000/adobe-photoshop-elements-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "bluepatchproxy/cableguys-shaperbox-3-win",
    "origin": "radar",
    "status": "not_found"
@@ -793,27 +753,12 @@
    "status": "not_found"
   },
   {
-   "id": "Fire-snow-07/spectrasonics-stylus-rmx-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "purvprajapati2504-design/premiere-pro-video-editor",
    "origin": "radar",
    "status": "not_found"
   },
   {
-   "id": "NaHamilton/toontrack-superior-drummer-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "monicaellis48/jetbrains-intellij-idea-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Roagu1lar/autodesk-fusion-360-win",
    "origin": "radar",
    "status": "not_found"
   },
@@ -839,16 +784,6 @@
   },
   {
    "id": "christinaarslan01/output-portal-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Hasanturner/discord-nitro-premium-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Cool-east811/presonus-studio-one-win",
    "origin": "radar",
    "status": "not_found"
   },
@@ -884,11 +819,6 @@
   },
   {
    "id": "Fast-black-tech5681/archicad-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "volkov-ping/camtasia-win",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1879,21 +1809,21 @@
  ],
  "anomalies": [
   {
-   "id": "ChromeDevTools/chrome-devtools-mcp",
+   "id": "ohmyzsh/ohmyzsh",
    "reasons": [
-    "+962 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "Stirling-Tools/Stirling-PDF",
-   "reasons": [
-    "+510 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+302 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "BurntSushi/ripgrep",
    "reasons": [
     "+353 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "sveltejs/svelte",
+   "reasons": [
+    "+414 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1923,13 +1853,7 @@
   {
    "id": "alibaba/open-code-review",
    "reasons": [
-    "+1.347 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "beautifulrem/forge-neo-remi",
-   "reasons": [
-    "+1.201 sao nhưng chỉ +3 fork trong cùng kỳ"
+    "+1.332 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1959,7 +1883,7 @@
   {
    "id": "Folkbench/folkbench",
    "reasons": [
-    "+2.015 sao nhưng chỉ +6 fork trong cùng kỳ"
+    "+2.050 sao nhưng chỉ +4 fork trong cùng kỳ"
    ]
   },
   {
@@ -2121,7 +2045,7 @@
   {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+458 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+459 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2133,13 +2057,13 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+614 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+619 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "scottsturrock/mate-wayland-desktop",
    "reasons": [
-    "+380 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 1.284 sao nhưng gần như không có fork (4) và chưa có issue nào"
    ]
   },
   {
@@ -2235,13 +2159,13 @@
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "+305 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+318 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "vanh83ec-sys/aigc-paper-rewrite",
    "reasons": [
-    "repo mới với 317 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 318 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
@@ -2295,109 +2219,109 @@
   {
    "id": "Proxylab2001/reclass-net",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "vargaszachary/reason-13-suite",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Sazheng70/izotope-tonal-balance",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "rochatushar/goodhertz-tupe",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "sulli8873/kitty-terminal-pro",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "weirussell/readcube-papers",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Vi5antoso86/splice-studio",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Saxenamadhav72/asana-desktop-advanced",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "thakurjames/parallels-desktop-19-pro",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "yuri-sethi698/lacerte-tax-2026",
    "reasons": [
-    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "s0ftcli67/canon-dpp-express-pro",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "ShortWolfEast/maxon-redshift-2026",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "rashid-alvarez-79/solidedge-2026-foundation",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Wijay2174/ptc-creo-sketch-3",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "walkerel1f/everything-1-5",
    "reasons": [
-    "+334 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "repo mới với 334 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
    "id": "raymondsantoso77/atlas-vpn-premium",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "theresamorozov/pro-writing-aid-premium",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "greenteamsky/mem-labs-2026",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -2409,225 +2333,237 @@
   {
    "id": "manuelsolutions/typecast-ai-pro",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "reynoldsluis/plugin-alliance-shadow-hills",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+   ]
+  },
+  {
+   "id": "Tusharh619/advanced-ip-scanner-2",
+   "reasons": [
+    "+329 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "ronalde2781/pictory-ai-pro",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "YashRamirez/fakeyou-pro",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "hubscripttrue7044/newfangled-equivocate",
    "reasons": [
-    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "ydang186/newfangled-saturate",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "tobennapavlov73/character-animator-2026",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "rahbar7/bbedit-15",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "robertomoore/drake-tax-2026",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "walkerjoko/lovo-ai-pro-2026",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "susanwojcik2004/dreamweaver-2026",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "SotoAmira/docker-desktop-business",
    "reasons": [
-    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "sandersxiang/vectorworks-landmark-2026",
    "reasons": [
-    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "S3gomez/steelseries-engine-3",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "syncproxybyte/crystaldiskinfo-pro",
    "reasons": [
-    "+337 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 337 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "tree-kernel-west-02/v-ray-7",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "riverstudio29/freepik-ai-pro-2026",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Sah1nmichael05/sandra-platinum-2026",
    "reasons": [
-    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "RizkiM4rtins66/mcdsp-e670-v7",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "ZainabBozkurt/autocad-lt-2026",
    "reasons": [
-    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "nileshgroup1991/izotope-nectar-4",
    "reasons": [
-    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Rituwijaya/topaz-video-ai-5",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+   ]
+  },
+  {
+   "id": "timurbailey/tabnine-pro-2026",
+   "reasons": [
+    "+329 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "queryteamloop1985/adwcleaner-pro",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Sarikasokolov/spitfire-albion-colossus",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "watsonswati500/fig-terminal-pro",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "correiaok4n4/arturia-minilab-3",
    "reasons": [
-    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "shashanks44/play-ht-pro-2026",
    "reasons": [
-    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "sofiamukherjee/antares-auto-tune-pro-x",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "webstudiocode9/pika-art-pro",
    "reasons": [
-    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Sanchezcatherine/hola-vpn-plus",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+   ]
+  },
+  {
+   "id": "WoodsMartin/animate-2026",
+   "reasons": [
+    "+329 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "RizkiM4rtins66/mcdsp-fb-6500-v7",
    "reasons": [
-    "+336 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 336 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "whiteadam6827/acronis-cyber-protect-2026",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "script-lab-true-35/bruno-desktop-pro",
    "reasons": [
-    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "zhu-ellis/loupedeck-ct-software",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "sarvarbekabdupattoyev/dictator-win",
-   "reasons": [
-    "repo mới với 751 sao nhưng gần như không có fork (3) và chưa có issue nào"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   }
  ],
  "published_changes": {
   "added": [
    {
-    "gid": "1481116531",
-    "full_name": "wrong-nebula/forma"
+    "gid": "1479797392",
+    "full_name": "seeARMS/keystone"
    }
   ],
   "removed": [
    {
-    "gid": "1473688332",
-    "full_name": "readmet3xt-lab/foxhound",
+    "gid": "1359963149",
+    "full_name": "qingjian-team/qingjian",
     "why": "trạng thái not_found"
    }
   ],
@@ -2707,59 +2643,44 @@
    ]
   },
   {
-   "cluster": "campaign-2026-11-21-434",
-   "reason": "Một trong 50 repo khác tên do 50 tài khoản tạo gần như cùng lúc, cùng khoảng 434–446 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "cluster": "campaign-2026-11-21-436",
+   "reason": "Một trong 35 repo khác tên do 35 tài khoản tạo gần như cùng lúc, cùng khoảng 436–446 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
    "repos": [
     "cachedarknorth54/wolfram-alpha-pro-win",
     "Fadiperez71/substance-painter-win",
     "LongNorth1998/charles-proxy-win",
     "Jnikitin06/pioneer-dj-rekordbox-win",
     "JieFedorov81/runway-ml-pro-win",
-    "debugdigital677/descript-pro-win",
     "Mahmoudp06/serato-dj-suite-win",
     "BhaveshPham/tableau-prep-win",
     "Joanegorov01/capture-one-pro-win",
-    "WebShort/unreal-5-4-win",
     "Morriswawan05/elevenlabs-pro-win",
     "Shellsmall/mathway-premium-win",
     "fernandeslokesh10/figma-desktop-win",
     "birddebug/cinema-4d-win",
     "bo-design8152/filmora-win",
-    "bearclicache812/insomnia-pro-win",
     "Cloudcode04/runway-ml-pro-win",
     "Bagussa998/affinity-designer-2-win",
     "emekayang2003/substance-painter-win",
-    "samir-cai/nitro-pro-win",
     "Wojcik1999/rob-run-menu-win",
     "Mnowak64/iobit-uninstaller-pro-win",
     "NileshLiu/acrobat-dc-win",
-    "Snow-clienT-best1/microsoft-excel-vcardconverter-win",
-    "LuisDesai/trimble-sketchup-win",
-    "igwei/topaz-video-ai-win",
-    "pilpay29/izotope-nectar-4-win",
     "Jxue907/mathcad-prime-win",
-    "logbor2000/adobe-photoshop-elements-win",
     "bluepatchproxy/cableguys-shaperbox-3-win",
     "Juanlabs1989/descript-pro-win",
-    "Fire-snow-07/spectrasonics-stylus-rmx-win",
-    "NaHamilton/toontrack-superior-drummer-win",
     "monicaellis48/jetbrains-intellij-idea-win",
-    "Roagu1lar/autodesk-fusion-360-win",
     "alexeytarasov8/jetbrains-pycharm-professional-win",
     "Nilespand/tableau-desktop-win",
     "andrewpandey/total-commander-win",
     "Clientplus1990/streamlabs-desktop-win",
     "christinaarslan01/output-portal-win",
-    "Hasanturner/discord-nitro-premium-win",
-    "Cool-east811/presonus-studio-one-win",
     "deep-patch-true/synchro-arts-revoice-pro-5-win",
     "loudonline/metatrader-5-pro-win",
     "YASIRCAMPBELL2/acrobat-pro-win",
     "aminatapolat/plugin-alliance-mega-bundle-win",
     "buildpixelwind/photoshop-win",
     "Aroralayla99/capcut-seedance-win",
-    "Fast-black-tech5681/archicad-win",
-    "volkov-ping/camtasia-win"
+    "Fast-black-tech5681/archicad-win"
    ]
   },
   {
@@ -2837,7 +2758,7 @@
   },
   {
    "cluster": "campaign-2026-11-28-327",
-   "reason": "Một trong 53 repo khác tên do 52 tài khoản tạo gần như cùng lúc, cùng khoảng 327–337 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "reason": "Một trong 56 repo khác tên do 55 tài khoản tạo gần như cùng lúc, cùng khoảng 327–337 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
    "repos": [
     "Proxylab2001/reclass-net",
     "vargaszachary/reason-13-suite",
@@ -2860,6 +2781,7 @@
     "ramos7276/kubernetes-desktop-pro",
     "manuelsolutions/typecast-ai-pro",
     "reynoldsluis/plugin-alliance-shadow-hills",
+    "Tusharh619/advanced-ip-scanner-2",
     "ronalde2781/pictory-ai-pro",
     "YashRamirez/fakeyou-pro",
     "hubscripttrue7044/newfangled-equivocate",
@@ -2880,6 +2802,7 @@
     "ZainabBozkurt/autocad-lt-2026",
     "nileshgroup1991/izotope-nectar-4",
     "Rituwijaya/topaz-video-ai-5",
+    "timurbailey/tabnine-pro-2026",
     "queryteamloop1985/adwcleaner-pro",
     "Sarikasokolov/spitfire-albion-colossus",
     "watsonswati500/fig-terminal-pro",
@@ -2888,6 +2811,7 @@
     "sofiamukherjee/antares-auto-tune-pro-x",
     "webstudiocode9/pika-art-pro",
     "Sanchezcatherine/hola-vpn-plus",
+    "WoodsMartin/animate-2026",
     "RizkiM4rtins66/mcdsp-fb-6500-v7",
     "whiteadam6827/acronis-cyber-protect-2026",
     "script-lab-true-35/bruno-desktop-pro",
