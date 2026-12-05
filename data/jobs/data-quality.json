@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-12-05T17:20:36.330Z",
+ "computed_at": "2026-12-05T23:23:06.860Z",
  "curated_missing_github_id": [],
  "missing_contributors": 2362,
  "stale_over_48h": [
@@ -41,7 +41,6 @@
   "realdody/americas-recomp",
   "hatsunemiku-ai/google-one-tools",
   "LooperSalty/AnyXboxX",
-  "cachedarknorth54/wolfram-alpha-pro-win",
   "Jnikitin06/pioneer-dj-rekordbox-win",
   "Mahmoudp06/serato-dj-suite-win",
   "darthvader097br-ctrl/acronis-standalone-bundle",
@@ -78,19 +77,14 @@
   "Yummy2288/fonetrans-desktop-utility",
   "Bishmendark123/frp-launch-tool",
   "23080960124/ibm-spss-statistics",
-  "Joanegorov01/capture-one-pro-win",
-  "Morriswawan05/elevenlabs-pro-win",
   "abj-a11y/landr-plugin-bundle",
   "Shellsmall/mathway-premium-win",
   "fernandeslokesh10/figma-desktop-win",
   "ayux777/metatrader-5-bot",
   "birddebug/cinema-4d-win",
-  "bo-design8152/filmora-win",
   "Fitzner88/microsoft-project",
   "jorgezaltoo-design/microsoft-visio",
-  "Bagussa998/affinity-designer-2-win",
   "njoniktu5/microstation-utility",
-  "emekayang2003/substance-painter-win",
   "Wojcik1999/rob-run-menu-win",
   "eastspaper6-cmyk/ninjatrader-bot",
   "Mnowak64/iobit-uninstaller-pro-win",
@@ -100,19 +94,12 @@
   "rahul9350125/photo-commander",
   "dongarenikhilit047-star/portfolio-rebalancer",
   "Jxue907/mathcad-prime-win",
-  "Juanlabs1989/descript-pro-win",
   "purvprajapati2504-design/premiere-pro-video-editor",
   "monicaellis48/jetbrains-intellij-idea-win",
   "alexeytarasov8/jetbrains-pycharm-professional-win",
   "Nilespand/tableau-desktop-win",
   "andrewpandey/total-commander-win",
   "deep-patch-true/synchro-arts-revoice-pro-5-win",
-  "loudonline/metatrader-5-pro-win",
-  "YASIRCAMPBELL2/acrobat-pro-win",
-  "aminatapolat/plugin-alliance-mega-bundle-win",
-  "buildpixelwind/photoshop-win",
-  "Aroralayla99/capcut-seedance-win",
-  "Fast-black-tech5681/archicad-win",
   "cr4zyp4ul/quicken-deluxe",
   "jomicat1989-dotcom/rust-external-trainer-tool",
   "jshami391-bit/scrcpy-screen-mirroring",
@@ -202,7 +189,20 @@
   "pixel-1396/oldschool-runescape-client",
   "Nova0684/ffxiv-windows-launcher",
   "Glyph209/multiworld-game-randomizer-windows",
-  "Zero-978/open-source-rts-game-engine"
+  "Zero-978/open-source-rts-game-engine",
+  "elkar84/openxcom-windows-strategy-game",
+  "Moth34342/openjk-star-wars-jedi-engine",
+  "pixel273594/dungeon-keeper-open-source-rts",
+  "Willow-01409/windows-handheld-gaming-companion",
+  "elkar116/windows-gamepad-xinput-emulator",
+  "zero3664/steam-library-manager",
+  "rust504/pc-game-save-backup-manager",
+  "rust923/windows-game-benchmark-frametime-analyzer",
+  "quartzdev-13/universal-rgb-controller",
+  "wispbyte-28/mesh-network-vpn-windows",
+  "Kite725/doom-engine-windows",
+  "Dusk4906/heroes3-open-source-game-engine",
+  "peak21/openttd-transport-tycoon-simulation"
  ],
  "low_quality_coverage": 8,
  "insufficient_trending": 0,
@@ -413,11 +413,6 @@
    "status": "blocked"
   },
   {
-   "id": "cachedarknorth54/wolfram-alpha-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "brcly/TuxBox",
    "origin": "radar",
    "status": "blocked"
@@ -603,16 +598,6 @@
    "status": "not_found"
   },
   {
-   "id": "Joanegorov01/capture-one-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Morriswawan05/elevenlabs-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "abj-a11y/landr-plugin-bundle",
    "origin": "radar",
    "status": "not_found"
@@ -638,11 +623,6 @@
    "status": "not_found"
   },
   {
-   "id": "bo-design8152/filmora-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "Fitzner88/microsoft-project",
    "origin": "radar",
    "status": "not_found"
@@ -653,17 +633,7 @@
    "status": "not_found"
   },
   {
-   "id": "Bagussa998/affinity-designer-2-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "njoniktu5/microstation-utility",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "emekayang2003/substance-painter-win",
    "origin": "radar",
    "status": "not_found"
   },
@@ -713,11 +683,6 @@
    "status": "not_found"
   },
   {
-   "id": "Juanlabs1989/descript-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "purvprajapati2504-design/premiere-pro-video-editor",
    "origin": "radar",
    "status": "not_found"
@@ -744,36 +709,6 @@
   },
   {
    "id": "deep-patch-true/synchro-arts-revoice-pro-5-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "loudonline/metatrader-5-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "YASIRCAMPBELL2/acrobat-pro-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "aminatapolat/plugin-alliance-mega-bundle-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "buildpixelwind/photoshop-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Aroralayla99/capcut-seedance-win",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Fast-black-tech5681/archicad-win",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1690,6 +1625,10 @@
    "to": "Ryze-AI-Adgent/open-seo-mcp-claude-skills"
   },
   {
+   "from": "devswha/ovis",
+   "to": "ovis-sh/ovis"
+  },
+  {
    "from": "danielroe/forges",
    "to": "made-in-common/forges"
   },
@@ -1764,15 +1703,9 @@
  ],
  "anomalies": [
   {
-   "id": "sveltejs/svelte",
-   "reasons": [
-    "+400 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "chatanywhere/GPT_API_free",
    "reasons": [
-    "+354 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+352 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
@@ -1796,19 +1729,13 @@
   {
    "id": "alibaba/open-code-review",
    "reasons": [
-    "+1.315 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.290 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "beautifulrem/forge-neo-remi",
    "reasons": [
-    "+1.364 sao nhưng chỉ +3 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "namannn04/veronica",
-   "reasons": [
-    "+317 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+337 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1832,7 +1759,7 @@
   {
    "id": "Folkbench/folkbench",
    "reasons": [
-    "+2.100 sao nhưng chỉ +6 fork trong cùng kỳ"
+    "+2.026 sao nhưng chỉ +6 fork trong cùng kỳ"
    ]
   },
   {
@@ -1994,7 +1921,7 @@
   {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+461 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+462 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2006,13 +1933,13 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+622 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+624 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "scottsturrock/mate-wayland-desktop",
    "reasons": [
-    "repo mới với 1.284 sao nhưng gần như không có fork (4) và chưa có issue nào"
+    "repo mới với 1.285 sao nhưng gần như không có fork (4) và chưa có issue nào"
    ]
   },
   {
@@ -2108,13 +2035,13 @@
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "+351 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+356 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "vanh83ec-sys/aigc-paper-rewrite",
    "reasons": [
-    "repo mới với 319 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 321 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
@@ -2144,7 +2071,7 @@
   {
    "id": "olgadesign04/mathworks-simscape",
    "reasons": [
-    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -2516,7 +2443,7 @@
   {
    "id": "okimesem1983/blender-ai-mcp-addon",
    "reasons": [
-    "+730 sao nhưng chỉ +2 fork trong cùng kỳ"
+    "+914 sao nhưng chỉ +2 fork trong cùng kỳ"
    ]
   }
  ],
@@ -2599,36 +2526,23 @@
    ]
   },
   {
-   "cluster": "campaign-2026-11-21-436",
-   "reason": "Một trong 27 repo khác tên do 27 tài khoản tạo gần như cùng lúc, cùng khoảng 436–446 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "cluster": "campaign-2026-11-21-440",
+   "reason": "Một trong 14 repo khác tên do 14 tài khoản tạo gần như cùng lúc, cùng khoảng 440–446 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
    "repos": [
-    "cachedarknorth54/wolfram-alpha-pro-win",
     "Jnikitin06/pioneer-dj-rekordbox-win",
     "Mahmoudp06/serato-dj-suite-win",
-    "Joanegorov01/capture-one-pro-win",
-    "Morriswawan05/elevenlabs-pro-win",
     "Shellsmall/mathway-premium-win",
     "fernandeslokesh10/figma-desktop-win",
     "birddebug/cinema-4d-win",
-    "bo-design8152/filmora-win",
-    "Bagussa998/affinity-designer-2-win",
-    "emekayang2003/substance-painter-win",
     "Wojcik1999/rob-run-menu-win",
     "Mnowak64/iobit-uninstaller-pro-win",
     "NileshLiu/acrobat-dc-win",
     "Jxue907/mathcad-prime-win",
-    "Juanlabs1989/descript-pro-win",
     "monicaellis48/jetbrains-intellij-idea-win",
     "alexeytarasov8/jetbrains-pycharm-professional-win",
     "Nilespand/tableau-desktop-win",
     "andrewpandey/total-commander-win",
-    "deep-patch-true/synchro-arts-revoice-pro-5-win",
-    "loudonline/metatrader-5-pro-win",
-    "YASIRCAMPBELL2/acrobat-pro-win",
-    "aminatapolat/plugin-alliance-mega-bundle-win",
-    "buildpixelwind/photoshop-win",
-    "Aroralayla99/capcut-seedance-win",
-    "Fast-black-tech5681/archicad-win"
+    "deep-patch-true/synchro-arts-revoice-pro-5-win"
    ]
   },
   {
