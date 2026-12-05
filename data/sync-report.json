@@ -1,6 +1,6 @@
 {
- "started_at": "2026-12-04T16:59:31.708Z",
- "finished_at": "2026-12-04T17:06:58.520Z",
+ "started_at": "2026-12-04T23:55:04.965Z",
+ "finished_at": "2026-12-05T00:01:27.870Z",
  "mode": "full",
  "token": true,
  "totals": {
@@ -20,82 +20,82 @@
  ],
  "unverified": [],
  "errors": [],
- "snapshots": 189,
+ "snapshots": 250,
  "rate_limit": {
   "search": {
    "limit": 30,
    "remaining": 30,
-   "reset": 1796404078000
+   "reset": 1796428947000
   },
   "core": {
    "limit": 5000,
-   "remaining": 4658,
-   "reset": 1796407300000
+   "remaining": 4653,
+   "reset": 1796432213000
   },
   "graphql": {
    "limit": 5000,
-   "remaining": 4927,
-   "reset": 1796407179000
+   "remaining": 4921,
+   "reset": 1796432139000
   },
   "integration_manifest": {
    "limit": 5000,
    "remaining": 5000,
-   "reset": 1796407618000
+   "reset": 1796432487000
   },
   "source_import": {
    "limit": 100,
    "remaining": 100,
-   "reset": 1796404078000
+   "reset": 1796428947000
   },
   "code_scanning_autofix": {
    "limit": 10,
    "remaining": 10,
-   "reset": 1796404078000
+   "reset": 1796428947000
   },
   "actions_runner_registration": {
    "limit": 10000,
    "remaining": 10000,
-   "reset": 1796407618000
+   "reset": 1796432487000
   },
   "scim": {
    "limit": 15000,
    "remaining": 15000,
-   "reset": 1796407618000
+   "reset": 1796432487000
   },
   "dependency_snapshots": {
    "limit": 100,
    "remaining": 100,
-   "reset": 1796404078000
+   "reset": 1796428947000
   },
   "dependency_sbom": {
    "limit": 100,
    "remaining": 100,
-   "reset": 1796404078000
+   "reset": 1796428947000
   },
   "audit_log": {
    "limit": 1750,
    "remaining": 1750,
-   "reset": 1796407618000
+   "reset": 1796432487000
   },
   "audit_log_streaming": {
    "limit": 15,
    "remaining": 15,
-   "reset": 1796407618000
+   "reset": 1796432487000
   },
   "code_search": {
    "limit": 10,
    "remaining": 10,
-   "reset": 1796404078000
+   "reset": 1796428947000
   },
   "copilot_usage_records": {
    "limit": 1750,
    "remaining": 1750,
-   "reset": 1796407618000
+   "reset": 1796432487000
   },
   "enterprise_token_inventory": {
    "limit": 1750,
    "remaining": 1750,
-   "reset": 1796407618000
+   "reset": 1796432487000
   }
  }
 }

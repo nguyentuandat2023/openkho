@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-04T17:04:43.039Z",
+ "fetched_at": "2026-12-04T23:59:26.236Z",
  "meta": {
   "name": "generative-ai-for-beginners",
   "owner": "microsoft",
@@ -38,14 +38,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 124854,
-  "forks": 67465,
-  "watchers": 1034,
-  "open_issues": 13,
+  "stars": 124866,
+  "forks": 67475,
+  "watchers": 1031,
+  "open_issues": 3,
   "open_prs": null,
   "created_at": "2023-06-19T16:28:59Z",
-  "pushed_at": "2026-12-04T16:59:59Z",
-  "updated_at": "2026-12-04T17:00:35Z",
+  "pushed_at": "2026-12-04T20:16:57Z",
+  "updated_at": "2026-12-04T23:00:13Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -54,30 +54,30 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 6650960,
+  "size_kb": 6650067,
   "og_image": "https://opengraph.githubassets.com/1/microsoft/generative-ai-for-beginners",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 24592,
+  "length": 26883,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Getting Started",
-    "html": "<p>This course has 21 lessons. Each lesson covers its own topic so start wherever you like!</p>\n<p>Lessons are labeled either \"Learn\" lessons explaining a Generative AI concept or \"Build\" lessons that explain a concept and code examples in both <strong>Python</strong> and <strong>TypeScript</strong> when possible.</p>\n<p>For .NET Developers checkout <a href=\"https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Generative AI for Beginners (.NET Edition)</a>!</p>\n<p>Each lesson also includes a \"Keep Learning\" section with additional learning tools.</p>",
+    "html": "<p>This course has 21 lessons. Each lesson covers its own topic so start wherever you like!</p>\n<p>Lessons are labeled either \"Learn\" lessons explaining a Generative AI concept or \"Build\" lessons that explain a concept with code examples in <strong>Python</strong> and <strong>TypeScript</strong> where applicable. Lesson 17 includes <strong>Python</strong> and <strong>.NET</strong> agent examples.</p>\n<p>For .NET Developers checkout <a href=\"https://github.com/microsoft/Generative-AI-for-beginners-dotnet?WT.mc_id=academic-105485-koreyst\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Generative AI for Beginners (.NET Edition)</a>!</p>\n<p>Each lesson also includes a \"Keep Learning\" section with additional learning tools.</p>",
     "truncated": false,
-    "chars": 543
+    "chars": 601
    },
    "usage": null,
    "features": null
   },
   "headings": 21,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:26.051Z",
-  "checked_at": "2026-12-04T17:06:52.958Z"
+  "fetched_at": "2026-12-05T00:01:23.001Z",
+  "checked_at": "2026-12-05T00:01:23.001Z"
  },
  "contributors": {
   "count": 168,
@@ -85,5 +85,5 @@
   "anon": true,
   "fetched_at": "2026-12-02T09:08:45.851Z"
  },
- "details_checked_at": "2026-12-04T17:06:52.958Z"
+ "details_checked_at": "2026-12-05T00:01:23.001Z"
 }
