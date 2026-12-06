@@ -1,11 +1,12 @@
 {
- "computed_at": "2026-12-06T03:58:19.142Z",
+ "computed_at": "2026-12-06T13:36:47.049Z",
  "curated_missing_github_id": [],
- "missing_contributors": 2365,
+ "missing_contributors": 2367,
  "stale_over_48h": [
   "waligoraamodio288-rgb/hongguo-desktop-releases",
   "shogunakatsukiremedy/capri-ai-desktop",
   "Ebony-Vinyl/EAC-design-world",
+  "Banan1cee/whale_girl",
   "findavoulot1973/Blender-AI-MCP-Suite",
   "credoksopho1984/blender-ai-copilot-studio",
   "baiblinocun1986/blender-ai-copilot-hub",
@@ -15,22 +16,22 @@
   "fumbdendade19718/blender-ai-copilot-desk",
   "tiobeharxi1987/blender-ai-copilot-flow",
   "zovulrira1974/blender-ai-copilot-assets",
-  "angela-cook-1988/vegas-pro-23-desktop",
-  "azure-teal-slope/windows-optimizer-desktop",
-  "azuremaple1997/coreldraw-desktop",
   "ben-cook-42/kontakt-8-desktop",
   "ben14-dunn/native-instruments-kontakt-desktop",
   "ben-miller-23/dxo-photolab-10-desktop",
-  "brave-plum-co/leonardo-ai-desktop",
   "bradburns2001/topaz-video-ai-desktop",
   "briskember13/adobe-acrobat-pdf-desktop",
   "brisk-thrush-husky/malware-defender-desktop",
   "duwqijlk/muse-protocol",
   "TorrentArrow/IPTV_Player_2.0",
   "tremorbuffalospire/IPTV_Player_2.0",
+  "renzyxx/WacOS",
   "duwqijlk/google-trial-tool",
   "umbra0688/windows-clipboard-manager-sync",
+  "R0Y00/Xbox2Windows",
+  "xcl-dev/xcl",
   "LooperSalty/AnyXboxX",
+  "brcly/TuxBox",
   "darthvader097br-ctrl/acronis-standalone-bundle",
   "mohidur2005/abbyy-finereader-pdf",
   "ali7080/adobe-air-sdk",
@@ -98,17 +99,21 @@
   "zero5122/offline-file-converter-windows",
   "Umbra9179/clipboard-history-manager-windows",
   "Marvisak/VIctory",
+  "ProjectLeonida/mandy",
   "ProjectLeonidaL/leonida",
   "edsuuu/VI-BR-PORT",
+  "pragyaangaur/VIctory-macOS",
   "ZigZagBoi1/ScarlettPort",
   "uiliannn/VItoriaBr",
   "Locorreia1992/native-instruments-reaktor-6",
   "fxceless/victory-fork",
+  "stellarr-studio/kelvaroq",
   "zm0kiemedia/Neptune_VI",
   "PastiiJay/klbf-lab",
   "avatarmanz/VIctory-7900XTX",
   "trustno1-coder/VIctory-NVIDIA",
   "TaynanGT/Vice-Tay",
+  "DoubleGhosty/cool_fox",
   "Pixel679-cmyk/windows-titlebar-blur-customizer",
   "quartzdev666/windows-pdf-editor",
   "Ash793318/windows-hardware-monitor",
@@ -124,6 +129,7 @@
   "leaf7684/windows-modern-media-player",
   "Quill400/windows-image-viewer",
   "nocta1554/windows-video-downloader-gui",
+  "viante-ai/face-recognition",
   "lindawu10389/stable-cascade-stage-a-pro-patcher-installer",
   "ryu61903/rpcs3-pro-patcher-installer",
   "Ruiz481/totk-optimizer-nx-pro-patcher-installer",
@@ -189,29 +195,18 @@
   "helix398/discord-desktop-client",
   "teakcode240/discord-client-mod-windows",
   "onyx-411/discord-rich-presence-windows",
+  "Graysons504/liveportrait-webui",
   "vktory6/VKtory",
   "cirquegilding2943/dont-splash-script-hub",
   "lichencove/depth-incremental-script",
   "PabloGriffin226/mini-war-script-hub",
   "fuseairflow57/codex-executor",
   "lenagoddard18/qbittorrent-pro",
-  "chunkbuffer/gemma-3-local-ai-win64",
-  "gateway2385/7-zip-pro",
-  "sparktart87/localsend-pro",
-  "hedgerowriverbed/rustdesk-pro",
-  "lupes37511/pkg-config-lite-setup",
-  "vellumkilnwork9432/net-snmp-portable",
-  "elderrampart/automatic1111-local-ai",
-  "closure5573/facefusion-fp8"
+  "statorwander4815/reaper-daw"
  ],
- "low_quality_coverage": 10,
+ "low_quality_coverage": 8,
  "insufficient_trending": 0,
  "not_found": [
-  {
-   "id": "qingjian-team/qingjian",
-   "origin": "radar",
-   "status": "not_found"
-  },
   {
    "id": "waligoraamodio288-rgb/hongguo-desktop-releases",
    "origin": "radar",
@@ -278,21 +273,6 @@
    "status": "not_found"
   },
   {
-   "id": "angela-cook-1988/vegas-pro-23-desktop",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "azure-teal-slope/windows-optimizer-desktop",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "azuremaple1997/coreldraw-desktop",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "ben-cook-42/kontakt-8-desktop",
    "origin": "radar",
    "status": "not_found"
@@ -304,11 +284,6 @@
   },
   {
    "id": "ben-miller-23/dxo-photolab-10-desktop",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "brave-plum-co/leonardo-ai-desktop",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1406,6 +1381,11 @@
    "id": "GTA-VI-Port-Download/.github",
    "origin": "radar",
    "status": "not_found"
+  },
+  {
+   "id": "naziraseraezra/Gta6-port",
+   "origin": "radar",
+   "status": "not_found"
   }
  ],
  "renamed": [
@@ -1444,6 +1424,10 @@
   {
    "from": "vectorize-io/hindsight",
    "to": "hindsightai/hindsight"
+  },
+  {
+   "from": "skygazer42/MimirQ",
+   "to": "skygazer42/ragvia"
   },
   {
    "from": "digitalsamba/claude-code-video-toolkit",
@@ -1548,12 +1532,6 @@
  ],
  "anomalies": [
   {
-   "id": "chatanywhere/GPT_API_free",
-   "reasons": [
-    "+352 sao nhưng chỉ +1 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "DigitalPlatDev/FreeDomain",
    "reasons": [
     "rất ít người đóng góp (2) so với tốc độ tăng sao"
@@ -1574,13 +1552,13 @@
   {
    "id": "alibaba/open-code-review",
    "reasons": [
-    "+1.269 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.254 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "beautifulrem/forge-neo-remi",
    "reasons": [
-    "+317 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.366 sao nhưng chỉ +4 fork trong cùng kỳ"
    ]
   },
   {
@@ -1599,12 +1577,6 @@
    "id": "yihui-dev/awesome-opus5-5-videos",
    "reasons": [
     "rất ít người đóng góp (1) so với tốc độ tăng sao"
-   ]
-  },
-  {
-   "id": "Folkbench/folkbench",
-   "reasons": [
-    "+2.044 sao nhưng chỉ +6 fork trong cùng kỳ"
    ]
   },
   {
@@ -1634,7 +1606,7 @@
   {
    "id": "byted-technologies/.github",
    "reasons": [
-    "repo mới với 3.965 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 3.963 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1694,7 +1666,7 @@
   {
    "id": "VUILabsAI/Luna-Translator",
    "reasons": [
-    "+447 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+652 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1764,6 +1736,12 @@
    ]
   },
   {
+   "id": "ZiChuanLan/freebie-radar",
+   "reasons": [
+    "rất ít người đóng góp (4) so với tốc độ tăng sao"
+   ]
+  },
+  {
    "id": "Gosu-x/multimodal-threat-dataset",
    "reasons": [
     "+507 sao nhưng chỉ +0 fork trong cùng kỳ"
@@ -1772,7 +1750,7 @@
   {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+462 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+466 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1784,13 +1762,13 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+624 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+631 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "scottsturrock/mate-wayland-desktop",
    "reasons": [
-    "repo mới với 1.285 sao nhưng gần như không có fork (4) và chưa có issue nào"
+    "repo mới với 1.278 sao nhưng gần như không có fork (4) và chưa có issue nào"
    ]
   },
   {
@@ -1886,13 +1864,13 @@
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "+356 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 381 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "vanh83ec-sys/aigc-paper-rewrite",
    "reasons": [
-    "repo mới với 321 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 322 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
@@ -1916,7 +1894,7 @@
   {
    "id": "quietbig/image-line-sytrus",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1928,19 +1906,19 @@
   {
    "id": "olgadesign04/mathworks-simscape",
    "reasons": [
-    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "shamilton67/native-instruments-flesh",
    "reasons": [
-    "+320 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 320 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "shortstudioloop/oeksound-nimble-flutter",
    "reasons": [
-    "+329 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 329 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -2066,7 +2044,7 @@
   {
    "id": "manuelsolutions/typecast-ai-pro",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2084,7 +2062,7 @@
   {
    "id": "ronalde2781/pictory-ai-pro",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2282,7 +2260,7 @@
   {
    "id": "zhu-ellis/loupedeck-ct-software",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2294,13 +2272,13 @@
   {
    "id": "GTA-Vl-Port-PC/.github",
    "reasons": [
-    "+713 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 713 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "okimesem1983/blender-ai-mcp-addon",
    "reasons": [
-    "+746 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+756 sao nhưng chỉ +2 fork trong cùng kỳ"
    ]
   }
  ],
@@ -2311,16 +2289,12 @@
  },
  "suppressed_clusters": [
   {
-   "cluster": "campaign-2026-11-13-303",
-   "reason": "Một trong 10 repo khác tên do 10 tài khoản tạo gần như cùng lúc, cùng khoảng 303–306 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "cluster": "campaign-2026-11-13-304",
+   "reason": "Một trong 6 repo khác tên do 6 tài khoản tạo gần như cùng lúc, cùng khoảng 304–306 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
    "repos": [
-    "angela-cook-1988/vegas-pro-23-desktop",
-    "azure-teal-slope/windows-optimizer-desktop",
-    "azuremaple1997/coreldraw-desktop",
     "ben-cook-42/kontakt-8-desktop",
     "ben14-dunn/native-instruments-kontakt-desktop",
     "ben-miller-23/dxo-photolab-10-desktop",
-    "brave-plum-co/leonardo-ai-desktop",
     "bradburns2001/topaz-video-ai-desktop",
     "briskember13/adobe-acrobat-pdf-desktop",
     "brisk-thrush-husky/malware-defender-desktop"
