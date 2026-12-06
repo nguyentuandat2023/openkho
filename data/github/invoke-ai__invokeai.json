@@ -6,14 +6,14 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-06T13:29:07.282Z",
+ "fetched_at": "2026-12-06T21:55:18.013Z",
  "meta": {
   "name": "InvokeAI",
   "owner": "invoke-ai",
   "owner_type": "Organization",
   "avatar_url": "https://avatars.githubusercontent.com/u/113954515?v=4",
   "description": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.",
-  "homepage": "https://invoke-ai.github.io/InvokeAI/",
+  "homepage": "https://invoke.ai",
   "html_url": "https://github.com/invoke-ai/InvokeAI",
   "default_branch": "main",
   "language": "TypeScript",
@@ -37,14 +37,14 @@
    "spdx": "Apache-2.0",
    "name": "Apache License 2.0"
   },
-  "stars": 29244,
-  "forks": 3144,
-  "watchers": 210,
-  "open_issues": 327,
+  "stars": 29251,
+  "forks": 3147,
+  "watchers": 209,
+  "open_issues": 325,
   "open_prs": null,
   "created_at": "2022-08-17T01:04:27Z",
-  "pushed_at": "2026-12-05T00:11:10Z",
-  "updated_at": "2026-12-06T11:04:09Z",
+  "pushed_at": "2026-12-06T21:23:45Z",
+  "updated_at": "2026-12-06T21:37:57Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -53,20 +53,20 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": true,
-  "size_kb": 483458,
+  "size_kb": 481952,
   "og_image": "https://opengraph.githubassets.com/1/invoke-ai/InvokeAI",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 14152,
+  "length": 14008,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Install",
-    "html": "<p>The Invoke Launcher installs, updates and launches Invoke. Pick your platform:</p>\n<p><a href=\"https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition.Setup.latest.exe\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/dl-windows.webp\" alt=\"Download for Windows: EXE installer, NVIDIA, AMD or Intel Arc\" loading=\"lazy\" decoding=\"async\" width=\"282\" /></a>\n<a href=\"https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest-arm64.dmg\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/dl-macos.webp\" alt=\"Download for macOS: DMG for Apple Silicon, macOS 14 or later\" loading=\"lazy\" decoding=\"async\" width=\"282\" /></a>\n<a href=\"https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest.AppImage\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/dl-linux.webp\" alt=\"Download for Linux: AppImage, NVIDIA, AMD or Intel Arc\" loading=\"lazy\" decoding=\"async\" width=\"282\" /></a></p>\n<p>Check the <a href=\"https://v7.invoke.ai/start-here/system-requirements/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">system requirements</a> first. Prefer to set things up yourself? Use the <a href=\"https://v7.invoke.ai/start-here/manual/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">manual install</a> or <a href=\"https://v7.invoke.ai/configuration/docker/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Docker</a>. Trouble installing? The <a href=\"https://v7.invoke.ai/troubleshooting/faq/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">FAQ</a> and <a href=\"https://discord.gg/ZmtBAhwWhy\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Discord</a> can help.</p>",
+    "html": "<p>The Invoke Launcher installs, updates and launches Invoke. Pick your platform:</p>\n<p><a href=\"https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition.Setup.latest.exe\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/dl-windows.webp\" alt=\"Download for Windows: EXE installer, NVIDIA, AMD or Intel Arc\" loading=\"lazy\" decoding=\"async\" width=\"282\" /></a>\n<a href=\"https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest-arm64.dmg\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/dl-macos.webp\" alt=\"Download for macOS: DMG for Apple Silicon, macOS 14 or later\" loading=\"lazy\" decoding=\"async\" width=\"282\" /></a>\n<a href=\"https://github.com/invoke-ai/launcher/releases/latest/download/Invoke.Community.Edition-latest.AppImage\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><img src=\"https://raw.githubusercontent.com/invoke-ai/InvokeAI/main/.github/readme/dl-linux.webp\" alt=\"Download for Linux: AppImage, NVIDIA, AMD or Intel Arc\" loading=\"lazy\" decoding=\"async\" width=\"282\" /></a></p>\n<p>Check the <a href=\"https://invoke.ai/start-here/system-requirements/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">system requirements</a> first. Prefer to set things up yourself? Use the <a href=\"https://invoke.ai/start-here/manual/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">manual install</a> or <a href=\"https://invoke.ai/configuration/docker/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Docker</a>. Trouble installing? The <a href=\"https://invoke.ai/troubleshooting/faq/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">FAQ</a> and <a href=\"https://discord.gg/ZmtBAhwWhy\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Discord</a> can help.</p>",
     "truncated": false,
     "chars": 1205
    },
@@ -75,8 +75,8 @@
   },
   "headings": 11,
   "processor": 4,
-  "fetched_at": "2026-12-05T00:01:19.108Z",
-  "checked_at": "2026-12-06T13:32:36.493Z"
+  "fetched_at": "2026-12-06T21:58:42.349Z",
+  "checked_at": "2026-12-06T21:58:42.349Z"
  },
  "contributors": {
   "count": 435,
@@ -84,5 +84,5 @@
   "anon": true,
   "fetched_at": "2026-12-01T11:01:51.527Z"
  },
- "details_checked_at": "2026-12-06T13:32:36.493Z"
+ "details_checked_at": "2026-12-06T21:58:42.349Z"
 }

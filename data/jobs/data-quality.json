@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-12-06T13:36:47.049Z",
+ "computed_at": "2026-12-06T22:00:26.687Z",
  "curated_missing_github_id": [],
  "missing_contributors": 2367,
  "stale_over_48h": [
@@ -16,11 +16,9 @@
   "fumbdendade19718/blender-ai-copilot-desk",
   "tiobeharxi1987/blender-ai-copilot-flow",
   "zovulrira1974/blender-ai-copilot-assets",
-  "ben-cook-42/kontakt-8-desktop",
   "ben14-dunn/native-instruments-kontakt-desktop",
   "ben-miller-23/dxo-photolab-10-desktop",
   "bradburns2001/topaz-video-ai-desktop",
-  "briskember13/adobe-acrobat-pdf-desktop",
   "brisk-thrush-husky/malware-defender-desktop",
   "duwqijlk/muse-protocol",
   "TorrentArrow/IPTV_Player_2.0",
@@ -115,6 +113,7 @@
   "TaynanGT/Vice-Tay",
   "DoubleGhosty/cool_fox",
   "Pixel679-cmyk/windows-titlebar-blur-customizer",
+  "eikkapine/jaxe",
   "quartzdev666/windows-pdf-editor",
   "Ash793318/windows-hardware-monitor",
   "Loris-593/notebook-fan-control-windows",
@@ -202,7 +201,8 @@
   "PabloGriffin226/mini-war-script-hub",
   "fuseairflow57/codex-executor",
   "lenagoddard18/qbittorrent-pro",
-  "statorwander4815/reaper-daw"
+  "statorwander4815/reaper-daw",
+  "chunkbuffer/gemma-3-local-ai-win64"
  ],
  "low_quality_coverage": 8,
  "insufficient_trending": 0,
@@ -273,11 +273,6 @@
    "status": "not_found"
   },
   {
-   "id": "ben-cook-42/kontakt-8-desktop",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "ben14-dunn/native-instruments-kontakt-desktop",
    "origin": "radar",
    "status": "not_found"
@@ -289,11 +284,6 @@
   },
   {
    "id": "bradburns2001/topaz-video-ai-desktop",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "briskember13/adobe-acrobat-pdf-desktop",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1378,7 +1368,27 @@
    "status": "not_found"
   },
   {
+   "id": "aasejacobsen56168/papaya-nsfw-llm",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "SwimmerLadle/TranslucentTB",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "GTA-VI-Port-Download/.github",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "GTA-Vl-Port-PC/.github",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "rinbayconra1977/mit-institute-free-ai-api",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1456,6 +1466,10 @@
   {
    "from": "devswha/ovis",
    "to": "ovis-sh/ovis"
+  },
+  {
+   "from": "kuratlielia/arc-library",
+   "to": "kuratlielia/uiarc"
   },
   {
    "from": "danielroe/forges",
@@ -1552,13 +1566,13 @@
   {
    "id": "alibaba/open-code-review",
    "reasons": [
-    "+1.254 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.225 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "beautifulrem/forge-neo-remi",
    "reasons": [
-    "+1.366 sao nhưng chỉ +4 fork trong cùng kỳ"
+    "+1.360 sao nhưng chỉ +3 fork trong cùng kỳ"
    ]
   },
   {
@@ -1601,12 +1615,6 @@
    "id": "wheresryan22/anatomy",
    "reasons": [
     "rất ít người đóng góp (13) so với tốc độ tăng sao"
-   ]
-  },
-  {
-   "id": "byted-technologies/.github",
-   "reasons": [
-    "repo mới với 3.963 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1666,7 +1674,7 @@
   {
    "id": "VUILabsAI/Luna-Translator",
    "reasons": [
-    "+652 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+563 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
@@ -1744,13 +1752,13 @@
   {
    "id": "Gosu-x/multimodal-threat-dataset",
    "reasons": [
-    "+507 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+509 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+466 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+467 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1762,7 +1770,7 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+631 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+633 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1780,13 +1788,13 @@
   {
    "id": "fujc683/seedance-2-5-flash-api",
    "reasons": [
-    "repo mới với 433 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 432 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "fujc683/seedance-2-5-flash-pricing",
    "reasons": [
-    "repo mới với 431 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 429 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1810,25 +1818,25 @@
   {
    "id": "fujc683/seedance-2-5-flash-api-proxy",
    "reasons": [
-    "+445 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+443 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "fujc683/seedance-2-5-flash-reference-video",
    "reasons": [
-    "repo mới với 438 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 437 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "fujc683/ai-video-api-gateway",
    "reasons": [
-    "+433 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+431 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "fujc683/cheap-video-api",
    "reasons": [
-    "+435 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+434 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1864,13 +1872,13 @@
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "repo mới với 381 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 404 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "vanh83ec-sys/aigc-paper-rewrite",
    "reasons": [
-    "repo mới với 322 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 326 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
@@ -1930,43 +1938,43 @@
   {
    "id": "Proxylab2001/reclass-net",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "vargaszachary/reason-13-suite",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Sazheng70/izotope-tonal-balance",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "rochatushar/goodhertz-tupe",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "sulli8873/kitty-terminal-pro",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "weirussell/readcube-papers",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Vi5antoso86/splice-studio",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1978,61 +1986,61 @@
   {
    "id": "thakurjames/parallels-desktop-19-pro",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "yuri-sethi698/lacerte-tax-2026",
    "reasons": [
-    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "s0ftcli67/canon-dpp-express-pro",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "ShortWolfEast/maxon-redshift-2026",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "rashid-alvarez-79/solidedge-2026-foundation",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Wijay2174/ptc-creo-sketch-3",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "walkerel1f/everything-1-5",
    "reasons": [
-    "repo mới với 334 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "+334 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
    "id": "raymondsantoso77/atlas-vpn-premium",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "theresamorozov/pro-writing-aid-premium",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "greenteamsky/mem-labs-2026",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2050,7 +2058,7 @@
   {
    "id": "reynoldsluis/plugin-alliance-shadow-hills",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2068,7 +2076,7 @@
   {
    "id": "YashRamirez/fakeyou-pro",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2080,67 +2088,67 @@
   {
    "id": "ydang186/newfangled-saturate",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "tobennapavlov73/character-animator-2026",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "rahbar7/bbedit-15",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "robertomoore/drake-tax-2026",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "walkerjoko/lovo-ai-pro-2026",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "susanwojcik2004/dreamweaver-2026",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "SotoAmira/docker-desktop-business",
    "reasons": [
-    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "sandersxiang/vectorworks-landmark-2026",
    "reasons": [
-    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "S3gomez/steelseries-engine-3",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "syncproxybyte/crystaldiskinfo-pro",
    "reasons": [
-    "repo mới với 338 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+338 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "tree-kernel-west-02/v-ray-7",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2152,25 +2160,25 @@
   {
    "id": "Sah1nmichael05/sandra-platinum-2026",
    "reasons": [
-    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "RizkiM4rtins66/mcdsp-e670-v7",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "ZainabBozkurt/autocad-lt-2026",
    "reasons": [
-    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "nileshgroup1991/izotope-nectar-4",
    "reasons": [
-    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2188,49 +2196,49 @@
   {
    "id": "queryteamloop1985/adwcleaner-pro",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Sarikasokolov/spitfire-albion-colossus",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "watsonswati500/fig-terminal-pro",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "correiaok4n4/arturia-minilab-3",
    "reasons": [
-    "repo mới với 331 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "shashanks44/play-ht-pro-2026",
    "reasons": [
-    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "sofiamukherjee/antares-auto-tune-pro-x",
    "reasons": [
-    "repo mới với 330 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "webstudiocode9/pika-art-pro",
    "reasons": [
-    "repo mới với 332 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+332 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Sanchezcatherine/hola-vpn-plus",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2254,7 +2262,7 @@
   {
    "id": "script-lab-true-35/bruno-desktop-pro",
    "reasons": [
-    "repo mới với 333 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+333 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2270,15 +2278,9 @@
    ]
   },
   {
-   "id": "GTA-Vl-Port-PC/.github",
-   "reasons": [
-    "repo mới với 713 sao nhưng gần như không có fork (0) và chưa có issue nào"
-   ]
-  },
-  {
    "id": "okimesem1983/blender-ai-mcp-addon",
    "reasons": [
-    "+756 sao nhưng chỉ +2 fork trong cùng kỳ"
+    "+704 sao nhưng chỉ +2 fork trong cùng kỳ"
    ]
   }
  ],
@@ -2288,18 +2290,6 @@
   "kept": 600
  },
  "suppressed_clusters": [
-  {
-   "cluster": "campaign-2026-11-13-304",
-   "reason": "Một trong 6 repo khác tên do 6 tài khoản tạo gần như cùng lúc, cùng khoảng 304–306 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
-   "repos": [
-    "ben-cook-42/kontakt-8-desktop",
-    "ben14-dunn/native-instruments-kontakt-desktop",
-    "ben-miller-23/dxo-photolab-10-desktop",
-    "bradburns2001/topaz-video-ai-desktop",
-    "briskember13/adobe-acrobat-pdf-desktop",
-    "brisk-thrush-husky/malware-defender-desktop"
-   ]
-  },
   {
    "cluster": "ai-manus2-0",
    "reason": "Một trong 9 repo cùng tên \"ai-manus2-0\" do 9 tài khoản khác nhau tạo gần như cùng lúc, số liệu giống hệt nhau — dấu hiệu spam/sao ảo. Tự động loại khỏi xếp hạng.",
