@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-12-06T22:00:26.687Z",
+ "computed_at": "2026-12-07T03:28:47.217Z",
  "curated_missing_github_id": [],
  "missing_contributors": 2367,
  "stale_over_48h": [
@@ -16,10 +16,6 @@
   "fumbdendade19718/blender-ai-copilot-desk",
   "tiobeharxi1987/blender-ai-copilot-flow",
   "zovulrira1974/blender-ai-copilot-assets",
-  "ben14-dunn/native-instruments-kontakt-desktop",
-  "ben-miller-23/dxo-photolab-10-desktop",
-  "bradburns2001/topaz-video-ai-desktop",
-  "brisk-thrush-husky/malware-defender-desktop",
   "duwqijlk/muse-protocol",
   "TorrentArrow/IPTV_Player_2.0",
   "tremorbuffalospire/IPTV_Player_2.0",
@@ -103,7 +99,6 @@
   "pragyaangaur/VIctory-macOS",
   "ZigZagBoi1/ScarlettPort",
   "uiliannn/VItoriaBr",
-  "Locorreia1992/native-instruments-reaktor-6",
   "fxceless/victory-fork",
   "stellarr-studio/kelvaroq",
   "zm0kiemedia/Neptune_VI",
@@ -112,6 +107,7 @@
   "trustno1-coder/VIctory-NVIDIA",
   "TaynanGT/Vice-Tay",
   "DoubleGhosty/cool_fox",
+  "readmet3xt-lab/foxhound",
   "Pixel679-cmyk/windows-titlebar-blur-customizer",
   "eikkapine/jaxe",
   "quartzdev666/windows-pdf-editor",
@@ -195,16 +191,20 @@
   "teakcode240/discord-client-mod-windows",
   "onyx-411/discord-rich-presence-windows",
   "Graysons504/liveportrait-webui",
-  "vktory6/VKtory",
   "cirquegilding2943/dont-splash-script-hub",
   "lichencove/depth-incremental-script",
   "PabloGriffin226/mini-war-script-hub",
   "fuseairflow57/codex-executor",
   "lenagoddard18/qbittorrent-pro",
   "statorwander4815/reaper-daw",
-  "chunkbuffer/gemma-3-local-ai-win64"
+  "chunkbuffer/gemma-3-local-ai-win64",
+  "gateway2385/7-zip-pro",
+  "sparktart87/localsend-pro",
+  "hedgerowriverbed/rustdesk-pro",
+  "enameldrift/gpt-fdisk-setup",
+  "lupes37511/pkg-config-lite-setup"
  ],
- "low_quality_coverage": 8,
+ "low_quality_coverage": 1,
  "insufficient_trending": 0,
  "not_found": [
   {
@@ -269,26 +269,6 @@
   },
   {
    "id": "zovulrira1974/blender-ai-copilot-assets",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "ben14-dunn/native-instruments-kontakt-desktop",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "ben-miller-23/dxo-photolab-10-desktop",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "bradburns2001/topaz-video-ai-desktop",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "brisk-thrush-husky/malware-defender-desktop",
    "origin": "radar",
    "status": "not_found"
   },
@@ -699,11 +679,6 @@
   },
   {
    "id": "uiliannn/VItoriaBr",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Locorreia1992/native-instruments-reaktor-6",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1168,11 +1143,6 @@
    "status": "not_found"
   },
   {
-   "id": "vktory6/VKtory",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "cirquegilding2943/dont-splash-script-hub",
    "origin": "radar",
    "status": "not_found"
@@ -1243,11 +1213,6 @@
    "status": "not_found"
   },
   {
-   "id": "closure5573/facefusion-fp8",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "mays69426/oobabooga-webui",
    "origin": "radar",
    "status": "not_found"
@@ -1269,11 +1234,6 @@
   },
   {
    "id": "Mata60/jupiter-trading-bot",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "hawkwarder/meteora-sniper-bot-trading",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1334,26 +1294,6 @@
   },
   {
    "id": "oatraven/pro-tools-audio-x64",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Kristoferh37374/capture-one-pro-windows-x64",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "phillip3275/parallels-desktop-setup",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "uplandmiller/claude-code-cli-studio-x64",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "quiccheese/code-blocks-session-manager",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1542,6 +1482,10 @@
   {
    "from": "QuixiAI/nvdriver",
    "to": "nvdriver/nvdriver"
+  },
+  {
+   "from": "gamingwithhomie/larp",
+   "to": "larpcity/larp"
   }
  ],
  "anomalies": [
@@ -1566,13 +1510,13 @@
   {
    "id": "alibaba/open-code-review",
    "reasons": [
-    "+1.225 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.214 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "beautifulrem/forge-neo-remi",
    "reasons": [
-    "+1.360 sao nhưng chỉ +3 fork trong cùng kỳ"
+    "+1.336 sao nhưng chỉ +3 fork trong cùng kỳ"
    ]
   },
   {
@@ -1674,7 +1618,7 @@
   {
    "id": "VUILabsAI/Luna-Translator",
    "reasons": [
-    "+563 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+517 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
@@ -1858,6 +1802,12 @@
    ]
   },
   {
+   "id": "genalyu/office-cursor",
+   "reasons": [
+    "+347 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
    "id": "EL4CTEO/fast-anything",
    "reasons": [
     "rất ít người đóng góp (9) so với tốc độ tăng sao"
@@ -1872,7 +1822,7 @@
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "repo mới với 404 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 415 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1920,13 +1870,13 @@
   {
    "id": "shamilton67/native-instruments-flesh",
    "reasons": [
-    "repo mới với 320 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+320 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "shortstudioloop/oeksound-nimble-flutter",
    "reasons": [
-    "repo mới với 329 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+329 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2276,12 +2226,6 @@
    "reasons": [
     "rất ít người đóng góp (12) so với tốc độ tăng sao"
    ]
-  },
-  {
-   "id": "okimesem1983/blender-ai-mcp-addon",
-   "reasons": [
-    "+704 sao nhưng chỉ +2 fork trong cùng kỳ"
-   ]
   }
  ],
  "published_changes": {
@@ -2347,8 +2291,9 @@
   },
   {
    "cluster": "campaign-2026-11-21-335",
-   "reason": "Một trong 53 repo khác tên do 53 tài khoản tạo gần như cùng lúc, cùng khoảng 335–340 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "reason": "Một trong 54 repo khác tên do 54 tài khoản tạo gần như cùng lúc, cùng khoảng 335–347 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
    "repos": [
+    "genalyu/office-cursor",
     "darthvader097br-ctrl/acronis-standalone-bundle",
     "mohidur2005/abbyy-finereader-pdf",
     "ali7080/adobe-air-sdk",
