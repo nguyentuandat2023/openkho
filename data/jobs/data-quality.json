@@ -1,7 +1,7 @@
 {
- "computed_at": "2026-12-07T03:28:47.217Z",
+ "computed_at": "2026-12-07T15:26:30.855Z",
  "curated_missing_github_id": [],
- "missing_contributors": 2367,
+ "missing_contributors": 2369,
  "stale_over_48h": [
   "waligoraamodio288-rgb/hongguo-desktop-releases",
   "shogunakatsukiremedy/capri-ai-desktop",
@@ -27,26 +27,21 @@
   "LooperSalty/AnyXboxX",
   "brcly/TuxBox",
   "darthvader097br-ctrl/acronis-standalone-bundle",
-  "mohidur2005/abbyy-finereader-pdf",
   "ali7080/adobe-air-sdk",
   "anasarfat2024-ui/adobe-substance-3d",
   "orakio1975/acrobat-pro-pdf-editor",
   "cleidsonmachadoalves45-byte/adobe-audition",
   "rafiiiakmall-cpu/aida-64-extreme",
-  "pravinak1188-design/ashampoo-uninstaller",
   "MBPERFORMANCE/adobe-lightroom-full",
   "rosario28enmanuel-cpu/anydesk-remote-desktop",
   "youssefco1999-hash/aiseesoft-launch-pro",
   "yrf15gamin-pixel/ashampoo-winoptimizer-pro",
-  "lebrowndnasty-hash/ai-app-builder",
   "dillithdillith4-cell/autodesk-cfd",
-  "Redwannn/avid-media-composer",
   "juniordroid/better-discord-client",
   "Urvee003/bloxshade-for-roblox",
   "Dhruv2710-hub/cellebrite-ufed",
   "CertificateVerfication/chimera-utility",
   "maslah44/cinebench-benchmark",
-  "samiirnor0-arch/clion-ide",
   "parthivvinod95-blip/clion-desktop",
   "WezTerp/daemon-pro",
   "Speedydx/delta-force-trainer",
@@ -56,14 +51,12 @@
   "SELAMUMESHESHA/dxo-photolab-10",
   "drillryte/easy-worship",
   "Yummy2288/fonetrans-desktop-utility",
-  "Bishmendark123/frp-launch-tool",
   "23080960124/ibm-spss-statistics",
   "abj-a11y/landr-plugin-bundle",
   "ayux777/metatrader-5-bot",
   "Fitzner88/microsoft-project",
   "jorgezaltoo-design/microsoft-visio",
   "njoniktu5/microstation-utility",
-  "varunbumra09-bot/ph-downer",
   "vinujak/phantom-blade-zero-modifier",
   "rahul9350125/photo-commander",
   "dongarenikhilit047-star/portfolio-rebalancer",
@@ -99,7 +92,6 @@
   "pragyaangaur/VIctory-macOS",
   "ZigZagBoi1/ScarlettPort",
   "uiliannn/VItoriaBr",
-  "fxceless/victory-fork",
   "stellarr-studio/kelvaroq",
   "zm0kiemedia/Neptune_VI",
   "PastiiJay/klbf-lab",
@@ -202,13 +194,36 @@
   "sparktart87/localsend-pro",
   "hedgerowriverbed/rustdesk-pro",
   "enameldrift/gpt-fdisk-setup",
-  "lupes37511/pkg-config-lite-setup"
+  "lupes37511/pkg-config-lite-setup",
+  "vellumkilnwork9432/net-snmp-portable",
+  "elderrampart/automatic1111-local-ai",
+  "mays69426/oobabooga-webui",
+  "lrahimi24/applio-fp8",
+  "catherinehosseini/trellis-3d-cuda",
+  "syscall879/nsp-box-emulator-x64",
+  "Mata60/jupiter-trading-bot",
+  "douglas3554/uniswap-v4-mev-bot"
  ],
  "low_quality_coverage": 1,
  "insufficient_trending": 0,
  "not_found": [
   {
+   "id": "debpalash/VoiceStudio",
+   "origin": "curated",
+   "status": "not_found"
+  },
+  {
+   "id": "pocketpaw/pocketpaw",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "waligoraamodio288-rgb/hongguo-desktop-releases",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "Folkbench/folkbench",
    "origin": "radar",
    "status": "not_found"
   },
@@ -328,11 +343,6 @@
    "status": "not_found"
   },
   {
-   "id": "mohidur2005/abbyy-finereader-pdf",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "ali7080/adobe-air-sdk",
    "origin": "radar",
    "status": "not_found"
@@ -358,11 +368,6 @@
    "status": "not_found"
   },
   {
-   "id": "pravinak1188-design/ashampoo-uninstaller",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "MBPERFORMANCE/adobe-lightroom-full",
    "origin": "radar",
    "status": "not_found"
@@ -383,17 +388,7 @@
    "status": "not_found"
   },
   {
-   "id": "lebrowndnasty-hash/ai-app-builder",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "dillithdillith4-cell/autodesk-cfd",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Redwannn/avid-media-composer",
    "origin": "radar",
    "status": "not_found"
   },
@@ -419,11 +414,6 @@
   },
   {
    "id": "maslah44/cinebench-benchmark",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "samiirnor0-arch/clion-ide",
    "origin": "radar",
    "status": "not_found"
   },
@@ -473,11 +463,6 @@
    "status": "not_found"
   },
   {
-   "id": "Bishmendark123/frp-launch-tool",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "23080960124/ibm-spss-statistics",
    "origin": "radar",
    "status": "not_found"
@@ -504,11 +489,6 @@
   },
   {
    "id": "njoniktu5/microstation-utility",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "varunbumra09-bot/ph-downer",
    "origin": "radar",
    "status": "not_found"
   },
@@ -589,6 +569,11 @@
   },
   {
    "id": "aathreynair22-bit/wifi-password-tester",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "vanh83ec-sys/aigc-paper-rewrite",
    "origin": "radar",
    "status": "not_found"
   },
@@ -681,11 +666,6 @@
    "id": "uiliannn/VItoriaBr",
    "origin": "radar",
    "status": "not_found"
-  },
-  {
-   "id": "fxceless/victory-fork",
-   "origin": "radar",
-   "status": "blocked"
   },
   {
    "id": "stellarr-studio/kelvaroq",
@@ -1323,6 +1303,11 @@
    "status": "not_found"
   },
   {
+   "id": "CityChampionBoutique/orca-community",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "GTA-Vl-Port-PC/.github",
    "origin": "radar",
    "status": "not_found"
@@ -1424,8 +1409,8 @@
    "to": "pgrundev/pgboxdb"
   },
   {
-   "from": "opentrap/opentrap",
-   "to": "scottsturrock/open-suite"
+   "from": "scottsturrock/open-suite",
+   "to": "open-web-security/open-suite"
   },
   {
    "from": "colinhacks/reylo",
@@ -1472,6 +1457,10 @@
    "to": "ProjectLeonida/mandy"
   },
   {
+   "from": "Keel62155/VIctoryUnified",
+   "to": "Keel62155/Classy"
+  },
+  {
    "from": "eikkapine/victory-amd",
    "to": "eikkapine/jaxe"
   },
@@ -1484,11 +1473,27 @@
    "to": "nvdriver/nvdriver"
   },
   {
+   "from": "wrong-nebula/forma",
+   "to": "wrong-nebula/sculta"
+  },
+  {
    "from": "gamingwithhomie/larp",
    "to": "larpcity/larp"
   }
  ],
  "anomalies": [
+  {
+   "id": "firecrawl/firecrawl",
+   "reasons": [
+    "+393 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "BurntSushi/ripgrep",
+   "reasons": [
+    "+322 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
   {
    "id": "DigitalPlatDev/FreeDomain",
    "reasons": [
@@ -1508,15 +1513,15 @@
    ]
   },
   {
-   "id": "alibaba/open-code-review",
+   "id": "cathrynlavery/diagram-design",
    "reasons": [
-    "+1.214 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+433 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "beautifulrem/forge-neo-remi",
    "reasons": [
-    "+1.336 sao nhưng chỉ +3 fork trong cùng kỳ"
+    "+1.283 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
@@ -1616,12 +1621,6 @@
    ]
   },
   {
-   "id": "VUILabsAI/Luna-Translator",
-   "reasons": [
-    "+517 sao nhưng chỉ +1 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "RoutineMiku/apkstart",
    "reasons": [
     "rất ít người đóng góp (7) so với tốc độ tăng sao"
@@ -1664,6 +1663,12 @@
    ]
   },
   {
+   "id": "Koimsurai/Arke",
+   "reasons": [
+    "rất ít người đóng góp (2) so với tốc độ tăng sao"
+   ]
+  },
+  {
    "id": "huami1314/GestaltX",
    "reasons": [
     "rất ít người đóng góp (19) so với tốc độ tăng sao"
@@ -1700,9 +1705,15 @@
    ]
   },
   {
+   "id": "AgenticOrgLab/ExecOrchestra",
+   "reasons": [
+    "+455 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+467 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+470 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1714,13 +1725,13 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+633 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+638 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "scottsturrock/mate-wayland-desktop",
    "reasons": [
-    "repo mới với 1.278 sao nhưng gần như không có fork (4) và chưa có issue nào"
+    "repo mới với 1.279 sao nhưng gần như không có fork (4) và chưa có issue nào"
    ]
   },
   {
@@ -1804,7 +1815,7 @@
   {
    "id": "genalyu/office-cursor",
    "reasons": [
-    "+347 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+359 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1822,13 +1833,7 @@
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "repo mới với 415 sao nhưng gần như không có fork (0) và chưa có issue nào"
-   ]
-  },
-  {
-   "id": "vanh83ec-sys/aigc-paper-rewrite",
-   "reasons": [
-    "repo mới với 326 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 448 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1877,12 +1882,6 @@
    "id": "shortstudioloop/oeksound-nimble-flutter",
    "reasons": [
     "+329 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "BlendEgretJudge/PClabs",
-   "reasons": [
-    "+319 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1984,7 +1983,7 @@
   {
    "id": "theresamorozov/pro-writing-aid-premium",
    "reasons": [
-    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+331 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2032,7 +2031,7 @@
   {
    "id": "hubscripttrue7044/newfangled-equivocate",
    "reasons": [
-    "repo mới với 334 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -2222,7 +2221,7 @@
    ]
   },
   {
-   "id": "wrong-nebula/forma",
+   "id": "wrong-nebula/sculta",
    "reasons": [
     "rất ít người đóng góp (12) so với tốc độ tăng sao"
    ]
@@ -2290,31 +2289,25 @@
    ]
   },
   {
-   "cluster": "campaign-2026-11-21-335",
-   "reason": "Một trong 54 repo khác tên do 54 tài khoản tạo gần như cùng lúc, cùng khoảng 335–347 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "cluster": "campaign-2026-11-21-336",
+   "reason": "Một trong 47 repo khác tên do 47 tài khoản tạo gần như cùng lúc, cùng khoảng 336–340 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
    "repos": [
-    "genalyu/office-cursor",
     "darthvader097br-ctrl/acronis-standalone-bundle",
-    "mohidur2005/abbyy-finereader-pdf",
     "ali7080/adobe-air-sdk",
     "anasarfat2024-ui/adobe-substance-3d",
     "orakio1975/acrobat-pro-pdf-editor",
     "cleidsonmachadoalves45-byte/adobe-audition",
     "rafiiiakmall-cpu/aida-64-extreme",
-    "pravinak1188-design/ashampoo-uninstaller",
     "MBPERFORMANCE/adobe-lightroom-full",
     "rosario28enmanuel-cpu/anydesk-remote-desktop",
     "youssefco1999-hash/aiseesoft-launch-pro",
     "yrf15gamin-pixel/ashampoo-winoptimizer-pro",
-    "lebrowndnasty-hash/ai-app-builder",
     "dillithdillith4-cell/autodesk-cfd",
-    "Redwannn/avid-media-composer",
     "juniordroid/better-discord-client",
     "Urvee003/bloxshade-for-roblox",
     "Dhruv2710-hub/cellebrite-ufed",
     "CertificateVerfication/chimera-utility",
     "maslah44/cinebench-benchmark",
-    "samiirnor0-arch/clion-ide",
     "parthivvinod95-blip/clion-desktop",
     "WezTerp/daemon-pro",
     "Speedydx/delta-force-trainer",
@@ -2330,7 +2323,6 @@
     "Fitzner88/microsoft-project",
     "jorgezaltoo-design/microsoft-visio",
     "njoniktu5/microstation-utility",
-    "varunbumra09-bot/ph-downer",
     "vinujak/phantom-blade-zero-modifier",
     "rahul9350125/photo-commander",
     "dongarenikhilit047-star/portfolio-rebalancer",
