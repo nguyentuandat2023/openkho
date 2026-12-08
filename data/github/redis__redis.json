@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-08T04:28:53.409Z",
+ "fetched_at": "2026-12-08T16:46:35.148Z",
  "meta": {
   "name": "redis",
   "owner": "redis",
@@ -44,14 +44,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 78045,
+  "stars": 78054,
   "forks": 24996,
   "watchers": 2521,
-  "open_issues": 3192,
+  "open_issues": 3193,
   "open_prs": null,
   "created_at": "2009-03-21T22:32:25Z",
-  "pushed_at": "2026-12-04T15:54:52Z",
-  "updated_at": "2026-12-08T04:18:18Z",
+  "pushed_at": "2026-12-08T15:34:58Z",
+  "updated_at": "2026-12-08T13:35:05Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,13 +60,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 223615,
+  "size_kb": 223857,
   "og_image": "https://opengraph.githubassets.com/1/redis/redis",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 31203,
+  "length": 31342,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
@@ -92,8 +92,8 @@
   },
   "headings": 29,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:24.101Z",
-  "checked_at": "2026-12-08T04:31:43.487Z"
+  "fetched_at": "2026-12-08T16:49:30.546Z",
+  "checked_at": "2026-12-08T16:49:30.546Z"
  },
  "contributors": {
   "count": 977,
@@ -101,5 +101,5 @@
   "anon": true,
   "fetched_at": "2026-12-02T09:08:41.897Z"
  },
- "details_checked_at": "2026-12-08T04:31:43.487Z"
+ "details_checked_at": "2026-12-08T16:49:30.546Z"
 }
