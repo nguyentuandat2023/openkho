@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-08T16:44:49.662Z",
+ "fetched_at": "2026-12-09T02:39:16.336Z",
  "meta": {
   "name": "langflow",
   "owner": "langflow-ai",
@@ -30,14 +30,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 157160,
-  "forks": 10505,
-  "watchers": 527,
-  "open_issues": 1446,
+  "stars": 157171,
+  "forks": 10509,
+  "watchers": 528,
+  "open_issues": 1441,
   "open_prs": null,
   "created_at": "2023-02-08T22:28:03Z",
-  "pushed_at": "2026-12-08T16:39:45Z",
-  "updated_at": "2026-12-08T15:47:51Z",
+  "pushed_at": "2026-12-09T00:24:12Z",
+  "updated_at": "2026-12-09T02:10:41Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -46,22 +46,22 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 1792818,
+  "size_kb": 1800275,
   "og_image": "https://opengraph.githubassets.com/1/langflow-ai/langflow",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 5577,
+  "length": 5585,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
   "sections": {
    "install": {
     "title": "Quickstart",
-    "html": "<h5>Install locally (recommended)</h5>\n<p>Requires Python 3.10–3.14 and <a href=\"https://docs.astral.sh/uv/getting-started/installation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">uv</a> (recommended package manager).</p>\n<h6>Install</h6>\n<p>From a fresh directory, run:</p>\n<pre><code class=\"language-shell\">uv pip install langflow -U\n</code></pre>\n<p>The latest Langflow package is installed.\nFor more information, see <a href=\"https://docs.langflow.org/get-started-installation#install-and-run-the-langflow-oss-python-package\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Install and run the Langflow OSS Python package</a>.</p>\n<h6>Run</h6>\n<p>Official release packages and tagged source archives disable automatic login by default. Set <code>LANGFLOW_SUPERUSER_PASSWORD</code> before starting Langflow, then sign in with the username <code>langflow</code> (or your configured <code>LANGFLOW_SUPERUSER</code>). Development branches retain automatic login by default. See <a href=\"https://docs.langflow.org/api-keys-and-authentication#start-a-langflow-server-with-authentication-enabled\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">authentication configuration</a>.</p>\n<p>To start Langflow, run:</p>\n<pre><code class=\"language-shell\">uv run langflow run\n</code></pre>\n<p>Langflow starts at <a href=\"http://127.0.0.1:7860\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">http://127.0.0.1:7860</a>.</p>\n<p>That's it! You're ready to build with Langflow! 🎉</p>",
+    "html": "<h5>Install locally (recommended)</h5>\n<p>Requires Python 3.11 through 3.14 and <a href=\"https://docs.astral.sh/uv/getting-started/installation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">uv</a> (recommended package manager).</p>\n<h6>Install</h6>\n<p>From a fresh directory, run:</p>\n<pre><code class=\"language-shell\">uv pip install langflow -U\n</code></pre>\n<p>The latest Langflow package is installed.\nFor more information, see <a href=\"https://docs.langflow.org/get-started-installation#install-and-run-the-langflow-oss-python-package\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Install and run the Langflow OSS Python package</a>.</p>\n<h6>Run</h6>\n<p>Official release packages and tagged source archives disable automatic login by default. Set <code>LANGFLOW_SUPERUSER_PASSWORD</code> before starting Langflow, then sign in with the username <code>langflow</code> (or your configured <code>LANGFLOW_SUPERUSER</code>). Development branches retain automatic login by default. See <a href=\"https://docs.langflow.org/api-keys-and-authentication#start-a-langflow-server-with-authentication-enabled\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">authentication configuration</a>.</p>\n<p>To start Langflow, run:</p>\n<pre><code class=\"language-shell\">uv run langflow run\n</code></pre>\n<p>Langflow starts at <a href=\"http://127.0.0.1:7860\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">http://127.0.0.1:7860</a>.</p>\n<p>That's it! You're ready to build with Langflow! 🎉</p>",
     "truncated": false,
-    "chars": 1062
+    "chars": 1070
    },
    "usage": null,
    "features": {
@@ -73,8 +73,8 @@
   },
   "headings": 14,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:19.931Z",
-  "checked_at": "2026-12-08T16:49:25.962Z"
+  "fetched_at": "2026-12-09T02:44:11.086Z",
+  "checked_at": "2026-12-09T02:44:11.086Z"
  },
  "contributors": {
   "count": 406,
@@ -82,5 +82,5 @@
   "anon": true,
   "fetched_at": "2026-12-08T04:31:51.417Z"
  },
- "details_checked_at": "2026-12-08T16:49:25.962Z"
+ "details_checked_at": "2026-12-09T02:44:11.086Z"
 }
