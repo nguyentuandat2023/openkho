@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-09T16:43:56.441Z",
+ "fetched_at": "2026-12-10T06:57:20.879Z",
  "meta": {
   "name": "excel-mcp-server",
   "owner": "haris-musa",
@@ -45,13 +45,13 @@
    "name": "MIT License"
   },
   "stars": 4415,
-  "forks": 504,
+  "forks": 505,
   "watchers": 23,
-  "open_issues": 1,
+  "open_issues": 0,
   "open_prs": null,
   "created_at": "2025-02-12T06:39:48Z",
-  "pushed_at": "2026-12-09T09:12:15Z",
-  "updated_at": "2026-12-09T09:24:49Z",
+  "pushed_at": "2026-12-10T06:52:55Z",
+  "updated_at": "2026-12-09T20:33:28Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,13 +60,13 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": true,
-  "size_kb": 2653,
+  "size_kb": 2736,
   "og_image": "https://opengraph.githubassets.com/1/haris-musa/excel-mcp-server",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 23441,
+  "length": 24004,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
@@ -80,15 +80,15 @@
    "usage": null,
    "features": {
     "title": "Features",
-    "html": "<p><strong>Charts and PivotTables</strong></p>\n<ul>\n<li>Create Excel charts with AI: column, bar, line, area, pie, doughnut, radar, scatter and\nbubble, with combos, secondary axes, trendlines and error bars</li>\n<li>The Excel 2016 chart types: waterfall, histogram, Pareto, box and whisker, treemap, sunburst\nand funnel</li>\n<li>Real PivotTables that Excel refreshes (grouping, calculated fields, \"show values as\",\nlayouts, filters), plus slicers and timelines for PivotTables and tables</li>\n<li>Sparklines (line, column, win/loss)</li>\n</ul>\n<p><strong>Formulas and dynamic arrays</strong></p>\n<ul>\n<li>Formulas are calculated without Excel by a built-in engine (479 functions, checked\nagainst more than 25,000 formulas recorded from real Excel), so <code>read_range</code> returns values\nfor files that were never opened in Excel</li>\n<li>Dynamic arrays (<code>FILTER</code>, <code>SORT</code>, <code>UNIQUE</code>, <code>SEQUENCE</code>, <code>LET</code>) are stored as Excel stores\nthem and spill into the cells next to them</li>\n<li>Find out why a number is wrong: trace precedents and dependents across sheets, names and\ntables, and evaluate a formula step by step as Excel's Evaluate Formula does</li>\n<li>Goal Seek: change an input until a formula reaches the value you want</li>\n</ul>\n<p><strong>Data, tables and rules</strong></p>\n<ul>\n<li>Read and write cells, dates and hyperlinks; tables with totals rows and calculated columns</li>\n<li>Conditional formatting (scales, data bars, icon sets, top/bottom, duplicates, text, dates),\ndata validation (dropdowns, limits, input messages)</li>\n<li>Sort, filter (with criteria), find and replace, remove duplicates, text to columns, fill\nseries, paste special</li>\n<li>Fonts, fills, borders, number formats, merged cells, frozen panes, grouping, print setup,\nsheet protection, images, notes and defined names. Inserting or deleting rows and columns\nupdates every reference, as in Excel</li>\n</ul>\n<p><strong>Large files</strong></p>\n<ul>\n<li>Reads stream the workbook and return pages, so memory stays flat on sheets with hundreds of\nthousands of rows; every call is bounded by size and cell limits</li>\n<li>Edits of a sheet of 1 MB of XML or more parse only the rows they touch, so inserting or\ndeleting rows and columns, sorting, replacing, copying a sheet and creating a PivotTable\ntake seconds on a 200,000-row sheet instead of minutes</li>\n</ul>\n<p><strong>Macros (opt-in)</strong></p>\n<ul>\n<li>Read the VBA code in <code>.xlsm</code> files. Writing VBA is off unless you start the server with\n<code>--allow-vba-write</code>, which also decides whether <code>create_workbook</code> and <code>import_workbook</code> may\nmake <code>.xlsm</code>/<code>.xltm</code> files; the server never runs macros</li>\n</ul>\n<p><strong>Safe by design</strong></p>\n<ul>\n<li>Optional folder confinement, a formula safety check, read-only mode, localhost-only HTTP by\ndefault, and atomic saves that never leave a half-written file</li>\n</ul>\n<p>Works with <code>.xlsx</code>, <code>.xlsm</code> (macros are preserved), <code>.xltx</code> and <code>.xltm</code> files. Existing\nthreaded comments, shapes, form controls and other content the tools cannot edit are kept as\nthey are.</p>",
+    "html": "<p><strong>Charts and PivotTables</strong></p>\n<ul>\n<li>Create Excel charts with AI: column, bar, line, area, pie, doughnut, radar, scatter and\nbubble, with combos, secondary axes, trendlines and error bars</li>\n<li>The Excel 2016 chart types: waterfall, histogram, Pareto, box and whisker, treemap, sunburst\nand funnel</li>\n<li>Real PivotTables that Excel refreshes (grouping, calculated fields, \"show values as\",\nlayouts, filters), plus slicers and timelines for PivotTables and tables</li>\n<li>Sparklines (line, column, win/loss)</li>\n</ul>\n<p><strong>Formulas and dynamic arrays</strong></p>\n<ul>\n<li>Formulas are calculated without Excel by a built-in engine (479 functions, checked\nagainst more than 25,000 formulas recorded from real Excel), so <code>read_range</code> returns values\nfor files that were never opened in Excel, and edits save those results with the formulas,\nso totals show in Excel's Protected View and in previews</li>\n<li>Dynamic arrays (<code>FILTER</code>, <code>SORT</code>, <code>UNIQUE</code>, <code>SEQUENCE</code>, <code>LET</code>) are stored as Excel stores\nthem and spill into the cells next to them</li>\n<li>Find out why a number is wrong: trace precedents and dependents across sheets, names and\ntables, and evaluate a formula step by step as Excel's Evaluate Formula does</li>\n<li>Goal Seek: change an input until a formula reaches the value you want</li>\n</ul>\n<p><strong>Data, tables and rules</strong></p>\n<ul>\n<li>Read and write cells, dates and hyperlinks; tables with totals rows and calculated columns</li>\n<li>Conditional formatting (scales, data bars, icon sets, top/bottom, duplicates, text, dates),\ndata validation (dropdowns, limits, input messages)</li>\n<li>Sort, filter (with criteria), find and replace, remove duplicates, text to columns, fill\nseries, paste special</li>\n<li>Fonts, fills, borders, number formats, merged cells, frozen panes, grouping, print setup,\nsheet protection, images, notes and defined names. Inserting or deleting rows and columns\nupdates every reference, as in Excel</li>\n</ul>\n<p><strong>Large files</strong></p>\n<ul>\n<li>Reads stream the workbook and return pages, so memory stays flat on sheets with hundreds of\nthousands of rows; every call is bounded by size and cell limits</li>\n<li>Edits of a sheet of 1 MB of XML or more parse only the rows they touch, so inserting or\ndeleting rows and columns, sorting, replacing, copying a sheet and creating a PivotTable\ntake seconds on a 200,000-row sheet instead of minutes</li>\n</ul>\n<p><strong>Macros (opt-in)</strong></p>\n<ul>\n<li>Read the VBA code in <code>.xlsm</code> files. Writing VBA is off unless you start the server with\n<code>--allow-vba-write</code>, which also decides whether <code>create_workbook</code> and <code>import_workbook</code> may\nmake <code>.xlsm</code>/<code>.xltm</code> files; the server never runs macros</li>\n</ul>\n<p><strong>Safe by design</strong></p>\n<ul>\n<li>Optional folder confinement, a formula safety check, read-only mode, localhost-only HTTP by\ndefault, and atomic saves that never leave a half-written file</li>\n</ul>\n<p>Works with <code>.xlsx</code>, <code>.xlsm</code> (macros are preserved), <code>.xltx</code> and <code>.xltm</code> files. Existing\nthreaded comments, shapes, form controls and other content the tools cannot edit are kept as\nthey are.</p>",
     "truncated": false,
-    "chars": 2787
+    "chars": 2895
    }
   },
   "headings": 16,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:27.627Z",
-  "checked_at": "2026-12-09T16:45:40.237Z"
+  "fetched_at": "2026-12-10T06:58:34.569Z",
+  "checked_at": "2026-12-10T06:58:34.569Z"
  },
  "contributors": {
   "count": 15,
@@ -96,5 +96,5 @@
   "anon": true,
   "fetched_at": "2026-12-09T16:45:54.270Z"
  },
- "details_checked_at": "2026-12-09T16:45:40.237Z"
+ "details_checked_at": "2026-12-10T06:58:34.569Z"
 }

@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-09T16:44:00.221Z",
+ "fetched_at": "2026-12-10T06:57:23.244Z",
  "meta": {
   "name": "langfuse",
   "owner": "langfuse",
@@ -44,14 +44,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 38413,
+  "stars": 38439,
   "forks": 4426,
   "watchers": 115,
-  "open_issues": 1316,
+  "open_issues": 1318,
   "open_prs": null,
   "created_at": "2023-05-18T17:47:09Z",
-  "pushed_at": "2026-12-09T16:15:55Z",
-  "updated_at": "2026-12-09T15:56:01Z",
+  "pushed_at": "2026-12-10T06:45:49Z",
+  "updated_at": "2026-12-10T06:42:02Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,22 +60,22 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 312768,
+  "size_kb": 312875,
   "og_image": "https://opengraph.githubassets.com/1/langfuse/langfuse",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 58787,
+  "length": 58795,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
   "sections": {
    "install": {
     "title": "Quickstart",
-    "html": "<p>Instrument your app and start ingesting traces to Langfuse, thereby tracking LLM calls and other relevant logic in your app such as retrieval, embedding, or agent actions. Inspect and debug complex logs and user sessions.</p>\n<h5>🤖 Agentic installation (recommended)</h5>\n<p>Install the <a href=\"https://github.com/langfuse/skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse Agent Skill</a> to let your coding agent access all Langfuse features, then ask it to add tracing to your application:</p>\n<pre><code class=\"language-txt\">Install the Langfuse Agent Skill from github.com/langfuse/skills\nand use it to add tracing to this application with Langfuse\nfollowing best practices.\n</code></pre>\n<p>You can also install the skill with the <a href=\"https://www.npmjs.com/package/skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">skills CLI</a> (<code>npx skills add langfuse/skills --skill \"langfuse\"</code>) or the <a href=\"https://cursor.com/marketplace/langfuse\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse Cursor plugin</a>. If your agent supports MCP, add the <a href=\"https://langfuse.com/docs/docs-mcp\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse Docs MCP server</a> (<code>https://langfuse.com/api/mcp</code>, no authentication) so it can look up current documentation while it works. See the <a href=\"https://langfuse.com/docs/observability/get-started\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">get started guide</a> for details.</p>\n<h5>🛠️ Manual installation</h5>\n<h6>1️⃣ Create new project</h6>\n<ol>\n<li><a href=\"https://langfuse.com/cloud\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Create Langfuse account</a> or <a href=\"https://langfuse.com/self-hosting\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">self-host</a></li>\n<li>Create a new project</li>\n<li>Create new API credentials in the project settings</li>\n</ol>\n<h6>2️⃣ Log your first LLM call</h6>\n<p>The <a href=\"https://langfuse.com/docs/observability/sdk/instrumentation#observe-wrapper\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>@observe()</code> decorator</a> makes it easy to trace any Python LLM application. In this quickstart we also use the Langfuse <a href=\"https://langfuse.com/integrations/model-providers/openai-py\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">OpenAI integration</a> to automatically capture all model parameters.</p>\n<blockquote>\n<p>[!TIP]\nNot using OpenAI? Visit <a href=\"https://langfuse.com/docs/observability/get-started\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">our documentation</a> to learn how to log other models and frameworks.</p>\n</blockquote>\n<pre><code class=\"language-bash\">pip install langfuse openai\n</code></pre>\n<pre><code class=\"language-bash\">LANGFUSE_SECRET_KEY=\"sk-lf-...\"\nLANGFUSE_PUBLIC_KEY=\"pk-lf-...\"\nLANGFUSE_BASE_URL=\"https://cloud.langfuse.com\" # 🇪🇺 EU region\n# LANGFUSE_BASE_URL=\"https://us.cloud.langfuse.com\" # 🇺🇸 US region\n# LANGFUSE_BASE_URL=\"https://jp.cloud.langfuse.com\" # 🇯🇵 Japan region\n# LANGFUSE_BASE_URL=\"https://hipaa.cloud.langfuse.com\" # ⚕️ HIPAA region\n</code></pre>\n<pre><code class=\"language-python\">from langfuse import observe\nfrom langfuse.openai import openai # OpenAI integration\n\n@observe()\ndef story():\n    return openai.chat.completions.create(\n        model=\"gpt-4o\",\n        messages=[{\"role\": \"user\", \"content\": \"What is Langfuse?\"}],\n    ).choices[0].message.content\n\n@observe()\ndef main():\n    return story()\n\nmain()\n</code></pre>\n<h6>3️⃣ See traces in Langfuse</h6>\n<p>See your language model calls and other application logic in Langfuse.</p>\n<img src=\"https://github.com/user-attachments/assets/8f6995b7-285f-441a-b52f-1331d13ceb45\" alt=\"example-trace-for-github\" loading=\"lazy\" decoding=\"async\" width=\"1600\" /><p><em><a href=\"https://cloud.langfuse.com/project/cloramnkj0002jz088vzn1ja4/traces/db22d0a442216b485abd83cc9df6d9ee\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Public example trace in Langfuse</a></em></p>",
+    "html": "<p>Instrument your app and start ingesting traces to Langfuse, thereby tracking LLM calls and other relevant logic in your app such as retrieval, embedding, or agent actions. Inspect and debug complex logs and user sessions.</p>\n<h5>🤖 Agentic installation (recommended)</h5>\n<p>Install the <a href=\"https://github.com/langfuse/skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse Agent Skill</a> to let your coding agent access all Langfuse features, then ask it to add tracing to your application:</p>\n<pre><code class=\"language-txt\">Install the Langfuse Agent Skill from github.com/langfuse/skills\nand use it to add tracing to this application with Langfuse\nfollowing best practices.\n</code></pre>\n<p>You can also install the skill with the <a href=\"https://www.npmjs.com/package/skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">skills CLI</a> (<code>npx skills add langfuse/skills --skill \"langfuse\"</code>) or the <a href=\"https://cursor.com/marketplace/langfuse\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse Cursor plugin</a>. If your agent supports MCP, add the <a href=\"https://langfuse.com/docs/docs-mcp\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Langfuse Docs MCP server</a> (<code>https://langfuse.com/api/mcp</code>, no authentication) so it can look up current documentation while it works. See the <a href=\"https://langfuse.com/docs/observability/get-started\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">get started guide</a> for details.</p>\n<h5>🛠️ Manual installation</h5>\n<h6>1️⃣ Create new project</h6>\n<ol>\n<li><a href=\"https://langfuse.com/cloud\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Create Langfuse account</a> or <a href=\"https://langfuse.com/self-hosting\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">self-host</a></li>\n<li>Create a new project</li>\n<li>Create new API credentials in the project settings</li>\n</ol>\n<h6>2️⃣ Log your first LLM call</h6>\n<p>The <a href=\"https://langfuse.com/docs/observability/sdk/instrumentation#observe-wrapper\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>@observe()</code> decorator</a> makes it easy to trace any Python LLM application. In this quickstart we also use the Langfuse <a href=\"https://langfuse.com/integrations/model-providers/openai-py\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">OpenAI integration</a> to automatically capture all model parameters.</p>\n<blockquote>\n<p>[!TIP]\nNot using OpenAI? Visit <a href=\"https://langfuse.com/docs/observability/get-started\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">our documentation</a> to learn how to log other models and frameworks.</p>\n</blockquote>\n<pre><code class=\"language-bash\">pip install langfuse openai\n</code></pre>\n<pre><code class=\"language-bash\">LANGFUSE_SECRET_KEY=\"sk-lf-...\"\nLANGFUSE_PUBLIC_KEY=\"&lt;your-project-id&gt;\"\nLANGFUSE_BASE_URL=\"https://cloud.langfuse.com\" # 🇪🇺 EU region\n# LANGFUSE_BASE_URL=\"https://us.cloud.langfuse.com\" # 🇺🇸 US region\n# LANGFUSE_BASE_URL=\"https://jp.cloud.langfuse.com\" # 🇯🇵 Japan region\n# LANGFUSE_BASE_URL=\"https://hipaa.cloud.langfuse.com\" # ⚕️ HIPAA region\n</code></pre>\n<pre><code class=\"language-python\">from langfuse import observe\nfrom langfuse.openai import openai # OpenAI integration\n\n@observe()\ndef story():\n    return openai.chat.completions.create(\n        model=\"gpt-4o\",\n        messages=[{\"role\": \"user\", \"content\": \"What is Langfuse?\"}],\n    ).choices[0].message.content\n\n@observe()\ndef main():\n    return story()\n\nmain()\n</code></pre>\n<h6>3️⃣ See traces in Langfuse</h6>\n<p>See your language model calls and other application logic in Langfuse.</p>\n<img src=\"https://github.com/user-attachments/assets/8f6995b7-285f-441a-b52f-1331d13ceb45\" alt=\"example-trace-for-github\" loading=\"lazy\" decoding=\"async\" width=\"1600\" /><p><em><a href=\"https://cloud.langfuse.com/project/cloramnkj0002jz088vzn1ja4/traces/db22d0a442216b485abd83cc9df6d9ee\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Public example trace in Langfuse</a></em></p>",
     "truncated": false,
-    "chars": 3107
+    "chars": 3115
    },
    "usage": null,
    "features": {
@@ -87,8 +87,8 @@
   },
   "headings": 21,
   "processor": 4,
-  "fetched_at": "2026-12-02T09:08:34.554Z",
-  "checked_at": "2026-12-09T16:45:40.410Z"
+  "fetched_at": "2026-12-10T06:58:34.711Z",
+  "checked_at": "2026-12-10T06:58:34.711Z"
  },
  "contributors": {
   "count": 248,
@@ -96,5 +96,5 @@
   "anon": true,
   "fetched_at": "2026-12-09T16:45:54.750Z"
  },
- "details_checked_at": "2026-12-09T16:45:40.410Z"
+ "details_checked_at": "2026-12-10T06:58:34.711Z"
 }

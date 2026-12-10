@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-12-09T16:47:46.444Z",
+ "computed_at": "2026-12-10T07:00:15.218Z",
  "curated_missing_github_id": [],
  "missing_contributors": 2372,
  "stale_over_48h": [
@@ -161,11 +161,13 @@
   "aasejacobsen56168/papaya-nsfw-llm",
   "SwimmerLadle/TranslucentTB",
   "CityChampionBoutique/orca-community",
+  "Beingmogutter/t3code-extended",
   "GTA-Vl-Port-PC/.github",
   "rinbayconra1977/mit-institute-free-ai-api",
+  "okimesem1983/blender-ai-mcp-addon",
   "naziraseraezra/Gta6-port"
  ],
- "low_quality_coverage": 8,
+ "low_quality_coverage": 0,
  "insufficient_trending": 0,
  "not_found": [
   {
@@ -390,6 +392,11 @@
   },
   {
    "id": "shortstudioloop/oeksound-nimble-flutter",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "DimitriFourny/fast-decomp",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1102,6 +1109,11 @@
    "id": "endpoint527/cs2-external-cheat",
    "origin": "radar",
    "status": "not_found"
+  },
+  {
+   "id": "peroroti1973/biomewright",
+   "origin": "radar",
+   "status": "not_found"
   }
  ],
  "renamed": [
@@ -1280,21 +1292,15 @@
  ],
  "anomalies": [
   {
-   "id": "firecrawl/firecrawl",
-   "reasons": [
-    "+329 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "EbookFoundation/free-programming-books",
    "reasons": [
-    "+524 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+467 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "nilbuild/developer-roadmap",
    "reasons": [
-    "+397 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+390 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1322,9 +1328,9 @@
    ]
   },
   {
-   "id": "alibaba/open-code-review",
+   "id": "DeusData/codebase-memory-mcp",
    "reasons": [
-    "+1.193 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+338 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1510,13 +1516,13 @@
   {
    "id": "AgenticOrgLab/ExecOrchestra",
    "reasons": [
-    "+1.217 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+947 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+470 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+469 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1534,13 +1540,13 @@
   {
    "id": "scottsturrock/mate-wayland-desktop",
    "reasons": [
-    "repo mới với 1.279 sao nhưng gần như không có fork (4) và chưa có issue nào"
+    "repo mới với 1.278 sao nhưng gần như không có fork (4) và chưa có issue nào"
    ]
   },
   {
    "id": "fujc683/awesome-seedance-2-5-flash-prompts",
    "reasons": [
-    "+391 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+392 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1604,9 +1610,15 @@
    ]
   },
   {
+   "id": "GanymedeNil/Keypost",
+   "reasons": [
+    "+330 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
    "id": "genalyu/office-cursor",
    "reasons": [
-    "repo mới với 453 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+457 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1618,7 +1630,7 @@
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "repo mới với 562 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 589 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1636,7 +1648,7 @@
   {
    "id": "MobiusQuant/MobiusDM-Console",
    "reasons": [
-    "+307 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+329 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
