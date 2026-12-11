@@ -1,14 +1,14 @@
 {
- "computed_at": "2026-12-11T00:16:30.840Z",
+ "computed_at": "2026-12-11T15:09:29.137Z",
  "curated_missing_github_id": [],
- "missing_contributors": 2383,
+ "missing_contributors": 2385,
  "stale_over_48h": [
   "Folkbench/folkbench",
   "Banan1cee/whale_girl",
+  "Dodaios/ste80-humanizer",
   "duwqijlk/muse-protocol",
   "renzyxx/WacOS",
   "R0Y00/Xbox2Windows",
-  "xcl-dev/xcl",
   "LooperSalty/AnyXboxX",
   "brcly/TuxBox",
   "crhywun/g1-acq",
@@ -28,7 +28,6 @@
   "PastiiJay/klbf-lab",
   "TaynanGT/Vice-Tay",
   "DoubleGhosty/cool_fox",
-  "readmet3xt-lab/foxhound",
   "eikkapine/jaxe",
   "quartzdev666/windows-pdf-editor",
   "Ash793318/windows-hardware-monitor",
@@ -104,7 +103,6 @@
   "neo5415/riot-game-offline-presence-manager",
   "Rust517-hash/discord-client-customizer",
   "helix398/discord-desktop-client",
-  "teakcode240/discord-client-mod-windows",
   "onyx-411/discord-rich-presence-windows",
   "Graysons504/liveportrait-webui",
   "cirquegilding2943/dont-splash-script-hub",
@@ -113,9 +111,7 @@
   "fuseairflow57/codex-executor",
   "lenagoddard18/qbittorrent-pro",
   "statorwander4815/reaper-daw",
-  "chunkbuffer/gemma-3-local-ai-win64",
   "gateway2385/7-zip-pro",
-  "sparktart87/localsend-pro",
   "hedgerowriverbed/rustdesk-pro",
   "enameldrift/gpt-fdisk-setup",
   "lupes37511/pkg-config-lite-setup",
@@ -124,7 +120,6 @@
   "mays69426/oobabooga-webui",
   "lrahimi24/applio-fp8",
   "catherinehosseini/trellis-3d-cuda",
-  "syscall879/nsp-box-emulator-x64",
   "Mata60/jupiter-trading-bot",
   "douglas3554/uniswap-v4-mev-bot",
   "sienna247/binance-trading-bot-sniper",
@@ -134,7 +129,6 @@
   "merlindrawbridge/ability-wars-script-hub",
   "AttilaHuff/roblox-executor-x64",
   "owl663/minecraft-overlay-x64",
-  "gatehouse10/elite-dangerous-overlay-x64",
   "tantivyassembly/american-truck-simulator-companion-x64",
   "kendrick4327/do-not-stop-script-x64",
   "oatraven/pro-tools-audio-x64",
@@ -147,11 +141,22 @@
   "GTA-Vl-Port-PC/.github",
   "rinbayconra1977/mit-institute-free-ai-api",
   "okimesem1983/blender-ai-mcp-addon",
-  "naziraseraezra/Gta6-port"
+  "naziraseraezra/Gta6-port",
+  "endpoint527/cs2-external-cheat"
  ],
- "low_quality_coverage": 15,
+ "low_quality_coverage": 33,
  "insufficient_trending": 0,
  "not_found": [
+  {
+   "id": "bountyyfi/lonkero",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "15H4NT/Grade-Prophet",
+   "origin": "radar",
+   "status": "not_found"
+  },
   {
    "id": "Folkbench/folkbench",
    "origin": "radar",
@@ -189,11 +194,6 @@
   },
   {
    "id": "R0Y00/Xbox2Windows",
-   "origin": "radar",
-   "status": "blocked"
-  },
-  {
-   "id": "xcl-dev/xcl",
    "origin": "radar",
    "status": "blocked"
   },
@@ -314,11 +314,6 @@
   },
   {
    "id": "DoubleGhosty/cool_fox",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "readmet3xt-lab/foxhound",
    "origin": "radar",
    "status": "not_found"
   },
@@ -788,11 +783,6 @@
    "status": "not_found"
   },
   {
-   "id": "teakcode240/discord-client-mod-windows",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "onyx-411/discord-rich-presence-windows",
    "origin": "radar",
    "status": "not_found"
@@ -838,17 +828,7 @@
    "status": "not_found"
   },
   {
-   "id": "chunkbuffer/gemma-3-local-ai-win64",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "gateway2385/7-zip-pro",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "sparktart87/localsend-pro",
    "origin": "radar",
    "status": "not_found"
   },
@@ -889,11 +869,6 @@
   },
   {
    "id": "catherinehosseini/trellis-3d-cuda",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "syscall879/nsp-box-emulator-x64",
    "origin": "radar",
    "status": "not_found"
   },
@@ -943,11 +918,6 @@
    "status": "not_found"
   },
   {
-   "id": "gatehouse10/elite-dangerous-overlay-x64",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "tantivyassembly/american-truck-simulator-companion-x64",
    "origin": "radar",
    "status": "not_found"
@@ -993,6 +963,11 @@
    "status": "not_found"
   },
   {
+   "id": "SailmakerSave/portwatch-vi-toolkit",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "Beingmogutter/t3code-extended",
    "origin": "radar",
    "status": "not_found"
@@ -1033,6 +1008,41 @@
    "status": "not_found"
   },
   {
+   "id": "veristack-ai/.github",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "veristack-ai/face-recognition-api-javascript",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "veristack-ai/face-recognition-api-python",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "veristack-ai/id-document-verification-api-javascript",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "veristack-ai/id-document-verification-api-python",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "veristack-ai/synthetic-test-documents-api-javascript",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "veristack-ai/synthetic-test-documents-api-python",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "BladesmithNote/DolphinPro",
    "origin": "radar",
    "status": "not_found"
@@ -1054,6 +1064,36 @@
   },
   {
    "id": "RollerWarehouse/YuzuEnhanced",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "orkeveli1976/thicketry-scatter",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "gnomisunpu1979/dollyard-camera",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "eltirera1986/tumblewick-sim",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "reutalmodil1979/clayvane-sculpt",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "lipszuperna1977/quadloom-retopo",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "rehihyne1982/cowlick-hair",
    "origin": "radar",
    "status": "not_found"
   }
@@ -1152,6 +1192,10 @@
    "to": "pgrundev/pgboxdb"
   },
   {
+   "from": "shardpoemwire/grade-oracle-forecast",
+   "to": "shardpoemwire/Windows-11-Debloat-FPS-Booster"
+  },
+  {
    "from": "scottsturrock/open-suite",
    "to": "open-web-security/open-suite"
   },
@@ -1196,8 +1240,8 @@
    "to": "openartifactsai/open-artifacts"
   },
   {
-   "from": "ivall/xcl",
-   "to": "xcl-dev/xcl"
+   "from": "HSgod/ps5-fpsunlocker-gta6",
+   "to": "HSgod/ViceTuner"
   },
   {
    "from": "Keel62155/VIctoryUnified",
@@ -1234,21 +1278,39 @@
  ],
  "anomalies": [
   {
+   "id": "firecrawl/firecrawl",
+   "reasons": [
+    "+2.592 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
    "id": "EbookFoundation/free-programming-books",
    "reasons": [
-    "+458 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+433 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "nilbuild/developer-roadmap",
    "reasons": [
-    "+367 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+389 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "torvalds/linux",
+   "reasons": [
+    "+508 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "BurntSushi/ripgrep",
    "reasons": [
-    "+348 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+305 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "practical-tutorials/project-based-learning",
+   "reasons": [
+    "+359 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1267,6 +1329,18 @@
    "id": "mattpocock/skills",
    "reasons": [
     "rất ít người đóng góp (10) so với tốc độ tăng sao"
+   ]
+  },
+  {
+   "id": "DeusData/codebase-memory-mcp",
+   "reasons": [
+    "+335 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "heardlabs/heard",
+   "reasons": [
+    "+640 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
@@ -1446,7 +1520,7 @@
   {
    "id": "AgenticOrgLab/ExecOrchestra",
    "reasons": [
-    "+2.076 sao nhưng chỉ +5 fork trong cùng kỳ"
+    "+2.252 sao nhưng chỉ +3 fork trong cùng kỳ"
    ]
   },
   {
@@ -1470,13 +1544,13 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+645 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+649 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "scottsturrock/mate-wayland-desktop",
    "reasons": [
-    "repo mới với 1.277 sao nhưng gần như không có fork (4) và chưa có issue nào"
+    "repo mới với 1.278 sao nhưng gần như không có fork (4) và chưa có issue nào"
    ]
   },
   {
@@ -1554,7 +1628,7 @@
   {
    "id": "genalyu/office-cursor",
    "reasons": [
-    "+467 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+478 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1584,13 +1658,19 @@
   {
    "id": "MobiusQuant/MobiusDM-Console",
    "reasons": [
-    "+337 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+349 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "wrong-nebula/sculta",
    "reasons": [
     "rất ít người đóng góp (12) so với tốc độ tăng sao"
+   ]
+  },
+  {
+   "id": "borealisalastor-byte/ai-vision-lab",
+   "reasons": [
+    "repo mới với 318 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   }
  ],
