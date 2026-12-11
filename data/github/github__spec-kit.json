@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-10T06:56:36.882Z",
+ "fetched_at": "2026-12-11T00:12:12.021Z",
  "meta": {
   "name": "spec-kit",
   "owner": "github",
@@ -31,14 +31,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 154878,
-  "forks": 13901,
+  "stars": 154979,
+  "forks": 13912,
   "watchers": 754,
   "open_issues": 277,
   "open_prs": null,
   "created_at": "2025-08-21T22:54:31Z",
-  "pushed_at": "2026-12-09T23:04:27Z",
-  "updated_at": "2026-12-10T06:55:40Z",
+  "pushed_at": "2026-12-10T21:53:35Z",
+  "updated_at": "2026-12-10T23:53:17Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -47,22 +47,22 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 24983,
+  "size_kb": 25078,
   "og_image": "https://opengraph.githubassets.com/1/github/spec-kit",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 14559,
+  "length": 14718,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Get started",
-    "html": "<p>You need Python 3.11+, <a href=\"https://github.github.io/spec-kit/install/uv.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">uv</a>,\nand a supported AI coding agent on Linux, macOS, or Windows.</p>\n<p>Run these commands in your terminal to install Spec Kit and create a project.\nThis example uses GitHub Copilot.</p>\n<pre><code class=\"language-bash\">uv tool install specify-cli\nspecify init my-project --integration copilot\ncd my-project\n</code></pre>\n<p><a></a></p>\n<p>After installing the Specify CLI and creating your project, launch your coding\nagent in the project directory, then choose a process below.</p>\n<p>For other setups:</p>\n<ul>\n<li><a href=\"https://github.github.io/spec-kit/installation.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Installation</a> for pinned releases, other installers, CI, and troubleshooting.</li>\n<li><a href=\"https://github.github.io/spec-kit/how-to/existing-projects.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Existing projects</a> to start with code you already have.</li>\n<li><a href=\"https://github.github.io/spec-kit/integrations/index.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Other agents</a> for integration keys and <a href=\"https://github.github.io/spec-kit/integrations/cli.html#command-invocation\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">invocation syntax</a>.</li>\n<li><a href=\"https://github.github.io/spec-kit/upgrade.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Upgrade</a> to update an existing installation.</li>\n</ul>\n<p><a></a>\n<a></a></p>",
+    "html": "<p>You need Python 3.11+, <a href=\"https://github.github.io/spec-kit/install/uv.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">uv</a>,\nand a supported AI coding agent on Linux, macOS, or Windows.\nThe PowerShell scripts, the default on Windows, require\n<a href=\"https://github.github.io/spec-kit/installation.html#installing-powershell-7-or-later\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PowerShell 7+</a>.</p>\n<p>Run these commands in your terminal to install Spec Kit and create a project.\nThis example uses GitHub Copilot.</p>\n<pre><code class=\"language-bash\">uv tool install specify-cli\nspecify init my-project --integration copilot\ncd my-project\n</code></pre>\n<p><a></a></p>\n<p>After installing the Specify CLI and creating your project, launch your coding\nagent in the project directory, then choose a process below.</p>\n<p>For other setups:</p>\n<ul>\n<li><a href=\"https://github.github.io/spec-kit/installation.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Installation</a> for pinned releases, other installers, CI, and troubleshooting.</li>\n<li><a href=\"https://github.github.io/spec-kit/how-to/existing-projects.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Existing projects</a> to start with code you already have.</li>\n<li><a href=\"https://github.github.io/spec-kit/integrations/index.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Other agents</a> for integration keys and <a href=\"https://github.github.io/spec-kit/integrations/cli.html#command-invocation\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">invocation syntax</a>.</li>\n<li><a href=\"https://github.github.io/spec-kit/upgrade.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Upgrade</a> to update an existing installation.</li>\n</ul>\n<p><a></a>\n<a></a></p>",
     "truncated": false,
-    "chars": 1200
+    "chars": 1359
    },
    "usage": null,
    "features": {
@@ -74,8 +74,8 @@
   },
   "headings": 11,
   "processor": 4,
-  "fetched_at": "2026-12-09T02:44:17.248Z",
-  "checked_at": "2026-12-10T06:58:32.469Z"
+  "fetched_at": "2026-12-11T00:14:40.083Z",
+  "checked_at": "2026-12-11T00:14:40.083Z"
  },
  "contributors": {
   "count": 379,
@@ -83,5 +83,5 @@
   "anon": true,
   "fetched_at": "2026-12-09T16:45:50.258Z"
  },
- "details_checked_at": "2026-12-10T06:58:32.469Z"
+ "details_checked_at": "2026-12-11T00:14:40.083Z"
 }

@@ -1,24 +1,12 @@
 {
- "computed_at": "2026-12-10T07:00:15.218Z",
+ "computed_at": "2026-12-11T00:16:30.840Z",
  "curated_missing_github_id": [],
- "missing_contributors": 2372,
+ "missing_contributors": 2383,
  "stale_over_48h": [
-  "pocketpaw/pocketpaw",
   "Folkbench/folkbench",
   "Banan1cee/whale_girl",
-  "findavoulot1973/Blender-AI-MCP-Suite",
-  "credoksopho1984/blender-ai-copilot-studio",
-  "baiblinocun1986/blender-ai-copilot-hub",
-  "precygtrucqui1981/blender-ai-copilot-lab",
-  "Doug-218/blender-ai-copilot-forge",
-  "benzgasfuncring197110/blender-ai-copilot-bridge",
-  "fumbdendade19718/blender-ai-copilot-desk",
-  "tiobeharxi1987/blender-ai-copilot-flow",
-  "zovulrira1974/blender-ai-copilot-assets",
   "duwqijlk/muse-protocol",
   "renzyxx/WacOS",
-  "duwqijlk/google-trial-tool",
-  "umbra0688/windows-clipboard-manager-sync",
   "R0Y00/Xbox2Windows",
   "xcl-dev/xcl",
   "LooperSalty/AnyXboxX",
@@ -28,25 +16,19 @@
   "olive527/steam-library-manager-windows",
   "Basil0879/steam-game-idler",
   "peak85-sketch/stardew-valley-mod-manager",
-  "Indigo-0167/universal-game-mod-manager",
   "solv4626/steam-achievement-manager-windows",
   "kai415-debug/ffmpeg-video-audio-converter",
   "Nebula4207/av1-video-encoder-gui",
   "umbradev315/ffmpeg-video-audio-converter",
   "Umbra9179/clipboard-history-manager-windows",
-  "Marvisak/VIctory",
-  "ProjectLeonida/mandy",
   "ProjectLeonidaL/leonida",
-  "edsuuu/VI-BR-PORT",
   "pragyaangaur/VIctory-macOS",
   "ZigZagBoi1/ScarlettPort",
-  "uiliannn/VItoriaBr",
   "stellarr-studio/kelvaroq",
   "PastiiJay/klbf-lab",
   "TaynanGT/Vice-Tay",
   "DoubleGhosty/cool_fox",
   "readmet3xt-lab/foxhound",
-  "Pixel679-cmyk/windows-titlebar-blur-customizer",
   "eikkapine/jaxe",
   "quartzdev666/windows-pdf-editor",
   "Ash793318/windows-hardware-monitor",
@@ -167,14 +149,9 @@
   "okimesem1983/blender-ai-mcp-addon",
   "naziraseraezra/Gta6-port"
  ],
- "low_quality_coverage": 0,
+ "low_quality_coverage": 15,
  "insufficient_trending": 0,
  "not_found": [
-  {
-   "id": "pocketpaw/pocketpaw",
-   "origin": "radar",
-   "status": "not_found"
-  },
   {
    "id": "Folkbench/folkbench",
    "origin": "radar",
@@ -191,52 +168,12 @@
    "status": "not_found"
   },
   {
-   "id": "findavoulot1973/Blender-AI-MCP-Suite",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "credoksopho1984/blender-ai-copilot-studio",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "baiblinocun1986/blender-ai-copilot-hub",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "precygtrucqui1981/blender-ai-copilot-lab",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Doug-218/blender-ai-copilot-forge",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "benzgasfuncring197110/blender-ai-copilot-bridge",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "fumbdendade19718/blender-ai-copilot-desk",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "tiobeharxi1987/blender-ai-copilot-flow",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "zovulrira1974/blender-ai-copilot-assets",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "duwqijlk/muse-protocol",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "openartifactsai/open-artifacts",
    "origin": "radar",
    "status": "not_found"
   },
@@ -246,12 +183,7 @@
    "status": "not_found"
   },
   {
-   "id": "duwqijlk/google-trial-tool",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "umbra0688/windows-clipboard-manager-sync",
+   "id": "gityuanbao/liuxiaoyan-action",
    "origin": "radar",
    "status": "not_found"
   },
@@ -296,11 +228,6 @@
    "status": "not_found"
   },
   {
-   "id": "Indigo-0167/universal-game-mod-manager",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "solv4626/steam-achievement-manager-windows",
    "origin": "radar",
    "status": "not_found"
@@ -326,24 +253,9 @@
    "status": "not_found"
   },
   {
-   "id": "Marvisak/VIctory",
-   "origin": "radar",
-   "status": "blocked"
-  },
-  {
-   "id": "ProjectLeonida/mandy",
-   "origin": "radar",
-   "status": "blocked"
-  },
-  {
    "id": "ProjectLeonidaL/leonida",
    "origin": "radar",
    "status": "not_found"
-  },
-  {
-   "id": "edsuuu/VI-BR-PORT",
-   "origin": "radar",
-   "status": "blocked"
   },
   {
    "id": "pragyaangaur/VIctory-macOS",
@@ -354,11 +266,6 @@
    "id": "ZigZagBoi1/ScarlettPort",
    "origin": "radar",
    "status": "blocked"
-  },
-  {
-   "id": "uiliannn/VItoriaBr",
-   "origin": "radar",
-   "status": "not_found"
   },
   {
    "id": "stellarr-studio/kelvaroq",
@@ -412,11 +319,6 @@
   },
   {
    "id": "readmet3xt-lab/foxhound",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Pixel679-cmyk/windows-titlebar-blur-customizer",
    "origin": "radar",
    "status": "not_found"
   },
@@ -896,6 +798,11 @@
    "status": "not_found"
   },
   {
+   "id": "CyanMillerSaw/poker-pushfold",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "Graysons504/liveportrait-webui",
    "origin": "radar",
    "status": "not_found"
@@ -1081,7 +988,17 @@
    "status": "not_found"
   },
   {
+   "id": "NinjaStation/phonebox-pro",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "Beingmogutter/t3code-extended",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "Boltdiaqueduct/VoiceStudio-Local",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1112,6 +1029,31 @@
   },
   {
    "id": "peroroti1973/biomewright",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "BladesmithNote/DolphinPro",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "fiendpelicanmarch/OllamaDesktop",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "swarmbaserecord93/FreqtradeEnhanced",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "RapidMartinRenew/XMRigEnhanced",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "RollerWarehouse/YuzuEnhanced",
    "origin": "radar",
    "status": "not_found"
   }
@@ -1258,10 +1200,6 @@
    "to": "xcl-dev/xcl"
   },
   {
-   "from": "ubiquitarianism/leonida",
-   "to": "ProjectLeonida/mandy"
-  },
-  {
    "from": "Keel62155/VIctoryUnified",
    "to": "Keel62155/Classy"
   },
@@ -1276,6 +1214,10 @@
   {
    "from": "QuixiAI/nvdriver",
    "to": "nvdriver/nvdriver"
+  },
+  {
+   "from": "RyouDYFZ/RecognizeMe",
+   "to": "RyoShiori/RecognizeMe"
   },
   {
    "from": "wrong-nebula/forma",
@@ -1294,13 +1236,13 @@
   {
    "id": "EbookFoundation/free-programming-books",
    "reasons": [
-    "+467 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+458 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "nilbuild/developer-roadmap",
    "reasons": [
-    "+390 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+367 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1325,12 +1267,6 @@
    "id": "mattpocock/skills",
    "reasons": [
     "rất ít người đóng góp (10) so với tốc độ tăng sao"
-   ]
-  },
-  {
-   "id": "DeusData/codebase-memory-mcp",
-   "reasons": [
-    "+338 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1478,12 +1414,6 @@
    ]
   },
   {
-   "id": "huami1314/GestaltX",
-   "reasons": [
-    "rất ít người đóng góp (19) so với tốc độ tăng sao"
-   ]
-  },
-  {
    "id": "XinaTian/MROffice",
    "reasons": [
     "rất ít người đóng góp (3) so với tốc độ tăng sao"
@@ -1516,13 +1446,19 @@
   {
    "id": "AgenticOrgLab/ExecOrchestra",
    "reasons": [
-    "+947 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+2.076 sao nhưng chỉ +5 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "EunChae1110/mmforge-platform",
+   "reasons": [
+    "+304 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+469 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+470 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1534,13 +1470,13 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+641 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+645 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "scottsturrock/mate-wayland-desktop",
    "reasons": [
-    "repo mới với 1.278 sao nhưng gần như không có fork (4) và chưa có issue nào"
+    "repo mới với 1.277 sao nhưng gần như không có fork (4) và chưa có issue nào"
    ]
   },
   {
@@ -1618,7 +1554,7 @@
   {
    "id": "genalyu/office-cursor",
    "reasons": [
-    "+457 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+467 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1630,7 +1566,7 @@
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "repo mới với 589 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "+357 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1648,7 +1584,7 @@
   {
    "id": "MobiusQuant/MobiusDM-Console",
    "reasons": [
-    "+329 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+337 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {

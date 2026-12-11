@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-10T06:57:22.628Z",
+ "fetched_at": "2026-12-11T00:13:11.212Z",
  "meta": {
   "name": "mcp-for-beginners",
   "owner": "microsoft",
@@ -38,14 +38,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 17829,
-  "forks": 5728,
+  "stars": 17840,
+  "forks": 5730,
   "watchers": 131,
-  "open_issues": 9,
+  "open_issues": 1,
   "open_prs": null,
   "created_at": "2025-04-04T20:46:17Z",
-  "pushed_at": "2026-12-10T00:10:53Z",
-  "updated_at": "2026-12-09T19:02:31Z",
+  "pushed_at": "2026-12-10T15:42:32Z",
+  "updated_at": "2026-12-10T15:55:31Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -54,30 +54,30 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": true,
-  "size_kb": 2903599,
+  "size_kb": 2903528,
   "og_image": "https://opengraph.githubassets.com/1/microsoft/mcp-for-beginners",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 36661,
+  "length": 36824,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Quick start",
-    "html": "<p>You'll need basic programming knowledge, <a href=\"https://git-scm.com/downloads\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Git</a>, <a href=\"https://code.visualstudio.com/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Visual Studio Code</a>, and <a href=\"https://nodejs.org/dist/v26.14.0/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Node.js 26.14.0 LTS</a>, which includes npm.</p>\n<ol>\n<li><p>Clone the repository and open it in VS Code:</p>\n<pre><code class=\"language-bash\">git clone https://github.com/microsoft/mcp-for-beginners.git\ncd mcp-for-beginners\ncode .\n</code></pre>\n<p>To download without translations, use the sparse-checkout instructions in <a href=\"https://github.com/microsoft/mcp-for-beginners#multi-language-support\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Multi-language support</a>.</p>\n</li>\n<li><p>Install and build the <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/03-GettingStarted/01-first-server/solution/typescript/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">TypeScript first-server sample</a>:</p>\n<pre><code class=\"language-bash\">cd 03-GettingStarted/01-first-server/solution/typescript\nnpm ci\nnpm run build\n</code></pre>\n</li>\n<li><p>Run <code>npm run inspector</code> as described in the sample. Select the modern protocol, connect, and invoke <code>add</code> with <code>1</code> and <code>2</code>; the result should be <code>3</code>. The <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/03-GettingStarted/13-mcp-inspector/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Inspector guide</a> explains the tool.</p>\n<p>If the Inspector package isn't available from your registry, follow the <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/10-StreamliningAIWorkflowsBuildingAnMCPServerWithAIToolkit/inspector/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">source-build instructions</a>, then run this command from the sample directory, replacing <code>&lt;inspector-cli-path&gt;</code> with the built CLI path:</p>\n<pre><code class=\"language-bash\">node \"&lt;inspector-cli-path&gt;\" node build/index.js stdio --method tools/call --tool-name add --tool-arg a=1 b=2 --protocol-era modern\n</code></pre>\n</li>\n<li><p>Continue with the <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/03-GettingStarted/01-first-server/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">first-server lesson</a> and the <a href=\"https://github.com/microsoft/mcp-for-beginners#your-learning-journey\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">learning journey</a>. To use another language, choose a <a href=\"https://github.com/microsoft/mcp-for-beginners#basic-mcp-calculator-samples\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">calculator sample</a>, such as the <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/03-GettingStarted/samples/python/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Python calculator</a>.</p>\n</li>\n</ol>",
+    "html": "<p>You'll need basic programming knowledge, <a href=\"https://git-scm.com/downloads\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Git</a>, <a href=\"https://code.visualstudio.com/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Visual Studio Code</a>, and <a href=\"https://nodejs.org/dist/v26.14.0/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Node.js 26.14.0 LTS</a>, which includes npm.</p>\n<ol>\n<li><p>Clone the repository and open it in VS Code:</p>\n<pre><code class=\"language-bash\">git clone https://github.com/microsoft/mcp-for-beginners.git\ncd mcp-for-beginners\ncode .\n</code></pre>\n<p>To download without translations, use the sparse-checkout instructions in <a href=\"https://github.com/microsoft/mcp-for-beginners#multi-language-support\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Multi-language support</a>.</p>\n</li>\n<li><p>Install and build the <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/03-GettingStarted/01-first-server/solution/typescript/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">TypeScript first-server sample</a>:</p>\n<pre><code class=\"language-bash\">cd 03-GettingStarted/01-first-server/solution/typescript\nnpm ci\nnpm run build\n</code></pre>\n</li>\n<li><p>Run <code>npm run inspector</code> as described in the sample. Use the patched Inspector 2.18.0 release, select the modern protocol, connect, and invoke <code>add</code> with <code>1</code> and <code>2</code>; the result should be <code>3</code>. The <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/03-GettingStarted/13-mcp-inspector/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Inspector guide</a> explains the tool and the 2.17.0 security advisory.</p>\n<p>If the Inspector package isn't available from your registry, follow the <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/10-StreamliningAIWorkflowsBuildingAnMCPServerWithAIToolkit/inspector/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">source-build instructions</a>, then run this command from the sample directory, replacing <code>&lt;inspector-cli-path&gt;</code> with the built CLI path:</p>\n<pre><code class=\"language-bash\">node \"&lt;inspector-cli-path&gt;\" node build/index.js stdio --method tools/call --tool-name add --tool-arg a=1 b=2 --protocol-era modern\n</code></pre>\n</li>\n<li><p>Continue with the <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/03-GettingStarted/01-first-server/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">first-server lesson</a> and the <a href=\"https://github.com/microsoft/mcp-for-beginners#your-learning-journey\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">learning journey</a>. To use another language, choose a <a href=\"https://github.com/microsoft/mcp-for-beginners#basic-mcp-calculator-samples\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">calculator sample</a>, such as the <a href=\"https://github.com/microsoft/mcp-for-beginners/blob/main/03-GettingStarted/samples/python/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Python calculator</a>.</p>\n</li>\n</ol>",
     "truncated": false,
-    "chars": 1742
+    "chars": 1817
    },
    "usage": null,
    "features": null
   },
   "headings": 23,
   "processor": 4,
-  "fetched_at": "2026-12-05T17:19:03.257Z",
-  "checked_at": "2026-12-10T06:58:34.677Z"
+  "fetched_at": "2026-12-11T00:14:42.933Z",
+  "checked_at": "2026-12-11T00:14:42.933Z"
  },
  "contributors": {
   "count": 79,
@@ -85,5 +85,5 @@
   "anon": true,
   "fetched_at": "2026-12-09T16:45:54.560Z"
  },
- "details_checked_at": "2026-12-10T06:58:34.677Z"
+ "details_checked_at": "2026-12-11T00:14:42.933Z"
 }
