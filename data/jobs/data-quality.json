@@ -1,5 +1,5 @@
 {
- "computed_at": "2026-12-11T15:09:29.137Z",
+ "computed_at": "2026-12-12T07:51:46.033Z",
  "curated_missing_github_id": [],
  "missing_contributors": 2385,
  "stale_over_48h": [
@@ -9,7 +9,6 @@
   "duwqijlk/muse-protocol",
   "renzyxx/WacOS",
   "R0Y00/Xbox2Windows",
-  "LooperSalty/AnyXboxX",
   "brcly/TuxBox",
   "crhywun/g1-acq",
   "vanh83ec-sys/aigc-paper-rewrite",
@@ -25,8 +24,12 @@
   "pragyaangaur/VIctory-macOS",
   "ZigZagBoi1/ScarlettPort",
   "stellarr-studio/kelvaroq",
-  "PastiiJay/klbf-lab",
-  "TaynanGT/Vice-Tay",
+  "quietbig/image-line-sytrus",
+  "skypro87/transmit-5",
+  "olgadesign04/mathworks-simscape",
+  "shamilton67/native-instruments-flesh",
+  "shortstudioloop/oeksound-nimble-flutter",
+  "DimitriFourny/fast-decomp",
   "DoubleGhosty/cool_fox",
   "eikkapine/jaxe",
   "quartzdev666/windows-pdf-editor",
@@ -44,6 +47,24 @@
   "Quill400/windows-image-viewer",
   "nocta1554/windows-video-downloader-gui",
   "viante-ai/face-recognition",
+  "Proxylab2001/reclass-net",
+  "rochatushar/goodhertz-tupe",
+  "walkerel1f/everything-1-5",
+  "raymondsantoso77/atlas-vpn-premium",
+  "greenteamsky/mem-labs-2026",
+  "manuelsolutions/typecast-ai-pro",
+  "reynoldsluis/plugin-alliance-shadow-hills",
+  "hubscripttrue7044/newfangled-equivocate",
+  "rahbar7/bbedit-15",
+  "robertomoore/drake-tax-2026",
+  "SotoAmira/docker-desktop-business",
+  "syncproxybyte/crystaldiskinfo-pro",
+  "RizkiM4rtins66/mcdsp-e670-v7",
+  "nileshgroup1991/izotope-nectar-4",
+  "Rituwijaya/topaz-video-ai-5",
+  "queryteamloop1985/adwcleaner-pro",
+  "correiaok4n4/arturia-minilab-3",
+  "RizkiM4rtins66/mcdsp-fb-6500-v7",
   "Nest5599/windows-pdf-editor",
   "Soren6346/gta4-complete-edition-fixes",
   "soren92/gta-classic-fixes-windows",
@@ -90,7 +111,6 @@
   "willowlab1083/roblox-enhanced-launcher",
   "Dev0518-eng/bee-swarm-macro-windows",
   "flux-3073/lua-code-formatter-windows",
-  "ghost075364/luau-windows-runtime",
   "umbra527/windows-multi-store-game-launcher",
   "vigil-47/unified-game-library-launcher",
   "xeno131747/unreal-engine-archive-explorer",
@@ -107,23 +127,18 @@
   "Graysons504/liveportrait-webui",
   "cirquegilding2943/dont-splash-script-hub",
   "lichencove/depth-incremental-script",
-  "PabloGriffin226/mini-war-script-hub",
   "fuseairflow57/codex-executor",
-  "lenagoddard18/qbittorrent-pro",
   "statorwander4815/reaper-daw",
   "gateway2385/7-zip-pro",
   "hedgerowriverbed/rustdesk-pro",
   "enameldrift/gpt-fdisk-setup",
-  "lupes37511/pkg-config-lite-setup",
   "vellumkilnwork9432/net-snmp-portable",
   "elderrampart/automatic1111-local-ai",
   "mays69426/oobabooga-webui",
-  "lrahimi24/applio-fp8",
   "catherinehosseini/trellis-3d-cuda",
   "Mata60/jupiter-trading-bot",
   "douglas3554/uniswap-v4-mev-bot",
   "sienna247/binance-trading-bot-sniper",
-  "marblekilnwork/metamask-sniper-bot",
   "egretprairie62787/solana-bot-cli",
   "rickhayashi296/codex-executor-luau",
   "merlindrawbridge/ability-wars-script-hub",
@@ -132,7 +147,6 @@
   "tantivyassembly/american-truck-simulator-companion-x64",
   "kendrick4327/do-not-stop-script-x64",
   "oatraven/pro-tools-audio-x64",
-  "plug650/geoserver-pro-x64",
   "stonemillkeystone33/nsp-box-emulator-x64",
   "aasejacobsen56168/papaya-nsfw-llm",
   "SwimmerLadle/TranslucentTB",
@@ -142,9 +156,10 @@
   "rinbayconra1977/mit-institute-free-ai-api",
   "okimesem1983/blender-ai-mcp-addon",
   "naziraseraezra/Gta6-port",
-  "endpoint527/cs2-external-cheat"
+  "endpoint527/cs2-external-cheat",
+  "peroroti1973/biomewright"
  ],
- "low_quality_coverage": 33,
+ "low_quality_coverage": 9,
  "insufficient_trending": 0,
  "not_found": [
   {
@@ -194,11 +209,6 @@
   },
   {
    "id": "R0Y00/Xbox2Windows",
-   "origin": "radar",
-   "status": "blocked"
-  },
-  {
-   "id": "LooperSalty/AnyXboxX",
    "origin": "radar",
    "status": "blocked"
   },
@@ -273,11 +283,6 @@
    "status": "blocked"
   },
   {
-   "id": "PastiiJay/klbf-lab",
-   "origin": "radar",
-   "status": "blocked"
-  },
-  {
    "id": "quietbig/image-line-sytrus",
    "origin": "radar",
    "status": "not_found"
@@ -306,11 +311,6 @@
    "id": "DimitriFourny/fast-decomp",
    "origin": "radar",
    "status": "not_found"
-  },
-  {
-   "id": "TaynanGT/Vice-Tay",
-   "origin": "radar",
-   "status": "blocked"
   },
   {
    "id": "DoubleGhosty/cool_fox",
@@ -718,11 +718,6 @@
    "status": "not_found"
   },
   {
-   "id": "ghost075364/luau-windows-runtime",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "umbra527/windows-multi-store-game-launcher",
    "origin": "radar",
    "status": "not_found"
@@ -808,17 +803,7 @@
    "status": "not_found"
   },
   {
-   "id": "PabloGriffin226/mini-war-script-hub",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "fuseairflow57/codex-executor",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "lenagoddard18/qbittorrent-pro",
    "origin": "radar",
    "status": "not_found"
   },
@@ -843,11 +828,6 @@
    "status": "not_found"
   },
   {
-   "id": "lupes37511/pkg-config-lite-setup",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "vellumkilnwork9432/net-snmp-portable",
    "origin": "radar",
    "status": "not_found"
@@ -859,11 +839,6 @@
   },
   {
    "id": "mays69426/oobabooga-webui",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "lrahimi24/applio-fp8",
    "origin": "radar",
    "status": "not_found"
   },
@@ -884,11 +859,6 @@
   },
   {
    "id": "sienna247/binance-trading-bot-sniper",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "marblekilnwork/metamask-sniper-bot",
    "origin": "radar",
    "status": "not_found"
   },
@@ -929,11 +899,6 @@
   },
   {
    "id": "oatraven/pro-tools-audio-x64",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "plug650/geoserver-pro-x64",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1140,10 +1105,6 @@
    "to": "skygazer42/ragvia"
   },
   {
-   "from": "digitalsamba/claude-code-video-toolkit",
-   "to": "digitalsamba/agent-video-toolkit"
-  },
-  {
    "from": "figranium/figranium",
    "to": "figranium/browsers"
   },
@@ -1240,6 +1201,10 @@
    "to": "openartifactsai/open-artifacts"
   },
   {
+   "from": "rokartur/vsrustium",
+   "to": "rokartur/rscode"
+  },
+  {
    "from": "HSgod/ps5-fpsunlocker-gta6",
    "to": "HSgod/ViceTuner"
   },
@@ -1264,6 +1229,10 @@
    "to": "RyoShiori/RecognizeMe"
   },
   {
+   "from": "VGLALALA/ReVictory-RDNA3",
+   "to": "VGLALALA/ReVictory-RDNA"
+  },
+  {
    "from": "wrong-nebula/forma",
    "to": "wrong-nebula/sculta"
   },
@@ -1280,25 +1249,37 @@
   {
    "id": "firecrawl/firecrawl",
    "reasons": [
-    "+2.592 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+2.578 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "EbookFoundation/free-programming-books",
    "reasons": [
-    "+433 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+427 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "nilbuild/developer-roadmap",
    "reasons": [
-    "+389 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+385 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "Stirling-Tools/Stirling-PDF",
+   "reasons": [
+    "+500 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "shadcn-ui/ui",
+   "reasons": [
+    "+444 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "torvalds/linux",
    "reasons": [
-    "+508 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+418 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1310,13 +1291,19 @@
   {
    "id": "practical-tutorials/project-based-learning",
    "reasons": [
-    "+359 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+351 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "DigitalPlatDev/FreeDomain",
    "reasons": [
     "rất ít người đóng góp (2) so với tốc độ tăng sao"
+   ]
+  },
+  {
+   "id": "anthropics/claude-code",
+   "reasons": [
+    "+865 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1334,13 +1321,13 @@
   {
    "id": "DeusData/codebase-memory-mcp",
    "reasons": [
-    "+335 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+315 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "heardlabs/heard",
    "reasons": [
-    "+640 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+683 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
@@ -1520,13 +1507,13 @@
   {
    "id": "AgenticOrgLab/ExecOrchestra",
    "reasons": [
-    "+2.252 sao nhưng chỉ +3 fork trong cùng kỳ"
+    "+1.980 sao nhưng chỉ +3 fork trong cùng kỳ"
    ]
   },
   {
    "id": "EunChae1110/mmforge-platform",
    "reasons": [
-    "+304 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+314 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1544,7 +1531,7 @@
   {
    "id": "lizhenjie137/intelligent-organization",
    "reasons": [
-    "+649 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+655 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1628,19 +1615,13 @@
   {
    "id": "genalyu/office-cursor",
    "reasons": [
-    "+478 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "4lwayz/portwatch-vi",
-   "reasons": [
-    "rất ít người đóng góp (5) so với tốc độ tăng sao"
+    "+481 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "+357 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+312 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1658,7 +1639,7 @@
   {
    "id": "MobiusQuant/MobiusDM-Console",
    "reasons": [
-    "+349 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+369 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1668,9 +1649,15 @@
    ]
   },
   {
-   "id": "borealisalastor-byte/ai-vision-lab",
+   "id": "CustodianSpire/Lossless-Scaling-2026",
    "reasons": [
-    "repo mới với 318 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "+466 sao nhưng chỉ +1 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+   "reasons": [
+    "+961 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   }
  ],
