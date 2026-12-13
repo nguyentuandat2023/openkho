@@ -1,12 +1,11 @@
 {
- "computed_at": "2026-12-12T07:51:46.033Z",
+ "computed_at": "2026-12-13T00:12:56.050Z",
  "curated_missing_github_id": [],
- "missing_contributors": 2385,
+ "missing_contributors": 2386,
  "stale_over_48h": [
   "Folkbench/folkbench",
   "Banan1cee/whale_girl",
   "Dodaios/ste80-humanizer",
-  "duwqijlk/muse-protocol",
   "renzyxx/WacOS",
   "R0Y00/Xbox2Windows",
   "brcly/TuxBox",
@@ -38,11 +37,9 @@
   "flint63-code/gitdesk-windows",
   "hollow-445/windows-keyboard-manager",
   "Red2076-arch/waifu2x-image-upscaler-windows",
-  "Riven-639/windows-dwm-blur-glass-customizer",
   "riveran0226/windows-explorer-blur-mica",
   "Leaf82770/windows-mica-backdrop-customizer",
   "mist-8659/windows-mouse-keyboard-sharing-kvm",
-  "Codelab781/windows-clipboard-sync-manager",
   "leaf7684/windows-modern-media-player",
   "Quill400/windows-image-viewer",
   "nocta1554/windows-video-downloader-gui",
@@ -125,27 +122,13 @@
   "helix398/discord-desktop-client",
   "onyx-411/discord-rich-presence-windows",
   "Graysons504/liveportrait-webui",
-  "cirquegilding2943/dont-splash-script-hub",
-  "lichencove/depth-incremental-script",
-  "fuseairflow57/codex-executor",
   "statorwander4815/reaper-daw",
-  "gateway2385/7-zip-pro",
-  "hedgerowriverbed/rustdesk-pro",
-  "enameldrift/gpt-fdisk-setup",
-  "vellumkilnwork9432/net-snmp-portable",
-  "elderrampart/automatic1111-local-ai",
   "mays69426/oobabooga-webui",
-  "catherinehosseini/trellis-3d-cuda",
-  "Mata60/jupiter-trading-bot",
   "douglas3554/uniswap-v4-mev-bot",
-  "sienna247/binance-trading-bot-sniper",
   "egretprairie62787/solana-bot-cli",
   "rickhayashi296/codex-executor-luau",
-  "merlindrawbridge/ability-wars-script-hub",
   "AttilaHuff/roblox-executor-x64",
-  "owl663/minecraft-overlay-x64",
   "tantivyassembly/american-truck-simulator-companion-x64",
-  "kendrick4327/do-not-stop-script-x64",
   "oatraven/pro-tools-audio-x64",
   "stonemillkeystone33/nsp-box-emulator-x64",
   "aasejacobsen56168/papaya-nsfw-llm",
@@ -159,7 +142,7 @@
   "endpoint527/cs2-external-cheat",
   "peroroti1973/biomewright"
  ],
- "low_quality_coverage": 9,
+ "low_quality_coverage": 5,
  "insufficient_trending": 0,
  "not_found": [
   {
@@ -178,22 +161,27 @@
    "status": "not_found"
   },
   {
+   "id": "openfilm/openfilm",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "Banan1cee/whale_girl",
    "origin": "radar",
    "status": "not_found"
   },
   {
+   "id": "garayzueva87-gif/cursor-agent-windsurf-pro-pay",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "laurencianaadina-gif/gpt-6-pro-parallel-agents-billing",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
    "id": "Dodaios/ste80-humanizer",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "duwqijlk/muse-protocol",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "openartifactsai/open-artifacts",
    "origin": "radar",
    "status": "not_found"
   },
@@ -353,11 +341,6 @@
    "status": "not_found"
   },
   {
-   "id": "Riven-639/windows-dwm-blur-glass-customizer",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "riveran0226/windows-explorer-blur-mica",
    "origin": "radar",
    "status": "not_found"
@@ -369,11 +352,6 @@
   },
   {
    "id": "mist-8659/windows-mouse-keyboard-sharing-kvm",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Codelab781/windows-clipboard-sync-manager",
    "origin": "radar",
    "status": "not_found"
   },
@@ -793,47 +771,7 @@
    "status": "not_found"
   },
   {
-   "id": "cirquegilding2943/dont-splash-script-hub",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "lichencove/depth-incremental-script",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "fuseairflow57/codex-executor",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "statorwander4815/reaper-daw",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "gateway2385/7-zip-pro",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "hedgerowriverbed/rustdesk-pro",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "enameldrift/gpt-fdisk-setup",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "vellumkilnwork9432/net-snmp-portable",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "elderrampart/automatic1111-local-ai",
    "origin": "radar",
    "status": "not_found"
   },
@@ -843,22 +781,7 @@
    "status": "not_found"
   },
   {
-   "id": "catherinehosseini/trellis-3d-cuda",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Mata60/jupiter-trading-bot",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "douglas3554/uniswap-v4-mev-bot",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "sienna247/binance-trading-bot-sniper",
    "origin": "radar",
    "status": "not_found"
   },
@@ -873,27 +796,12 @@
    "status": "not_found"
   },
   {
-   "id": "merlindrawbridge/ability-wars-script-hub",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "AttilaHuff/roblox-executor-x64",
    "origin": "radar",
    "status": "not_found"
   },
   {
-   "id": "owl663/minecraft-overlay-x64",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "tantivyassembly/american-truck-simulator-companion-x64",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "kendrick4327/do-not-stop-script-x64",
    "origin": "radar",
    "status": "not_found"
   },
@@ -1059,6 +967,16 @@
   },
   {
    "id": "rehihyne1982/cowlick-hair",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "CustodianSpire/Lossless-Scaling-2026",
+   "origin": "radar",
+   "status": "not_found"
+  },
+  {
+   "id": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
    "origin": "radar",
    "status": "not_found"
   }
@@ -1249,49 +1167,43 @@
   {
    "id": "firecrawl/firecrawl",
    "reasons": [
-    "+2.578 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+2.526 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "EbookFoundation/free-programming-books",
    "reasons": [
-    "+427 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+435 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "nilbuild/developer-roadmap",
    "reasons": [
-    "+385 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+393 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Stirling-Tools/Stirling-PDF",
    "reasons": [
-    "+500 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+508 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "shadcn-ui/ui",
    "reasons": [
-    "+444 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+458 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "torvalds/linux",
    "reasons": [
-    "+418 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "BurntSushi/ripgrep",
-   "reasons": [
-    "+305 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+543 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "practical-tutorials/project-based-learning",
    "reasons": [
-    "+351 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+366 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1303,7 +1215,7 @@
   {
    "id": "anthropics/claude-code",
    "reasons": [
-    "+865 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+849 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1319,15 +1231,9 @@
    ]
   },
   {
-   "id": "DeusData/codebase-memory-mcp",
-   "reasons": [
-    "+315 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "heardlabs/heard",
    "reasons": [
-    "+683 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+952 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
@@ -1499,12 +1405,6 @@
    ]
   },
   {
-   "id": "Gosu-x/multimodal-threat-dataset",
-   "reasons": [
-    "+509 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "AgenticOrgLab/ExecOrchestra",
    "reasons": [
     "+1.980 sao nhưng chỉ +3 fork trong cùng kỳ"
@@ -1519,7 +1419,7 @@
   {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
-    "+470 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+471 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1615,7 +1515,7 @@
   {
    "id": "genalyu/office-cursor",
    "reasons": [
-    "+481 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+487 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1639,7 +1539,7 @@
   {
    "id": "MobiusQuant/MobiusDM-Console",
    "reasons": [
-    "+369 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+387 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1649,22 +1549,27 @@
    ]
   },
   {
-   "id": "CustodianSpire/Lossless-Scaling-2026",
+   "id": "MeshInfiltratorGuide/Lossless-Scaling-2026",
    "reasons": [
-    "+466 sao nhưng chỉ +1 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
-   "reasons": [
-    "+961 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.354 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   }
  ],
  "published_changes": {
-  "added": [],
-  "removed": [],
-  "kept": 600
+  "added": [
+   {
+    "gid": "1489850156",
+    "full_name": "Misakago/langcore-live2d-studio"
+   }
+  ],
+  "removed": [
+   {
+    "gid": "1404197626",
+    "full_name": "openfilm/openfilm",
+    "why": "trạng thái not_found"
+   }
+  ],
+  "kept": 599
  },
  "suppressed_clusters": [
   {

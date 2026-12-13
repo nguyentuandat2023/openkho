@@ -1,189 +1,189 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T07:51:49.610Z",
+ "updated_at": "2026-12-13T00:12:58.899Z",
  "jobs": {
   "discover": {
    "running": null,
-   "last_started_at": "2026-12-12T07:42:19.173Z",
-   "last_finished_at": "2026-12-12T07:43:29.182Z",
+   "last_started_at": "2026-12-13T00:04:30.085Z",
+   "last_finished_at": "2026-12-13T00:05:38.382Z",
    "last_status": "success",
    "last_error": null,
-   "last_duration_ms": 70009,
-   "last_run_id": "2026-12-12T07-42-19-172Z_discover",
+   "last_duration_ms": 68297,
+   "last_run_id": "2026-12-13T00-04-30-085Z_discover",
    "last_trigger": "actions",
-   "last_success_at": "2026-12-12T07:43:29.182Z",
-   "last_started_success_at": "2026-12-12T07:42:19.173Z",
+   "last_success_at": "2026-12-13T00:05:38.382Z",
+   "last_started_success_at": "2026-12-13T00:04:30.085Z",
    "consecutive_failures": 0,
    "deferred_until": null,
-   "next_due_at": "2026-12-12T10:42:19.173Z",
-   "last_summary": "768 repo mới, 1972 cập nhật, radar 3000",
+   "next_due_at": "2026-12-13T03:04:30.085Z",
+   "last_summary": "823 repo mới, 1953 cập nhật, radar 3000",
    "last_stats": {
     "queries": 30,
     "query_errors": 0,
-    "items": 2983,
-    "new": 768,
-    "updated": 1971,
-    "renamed": 1,
-    "curated_seen": 243,
+    "items": 2984,
+    "new": 823,
+    "updated": 1953,
+    "renamed": 0,
+    "curated_seen": 208,
     "excluded": 0,
-    "snapshots": 2983,
+    "snapshots": 2984,
     "by_group": {
      "new7": {
       "found": 100,
-      "new": 10,
-      "total": 1493
+      "new": 16,
+      "total": 1473
      },
      "new30": {
       "found": 200,
-      "new": 1,
-      "total": 2994
+      "new": 7,
+      "total": 2955
      },
      "new90": {
       "found": 200,
-      "new": 0,
-      "total": 3172
+      "new": 1,
+      "total": 3176
      },
      "popular": {
       "found": 200,
       "new": 0,
-      "total": 2304
+      "total": 2305
      },
      "young_active": {
       "found": 100,
-      "new": 3,
-      "total": 3364
-     },
-     "topic:ui-components": {
-      "found": 100,
-      "new": 44,
-      "total": 120
-     },
-     "gem:ui-components": {
-      "found": 83,
-      "new": 43,
-      "total": 83
-     },
-     "topic:api": {
-      "found": 100,
-      "new": 77,
-      "total": 476
-     },
-     "gem:api": {
-      "found": 100,
-      "new": 69,
-      "total": 284
-     },
-     "topic:productivity": {
-      "found": 100,
-      "new": 68,
-      "total": 238
-     },
-     "gem:productivity": {
-      "found": 100,
-      "new": 36,
-      "total": 567
-     },
-     "topic:llm": {
-      "found": 100,
-      "new": 1,
-      "total": 1447
-     },
-     "gem:llm": {
-      "found": 100,
-      "new": 5,
-      "total": 2718
-     },
-     "topic:ai-agents": {
-      "found": 100,
-      "new": 5,
-      "total": 1169
-     },
-     "gem:ai-agents": {
-      "found": 100,
-      "new": 1,
-      "total": 3112
-     },
-     "topic:agents": {
-      "found": 100,
-      "new": 48,
-      "total": 411
-     },
-     "gem:agents": {
-      "found": 100,
       "new": 2,
-      "total": 573
+      "total": 3258
      },
-     "topic:generative-ai": {
+     "topic:automation": {
       "found": 100,
-      "new": 57,
-      "total": 211
+      "new": 66,
+      "total": 465
      },
-     "gem:generative-ai": {
+     "gem:automation": {
       "found": 100,
-      "new": 32,
-      "total": 394
+      "new": 11,
+      "total": 680
      },
-     "topic:rag": {
+     "topic:workflow-automation": {
+      "found": 84,
+      "new": 31,
+      "total": 84
+     },
+     "gem:workflow-automation": {
       "found": 100,
-      "new": 50,
-      "total": 340
+      "new": 62,
+      "total": 156
      },
-     "gem:rag": {
-      "found": 100,
-      "new": 19,
-      "total": 493
-     },
-     "topic:mcp": {
-      "found": 100,
-      "new": 3,
-      "total": 1208
-     },
-     "gem:mcp": {
-      "found": 100,
-      "new": 6,
-      "total": 3035
-     },
-     "topic:machine-learning": {
-      "found": 100,
-      "new": 44,
-      "total": 746
-     },
-     "gem:machine-learning": {
-      "found": 100,
-      "new": 57,
-      "total": 312
-     },
-     "topic:deep-learning": {
-      "found": 100,
-      "new": 41,
-      "total": 517
-     },
-     "gem:deep-learning": {
+     "topic:developer-tools": {
       "found": 100,
       "new": 46,
-      "total": 202
+      "total": 564
+     },
+     "gem:developer-tools": {
+      "found": 100,
+      "new": 2,
+      "total": 1590
+     },
+     "topic:cli": {
+      "found": 100,
+      "new": 34,
+      "total": 1033
+     },
+     "gem:cli": {
+      "found": 100,
+      "new": 3,
+      "total": 1577
+     },
+     "topic:nextjs": {
+      "found": 100,
+      "new": 56,
+      "total": 399
+     },
+     "gem:nextjs": {
+      "found": 100,
+      "new": 31,
+      "total": 506
+     },
+     "topic:react": {
+      "found": 100,
+      "new": 13,
+      "total": 1323
+     },
+     "gem:react": {
+      "found": 100,
+      "new": 4,
+      "total": 1222
+     },
+     "topic:self-hosted": {
+      "found": 100,
+      "new": 32,
+      "total": 909
+     },
+     "gem:self-hosted": {
+      "found": 100,
+      "new": 2,
+      "total": 1825
+     },
+     "topic:devops": {
+      "found": 100,
+      "new": 72,
+      "total": 312
+     },
+     "gem:devops": {
+      "found": 100,
+      "new": 56,
+      "total": 262
+     },
+     "topic:kubernetes": {
+      "found": 100,
+      "new": 54,
+      "total": 782
+     },
+     "gem:kubernetes": {
+      "found": 100,
+      "new": 38,
+      "total": 287
+     },
+     "topic:database": {
+      "found": 100,
+      "new": 52,
+      "total": 508
+     },
+     "gem:database": {
+      "found": 100,
+      "new": 61,
+      "total": 177
+     },
+     "topic:security": {
+      "found": 100,
+      "new": 54,
+      "total": 801
+     },
+     "gem:security": {
+      "found": 100,
+      "new": 17,
+      "total": 503
      }
     },
-    "dropped": 768,
-    "readme_fetched": 60,
+    "dropped": 823,
+    "readme_fetched": 59,
     "radar_total": 3000
    }
   },
   "refresh": {
    "running": null,
-   "last_started_at": "2026-12-12T07:43:29.195Z",
-   "last_finished_at": "2026-12-12T07:51:49.609Z",
+   "last_started_at": "2026-12-13T00:05:38.391Z",
+   "last_finished_at": "2026-12-13T00:12:58.899Z",
    "last_status": "success",
    "last_error": null,
-   "last_duration_ms": 500414,
-   "last_run_id": "2026-12-12T07-43-29-194Z_refresh",
+   "last_duration_ms": 440508,
+   "last_run_id": "2026-12-13T00-05-38-391Z_refresh",
    "last_trigger": "actions",
-   "last_success_at": "2026-12-12T07:51:49.609Z",
-   "last_started_success_at": "2026-12-12T07:43:29.195Z",
+   "last_success_at": "2026-12-13T00:12:58.899Z",
+   "last_started_success_at": "2026-12-13T00:05:38.391Z",
    "consecutive_failures": 0,
    "deferred_until": null,
-   "next_due_at": "2026-12-12T13:43:29.195Z",
-   "last_summary": "catalog 340 repo, radar 1391 repo, 60 feed commit, 60 README",
+   "next_due_at": "2026-12-13T06:05:38.391Z",
+   "last_summary": "catalog 340 repo, radar 1337 repo, 60 feed commit, 58 README",
    "last_stats": {
     "catalog": {
      "totals": {
@@ -193,66 +193,66 @@
      "renamed": 1,
      "deleted": 0,
      "errors": 0,
-     "snapshots": 231
+     "snapshots": 282
     },
     "radar": {
-     "due": 1393,
-     "refreshed": 1391,
-     "batches": 40,
-     "missing": 2,
-     "resolved_missing": 1
+     "due": 1343,
+     "refreshed": 1337,
+     "batches": 39,
+     "missing": 6,
+     "resolved_missing": 5
     },
     "commit_feeds": 60,
     "releases": 40,
-    "readme": 60,
+    "readme": 58,
     "stargazer_samples": 0,
     "contributors": 0,
     "snapshot_files": 2,
     "rate_limit": {
      "core": 4949,
-     "search": 20
+     "search": 21
     }
    }
   },
   "rank": {
    "running": null,
-   "last_started_at": "2026-12-12T07:51:46.023Z",
-   "last_finished_at": "2026-12-12T07:51:49.600Z",
+   "last_started_at": "2026-12-13T00:12:56.042Z",
+   "last_finished_at": "2026-12-13T00:12:58.892Z",
    "last_status": "success",
    "last_error": null,
-   "last_duration_ms": 3577,
-   "last_run_id": "2026-12-12T07-51-46-023Z_rank",
+   "last_duration_ms": 2850,
+   "last_run_id": "2026-12-13T00-12-56-042Z_rank",
    "last_trigger": "sau refresh",
-   "last_success_at": "2026-12-12T07:51:49.600Z",
-   "last_started_success_at": "2026-12-12T07:51:46.023Z",
+   "last_success_at": "2026-12-13T00:12:58.892Z",
+   "last_started_success_at": "2026-12-13T00:12:56.042Z",
    "consecutive_failures": 0,
    "deferred_until": null,
-   "next_due_at": "2026-12-13T07:51:46.023Z",
-   "last_summary": "Trending 7 ngày: 2386 repo · 1301 hidden gem · 600 trang radar",
+   "next_due_at": "2026-12-14T00:12:56.042Z",
+   "last_summary": "Trending 7 ngày: 2406 repo · 1312 hidden gem · 600 trang radar",
    "last_stats": {
     "repos": 3340,
     "curated": 340,
     "radar": 3000,
     "with_trending": {
      "d1": 4,
-     "d7": 2386,
-     "d30": 533
+     "d7": 2406,
+     "d30": 539
     },
     "growth_methods": {
-     "d1:none": 3336,
-     "d7:snapshots": 2302,
-     "d30:none": 2591,
-     "d30:created_in_window": 749,
-     "d7:none": 807,
-     "d7:created_in_window": 231,
-     "d1:created_in_window": 4
+     "d1:none": 3335,
+     "d7:snapshots": 2324,
+     "d30:none": 2601,
+     "d30:created_in_window": 739,
+     "d7:none": 802,
+     "d7:created_in_window": 214,
+     "d1:created_in_window": 5
     },
-    "gems": 1301,
+    "gems": 1312,
     "suppressed": 114,
-    "anomalies": 69,
+    "anomalies": 65,
     "published_total": 600,
-    "published_added": 0,
-    "published_removed": 0,
+    "published_added": 1,
+    "published_removed": 1,
     "history_points": 3340
    }
   },
