@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-13T00:08:14.916Z",
+ "fetched_at": "2026-12-13T13:27:58.828Z",
  "meta": {
   "name": "krita-ai-diffusion",
   "owner": "Acly",
@@ -27,14 +27,14 @@
    "spdx": "GPL-3.0",
    "name": "GNU General Public License v3.0"
   },
-  "stars": 11024,
+  "stars": 11023,
   "forks": 678,
   "watchers": 90,
-  "open_issues": 112,
+  "open_issues": 84,
   "open_prs": null,
   "created_at": "2023-09-01T22:52:13Z",
-  "pushed_at": "2026-12-12T12:21:19Z",
-  "updated_at": "2026-12-11T22:56:14Z",
+  "pushed_at": "2026-12-13T09:58:48Z",
+  "updated_at": "2026-12-13T11:26:14Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -43,13 +43,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 34922,
+  "size_kb": 35096,
   "og_image": "https://opengraph.githubassets.com/1/Acly/krita-ai-diffusion",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 7113,
+  "length": 7159,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [
@@ -60,21 +60,21 @@
    },
    {
     "type": "youtube",
-    "id": "AF2VyqSApjA",
-    "url": "https://www.youtube.com/watch?v=AF2VyqSApjA"
+    "id": "rZ2flc3PTgI",
+    "url": "https://www.youtube.com/watch?v=rZ2flc3PTgI"
    },
    {
     "type": "youtube",
-    "id": "PPxOE9YH57E",
-    "url": "https://www.youtube.com/watch?v=PPxOE9YH57E"
+    "id": "AF2VyqSApjA",
+    "url": "https://www.youtube.com/watch?v=AF2VyqSApjA"
    }
   ],
   "sections": {
    "install": {
     "title": "Getting Started",
-    "html": "<p>See the <a href=\"https://docs.interstice.cloud/installation\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Plugin Installation Guide</a> for instructions.</p>\n<p>A concise (more technical) version is below:</p>\n<h5>Operating System</h5>\n<p>Windows, Linux, MacOS</p>\n<h6>Hardware support</h6>\n<p>To run locally a powerful graphics card with at least 6 GB VRAM (NVIDIA) is\nrecommended. Otherwise generating images will take very long or may fail due to\ninsufficient memory!</p>\n<table>\n<tr><td>NVIDIA GPU</td><td>supported via CUDA (Windows/Linux)</td></tr>\n<tr><td>AMD GPU</td><td>supported via ROCm (Windows/Linux)</td></tr>\n<tr><td>Intel GPU</td><td>supported via XPU (Windows/Linux)</td></tr>\n<tr><td>Apple Silicon</td><td>MPS on macOS 14+</td></tr>\n<tr><td>CPU</td><td>supported, but very slow</td></tr>\n</table><h5>Installation</h5>\n<ol>\n<li>If you haven't yet, go and install <a href=\"https://krita.org/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Krita</a>! <em>Required version: 5.2.0 or newer</em></li>\n<li><a href=\"https://github.com/Acly/krita-ai-diffusion/releases/latest\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Download the plugin</a>.</li>\n<li>Start Krita and install the plugin via Tools ▸ Scripts ▸ Import Python Plugin from File...<ul>\n<li>Point it to the ZIP archive you downloaded in the previous step.</li>\n<li>Check <a href=\"https://docs.krita.org/en/user_manual/python_scripting/install_custom_python_plugin.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Krita's official documentation</a> for more options.</li>\n</ul>\n</li>\n<li>Restart Krita and create a new document or open an existing image.</li>\n<li>To show the plugin docker: Settings ‣ Dockers ‣ AI Image Generation.</li>\n<li>In the plugin docker, click \"Configure\" to start local server installation or connect.</li>\n</ol>\n<blockquote>\n<p>[!NOTE]\nIf you encounter problems please check the <a href=\"https://docs.interstice.cloud/common-issues\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">FAQ / list of common issues</a> for solutions.</p>\n<p>Reach out via <a href=\"https://github.com/Acly/krita-ai-diffusion/discussions\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">discussions</a>, our <a href=\"https://discord.gg/pWyzHfHHhU\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Discord</a>, or report <a href=\"https://github.com/Acly/krita-ai-diffusion/issues\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">an issue here</a>. Please note that official Krita channels are <strong>not</strong> the right place to seek help with\nissues related to this extension!</p>\n</blockquote>\n<h5><em>Optional:</em> Custom ComfyUI Server</h5>\n<p>The plugin uses <a href=\"https://github.com/comfyanonymous/ComfyUI\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ComfyUI</a> as backend.\nAs an alternative to the automatic installation, you can install it manually or\nuse an existing installation. If the server is already running locally before\nstarting Krita, the plugin will automatically try to connect. Using a remote\nserver is also possible this way.</p>\n<p>Please check the list of <a href=\"https://docs.interstice.cloud/comfyui-setup\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">required extensions and models</a> to make sure your installation is compatible.</p>\n<h5><em>Optional:</em> Object selection tools (Segmentation)</h5>\n<p>If you're looking for a way to easily select objects or remove background in the\nimage, there is a <a href=\"https://github.com/Acly/krita-ai-tools\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">separate plugin</a>\nwhich adds AI segmentation tools.</p>",
+    "html": "<p>See the <a href=\"https://docs.interstice.cloud/installation\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Plugin Installation Guide</a> for instructions.</p>\n<p>A concise (more technical) version is below:</p>\n<h5>Operating System</h5>\n<p>Windows, Linux, MacOS</p>\n<h6>Hardware support</h6>\n<p>To run locally a powerful graphics card with at least 6 GB VRAM (NVIDIA) is\nrecommended. Otherwise generating images will take very long or may fail due to\ninsufficient memory!</p>\n<table>\n<tr><td>NVIDIA GPU</td><td>supported via CUDA (Windows/Linux)</td></tr>\n<tr><td>AMD GPU</td><td>supported via ROCm (Windows/Linux)</td></tr>\n<tr><td>Intel GPU</td><td>supported via XPU (Windows/Linux)</td></tr>\n<tr><td>Apple Silicon</td><td>MPS on macOS 14+</td></tr>\n<tr><td>CPU</td><td>supported, but very slow</td></tr>\n</table><h5>Installation</h5>\n<ol>\n<li>If you haven't yet, go and install <a href=\"https://krita.org/en/posts/2026/krita-5.3.5-released/#krita-605\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Krita</a>! <em>Required version: 6.0.1 or newer</em></li>\n<li><a href=\"https://github.com/Acly/krita-ai-diffusion/releases/latest\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Download the plugin</a>.</li>\n<li>Start Krita and install the plugin via Tools ▸ Scripts ▸ Import Python Plugin from File...<ul>\n<li>Point it to the ZIP archive you downloaded in the previous step.</li>\n<li>Check <a href=\"https://docs.krita.org/en/user_manual/python_scripting/install_custom_python_plugin.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Krita's official documentation</a> for more options.</li>\n</ul>\n</li>\n<li>Restart Krita and create a new document or open an existing image.</li>\n<li>To show the plugin docker: Settings ‣ Dockers ‣ AI Image Generation.</li>\n<li>In the plugin docker, click \"Configure\" to start local server installation or connect.</li>\n</ol>\n<blockquote>\n<p>[!NOTE]\nIf you encounter problems please check the <a href=\"https://docs.interstice.cloud/common-issues\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">FAQ / list of common issues</a> for solutions.</p>\n<p>Reach out via <a href=\"https://github.com/Acly/krita-ai-diffusion/discussions\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">discussions</a>, our <a href=\"https://discord.gg/pWyzHfHHhU\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Discord</a>, or report <a href=\"https://github.com/Acly/krita-ai-diffusion/issues\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">an issue here</a>. Please note that official Krita channels are <strong>not</strong> the right place to seek help with\nissues related to this extension!</p>\n</blockquote>\n<h5><em>Optional:</em> Custom ComfyUI Server</h5>\n<p>The plugin uses <a href=\"https://github.com/comfyanonymous/ComfyUI\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ComfyUI</a> as backend.\nAs an alternative to the automatic installation, you can install it manually or\nuse an existing installation. If the server is already running locally before\nstarting Krita, the plugin will automatically try to connect. Using a remote\nserver is also possible this way.</p>\n<p>Please check the list of <a href=\"https://docs.interstice.cloud/comfyui-setup\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">required extensions and models</a> to make sure your installation is compatible.</p>\n<h5><em>Optional:</em> Object selection tools (Segmentation)</h5>\n<p>If you're looking for a way to easily select objects or remove background in the\nimage, there is a <a href=\"https://github.com/Acly/krita-ai-tools\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">separate plugin</a>\nwhich adds AI segmentation tools.</p>",
     "truncated": false,
-    "chars": 2762
+    "chars": 2807
    },
    "usage": null,
    "features": {
@@ -86,8 +86,8 @@
   },
   "headings": 11,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:22.049Z",
-  "checked_at": "2026-12-13T00:11:22.740Z"
+  "fetched_at": "2026-12-13T13:31:06.364Z",
+  "checked_at": "2026-12-13T13:31:06.364Z"
  },
  "contributors": {
   "count": 56,
@@ -95,5 +95,5 @@
   "anon": true,
   "fetched_at": "2026-12-09T16:45:44.807Z"
  },
- "details_checked_at": "2026-12-13T00:11:22.740Z"
+ "details_checked_at": "2026-12-13T13:31:06.364Z"
 }

@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-13T00:07:13.727Z",
+ "fetched_at": "2026-12-13T13:26:59.455Z",
  "meta": {
   "name": "opencode",
   "owner": "anomalyco",
@@ -16,21 +16,21 @@
   "homepage": "https://opencode.ai",
   "html_url": "https://github.com/anomalyco/opencode",
   "default_branch": "dev",
-  "language": "TypeScript",
+  "language": "Rust",
   "languages": null,
   "topics": [],
   "license": {
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 232665,
-  "forks": 31902,
-  "watchers": 883,
-  "open_issues": 4382,
+  "stars": 232746,
+  "forks": 31917,
+  "watchers": 882,
+  "open_issues": 4422,
   "open_prs": null,
   "created_at": "2025-04-30T20:08:00Z",
-  "pushed_at": "2026-12-12T23:59:31Z",
-  "updated_at": "2026-12-13T00:04:59Z",
+  "pushed_at": "2026-12-13T13:26:21Z",
+  "updated_at": "2026-12-13T13:22:57Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -39,13 +39,13 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 829168,
+  "size_kb": 1011926,
   "og_image": "https://opengraph.githubassets.com/1/anomalyco/opencode",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 4541,
+  "length": 4654,
   "cjk_ratio": 0.01,
   "docker_mentioned": false,
   "videos": [],
@@ -61,8 +61,8 @@
   },
   "headings": 7,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:18.784Z",
-  "checked_at": "2026-12-13T00:11:20.378Z"
+  "fetched_at": "2026-12-13T13:31:03.867Z",
+  "checked_at": "2026-12-13T13:31:03.867Z"
  },
  "contributors": {
   "count": 1111,
@@ -70,5 +70,5 @@
   "anon": true,
   "fetched_at": "2026-12-08T04:31:50.305Z"
  },
- "details_checked_at": "2026-12-13T00:11:20.378Z"
+ "details_checked_at": "2026-12-13T13:31:03.867Z"
 }
