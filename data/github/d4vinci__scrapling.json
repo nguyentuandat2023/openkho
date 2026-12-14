@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-13T13:27:32.434Z",
+ "fetched_at": "2026-12-14T05:06:17.570Z",
  "meta": {
   "name": "Scrapling",
   "owner": "D4Vinci",
@@ -44,14 +44,14 @@
    "spdx": "BSD-3-Clause",
    "name": "BSD 3-Clause \"New\" or \"Revised\" License"
   },
-  "stars": 109257,
-  "forks": 11518,
-  "watchers": 364,
-  "open_issues": 20,
+  "stars": 109335,
+  "forks": 11524,
+  "watchers": 363,
+  "open_issues": 3,
   "open_prs": null,
   "created_at": "2024-10-13T20:29:53Z",
-  "pushed_at": "2026-12-12T19:24:15Z",
-  "updated_at": "2026-12-13T13:19:29Z",
+  "pushed_at": "2026-12-13T18:50:10Z",
+  "updated_at": "2026-12-14T05:03:15Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,13 +60,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 18977,
+  "size_kb": 18110,
   "og_image": "https://opengraph.githubassets.com/1/D4Vinci/Scrapling",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 37034,
+  "length": 37032,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [
@@ -85,9 +85,9 @@
    },
    "usage": {
     "title": "Basic Usage",
-    "html": "<p>HTTP requests with session support</p>\n<pre><code class=\"language-python\">from scrapling.fetchers import Fetcher, FetcherSession\n\nwith FetcherSession(impersonate='chrome') as session:  # Use latest version of Chrome's TLS fingerprint\n    page = session.get('https://quotes.toscrape.com/', stealthy_headers=True)\n    quotes = page.css('.quote .text::text').getall()\n\n# Or use one-off requests\npage = Fetcher.get('https://quotes.toscrape.com/')\nquotes = page.css('.quote .text::text').getall()\n</code></pre>\n<p>Advanced stealth mode</p>\n<pre><code class=\"language-python\">from scrapling.fetchers import StealthyFetcher, StealthySession\n\nwith StealthySession(headless=True, solve_cloudflare=True) as session:  # Keep the browser open until you finish\n    page = session.fetch('https://nopecha.com/demo/cloudflare', google_search=False)\n    data = page.css('#padded_content a').getall()\n\n# Or use one-off request style; it opens the browser for this request, then closes it after finishing\npage = StealthyFetcher.fetch('https://nopecha.com/demo/cloudflare', solve_cloudflare=True)\ndata = page.css('#padded_content a').getall()\n</code></pre>\n<p>Full browser automation</p>\n<pre><code class=\"language-python\">from scrapling.fetchers import StealthyFetcher, StealthySession\n\nwith StealthySession(headless=True, disable_resources=False, network_idle=True) as session:  # Keep the browser open until you finish\n    page = session.fetch('https://quotes.toscrape.com/', load_dom=False)\n    data = page.xpath('//span[@class=\"text\"]/text()').getall()  # XPath selector if you prefer it\n\n# Or use one-off request style; it opens the browser for this request, then closes it after finishing\npage = StealthyFetcher.fetch('https://quotes.toscrape.com/')\ndata = page.css('.quote .text::text').getall()\n</code></pre>",
+    "html": "<p>HTTP requests with session support</p>\n<pre><code class=\"language-python\">from scrapling.fetchers import Fetcher, FetcherSession\n\nwith FetcherSession(impersonate='chrome') as session:  # Use latest version of Chrome's TLS fingerprint\n    page = session.get('https://quotes.toscrape.com/', stealthy_headers=True)\n    quotes = page.css('.quote .text::text').getall()\n\n# Or use one-off requests\npage = Fetcher.get('https://quotes.toscrape.com/')\nquotes = page.css('.quote .text::text').getall()\n</code></pre>\n<p>Advanced stealth mode</p>\n<pre><code class=\"language-python\">from scrapling.fetchers import StealthyFetcher, StealthySession\n\nwith StealthySession(headless=True, solve_cloudflare=True) as session:  # Keep the browser open until you finish\n    page = session.fetch('https://nopecha.com/demo/cloudflare', google_search=True)\n    data = page.css('#padded_content a').getall()\n\n# Or use one-off request style; it opens the browser for this request, then closes it after finishing\npage = StealthyFetcher.fetch('https://nopecha.com/demo/cloudflare', solve_cloudflare=True)\ndata = page.css('#padded_content a').getall()\n</code></pre>\n<p>Full browser automation</p>\n<pre><code class=\"language-python\">from scrapling.fetchers import StealthyFetcher, StealthySession\n\nwith StealthySession(headless=True, disable_resources=False, network_idle=True) as session:  # Keep the browser open until you finish\n    page = session.fetch('https://quotes.toscrape.com/', load_dom=True)\n    data = page.xpath('//span[@class=\"text\"]/text()').getall()  # XPath selector if you prefer it\n\n# Or use one-off request style; it opens the browser for this request, then closes it after finishing\npage = StealthyFetcher.fetch('https://quotes.toscrape.com/')\ndata = page.css('.quote .text::text').getall()\n</code></pre>",
     "truncated": false,
-    "chars": 1676
+    "chars": 1674
    },
    "features": {
     "title": "Key Features",
@@ -98,8 +98,8 @@
   },
   "headings": 30,
   "processor": 4,
-  "fetched_at": "2026-12-08T16:49:26.775Z",
-  "checked_at": "2026-12-13T13:31:05.266Z"
+  "fetched_at": "2026-12-14T05:10:20.949Z",
+  "checked_at": "2026-12-14T05:10:20.949Z"
  },
  "contributors": {
   "count": 60,
@@ -107,5 +107,5 @@
   "anon": true,
   "fetched_at": "2026-12-08T04:31:51.971Z"
  },
- "details_checked_at": "2026-12-13T13:31:05.266Z"
+ "details_checked_at": "2026-12-14T05:10:20.949Z"
 }

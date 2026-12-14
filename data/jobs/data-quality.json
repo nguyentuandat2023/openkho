@@ -1,8 +1,10 @@
 {
- "computed_at": "2026-12-13T13:32:46.152Z",
+ "computed_at": "2026-12-14T05:12:08.857Z",
  "curated_missing_github_id": [],
  "missing_contributors": 2385,
  "stale_over_48h": [
+  "bountyyfi/lonkero",
+  "15H4NT/Grade-Prophet",
   "Folkbench/folkbench",
   "Banan1cee/whale_girl",
   "Dodaios/ste80-humanizer",
@@ -12,7 +14,6 @@
   "brcly/TuxBox",
   "vanh83ec-sys/aigc-paper-rewrite",
   "olive527/steam-library-manager-windows",
-  "Basil0879/steam-game-idler",
   "peak85-sketch/stardew-valley-mod-manager",
   "solv4626/steam-achievement-manager-windows",
   "kai415-debug/ffmpeg-video-audio-converter",
@@ -64,36 +65,23 @@
   "RizkiM4rtins66/mcdsp-fb-6500-v7",
   "Nest5599/windows-pdf-editor",
   "Soren6346/gta4-complete-edition-fixes",
-  "soren92/gta-classic-fixes-windows",
-  "Void0852/universal-game-upscaler",
-  "Wolf4377/directx-game-enhancer",
-  "Pixel20646/vulkan-directx-compatibility-layer",
   "raven8546/directdraw-compatibility-wrapper",
   "Orixnova3899/windows-screen-upscaler",
   "jadepixel6865/unreal-engine-vr-mod",
   "Ivory-73/cyberpunk-2077-modding-framework",
-  "plume133/titanfall-2-northstar-client",
   "Forge2104/subnautica-multiplayer-mod",
   "teakcode837/skyrim-together-multiplayer",
   "Orixnova0688/terraria-mod-loader-windows",
   "Luna44493/dwarf-fortress-tools",
   "indigo621/kerbal-mod-manager",
   "Delta-0126/unity-game-modding-framework",
-  "elkar5334/thunderstore-mod-manager",
   "nova70-svg/windows-game-mod-manager",
-  "Flintcode12-gif/windows-game-modlist-installer",
   "Ivory153/path-of-exile-build-planner",
-  "willow58-lab/path-of-exile-price-checker",
-  "Nova0684/ffxiv-windows-launcher",
-  "Glyph209/multiworld-game-randomizer-windows",
-  "Zero-978/open-source-rts-game-engine",
   "elkar84/openxcom-windows-strategy-game",
   "Moth34342/openjk-star-wars-jedi-engine",
   "pixel273594/dungeon-keeper-open-source-rts",
   "Willow-01409/windows-handheld-gaming-companion",
   "elkar116/windows-gamepad-xinput-emulator",
-  "zero3664/steam-library-manager",
-  "rust504/pc-game-save-backup-manager",
   "rust923/windows-game-benchmark-frametime-analyzer",
   "quartzdev-13/universal-rgb-controller",
   "wispbyte-28/mesh-network-vpn-windows",
@@ -102,26 +90,22 @@
   "peak21/openttd-transport-tycoon-simulation",
   "willowlab1083/roblox-enhanced-launcher",
   "Dev0518-eng/bee-swarm-macro-windows",
-  "flux-3073/lua-code-formatter-windows",
   "umbra527/windows-multi-store-game-launcher",
   "vigil-47/unified-game-library-launcher",
   "xeno131747/unreal-engine-archive-explorer",
   "zephyr-85/windows-dlss-fsr-xess-manager",
-  "nova3168-design/windows-gpu-frame-performance-monitor",
   "rowanbyte83/windows-volume-mixer",
   "Wispbyte8777/unreal-engine-lua-modding-toolkit",
   "loop474/league-of-legends-client-toolkit",
-  "neo5415/riot-game-offline-presence-manager",
   "CyanMillerSaw/poker-pushfold",
-  "douglas3554/uniswap-v4-mev-bot",
   "egretprairie62787/solana-bot-cli",
   "AttilaHuff/roblox-executor-x64",
-  "tantivyassembly/american-truck-simulator-companion-x64",
   "oatraven/pro-tools-audio-x64",
   "aasejacobsen56168/papaya-nsfw-llm",
   "SwimmerLadle/TranslucentTB",
   "CityChampionBoutique/orca-community",
   "NinjaStation/phonebox-pro",
+  "SailmakerSave/portwatch-vi-toolkit",
   "Beingmogutter/t3code-extended",
   "Boltdiaqueduct/VoiceStudio-Local",
   "GTA-Vl-Port-PC/.github",
@@ -130,11 +114,24 @@
   "naziraseraezra/Gta6-port",
   "endpoint527/cs2-external-cheat",
   "peroroti1973/biomewright",
+  "veristack-ai/.github",
+  "veristack-ai/face-recognition-api-javascript",
+  "veristack-ai/face-recognition-api-python",
+  "veristack-ai/id-document-verification-api-javascript",
+  "veristack-ai/id-document-verification-api-python",
+  "veristack-ai/synthetic-test-documents-api-javascript",
+  "veristack-ai/synthetic-test-documents-api-python",
   "BladesmithNote/DolphinPro",
   "fiendpelicanmarch/OllamaDesktop",
   "swarmbaserecord93/FreqtradeEnhanced",
   "RapidMartinRenew/XMRigEnhanced",
-  "RollerWarehouse/YuzuEnhanced"
+  "RollerWarehouse/YuzuEnhanced",
+  "orkeveli1976/thicketry-scatter",
+  "gnomisunpu1979/dollyard-camera",
+  "eltirera1986/tumblewick-sim",
+  "reutalmodil1979/clayvane-sculpt",
+  "lipszuperna1977/quadloom-retopo",
+  "rehihyne1982/cowlick-hair"
  ],
  "low_quality_coverage": 5,
  "insufficient_trending": 0,
@@ -206,11 +203,6 @@
   },
   {
    "id": "olive527/steam-library-manager-windows",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Basil0879/steam-game-idler",
    "origin": "radar",
    "status": "not_found"
   },
@@ -470,26 +462,6 @@
    "status": "not_found"
   },
   {
-   "id": "soren92/gta-classic-fixes-windows",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Void0852/universal-game-upscaler",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Wolf4377/directx-game-enhancer",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Pixel20646/vulkan-directx-compatibility-layer",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "raven8546/directdraw-compatibility-wrapper",
    "origin": "radar",
    "status": "not_found"
@@ -506,11 +478,6 @@
   },
   {
    "id": "Ivory-73/cyberpunk-2077-modding-framework",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "plume133/titanfall-2-northstar-client",
    "origin": "radar",
    "status": "not_found"
   },
@@ -545,42 +512,12 @@
    "status": "not_found"
   },
   {
-   "id": "elkar5334/thunderstore-mod-manager",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "nova70-svg/windows-game-mod-manager",
    "origin": "radar",
    "status": "not_found"
   },
   {
-   "id": "Flintcode12-gif/windows-game-modlist-installer",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "Ivory153/path-of-exile-build-planner",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "willow58-lab/path-of-exile-price-checker",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Nova0684/ffxiv-windows-launcher",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Glyph209/multiworld-game-randomizer-windows",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "Zero-978/open-source-rts-game-engine",
    "origin": "radar",
    "status": "not_found"
   },
@@ -606,16 +543,6 @@
   },
   {
    "id": "elkar116/windows-gamepad-xinput-emulator",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "zero3664/steam-library-manager",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "rust504/pc-game-save-backup-manager",
    "origin": "radar",
    "status": "not_found"
   },
@@ -660,11 +587,6 @@
    "status": "not_found"
   },
   {
-   "id": "flux-3073/lua-code-formatter-windows",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "umbra527/windows-multi-store-game-launcher",
    "origin": "radar",
    "status": "not_found"
@@ -685,11 +607,6 @@
    "status": "not_found"
   },
   {
-   "id": "nova3168-design/windows-gpu-frame-performance-monitor",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "rowanbyte83/windows-volume-mixer",
    "origin": "radar",
    "status": "not_found"
@@ -705,17 +622,7 @@
    "status": "not_found"
   },
   {
-   "id": "neo5415/riot-game-offline-presence-manager",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
    "id": "CyanMillerSaw/poker-pushfold",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "douglas3554/uniswap-v4-mev-bot",
    "origin": "radar",
    "status": "not_found"
   },
@@ -726,11 +633,6 @@
   },
   {
    "id": "AttilaHuff/roblox-executor-x64",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "tantivyassembly/american-truck-simulator-companion-x64",
    "origin": "radar",
    "status": "not_found"
   },
@@ -976,6 +878,10 @@
    "to": "doop-design/doop"
   },
   {
+   "from": "LAMDA-NeSy/Research-Starter-Kit",
+   "to": "NJUAgent/Research-Starter-Kit"
+  },
+  {
    "from": "Ryze-AI-Adgent/open-seo-mcp-skills",
    "to": "Ryze-AI-Adgent/open-seo-mcp-claude-skills"
   },
@@ -1002,6 +908,10 @@
   {
    "from": "pgrundev/pgx",
    "to": "pgrundev/pgboxdb"
+  },
+  {
+   "from": "byted-technologies/.github",
+   "to": "AhmadHassan-BTed/Whatscrapper"
   },
   {
    "from": "shardpoemwire/grade-oracle-forecast",
@@ -1100,61 +1010,61 @@
   {
    "id": "Significant-Gravitas/AutoGPT",
    "reasons": [
-    "+487 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+490 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "firecrawl/firecrawl",
    "reasons": [
-    "+2.499 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+2.467 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "pytorch/pytorch",
    "reasons": [
-    "+448 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+457 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "supabase/supabase",
    "reasons": [
-    "+941 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+939 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "postgres/postgres",
    "reasons": [
-    "+377 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+376 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "redis/redis",
    "reasons": [
-    "+465 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+462 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "jgraph/drawio-desktop",
    "reasons": [
-    "+437 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+429 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "flutter/flutter",
    "reasons": [
-    "+355 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+351 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "EbookFoundation/free-programming-books",
    "reasons": [
-    "+401 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+388 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "nilbuild/developer-roadmap",
    "reasons": [
-    "+381 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+373 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1172,25 +1082,25 @@
   {
    "id": "Stirling-Tools/Stirling-PDF",
    "reasons": [
-    "+523 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+510 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "vercel/next.js",
    "reasons": [
-    "+494 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+490 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "tailwindlabs/tailwindcss",
    "reasons": [
-    "+560 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+550 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "shadcn-ui/ui",
    "reasons": [
-    "+464 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+461 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1202,85 +1112,85 @@
   {
    "id": "rust-lang/rust",
    "reasons": [
-    "+638 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+663 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "torvalds/linux",
    "reasons": [
-    "+498 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+501 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "papers-we-love/papers-we-love",
    "reasons": [
-    "+876 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+873 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
    "id": "neovim/neovim",
    "reasons": [
-    "+716 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+724 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "freeCodeCamp/freeCodeCamp",
    "reasons": [
-    "+1.142 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.122 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "ant-design/ant-design",
    "reasons": [
-    "+382 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+376 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "jwasham/coding-interview-university",
    "reasons": [
-    "+301 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.418 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "sveltejs/svelte",
    "reasons": [
-    "+1.583 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.554 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "practical-tutorials/project-based-learning",
    "reasons": [
-    "+366 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+365 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "jackfrued/Python-100-Days",
    "reasons": [
-    "+383 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+382 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Snailclimb/JavaGuide",
    "reasons": [
-    "+323 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+327 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "florinpop17/app-ideas",
    "reasons": [
-    "+356 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+360 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "oven-sh/bun",
    "reasons": [
-    "+703 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+696 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "krahets/hello-algo",
    "reasons": [
-    "+996 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+977 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1292,13 +1202,13 @@
   {
    "id": "anthropics/claude-code",
    "reasons": [
-    "+836 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+820 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "x1xhlol/system-prompts-and-models-of-ai-tools",
    "reasons": [
-    "+494 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+496 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1316,19 +1226,13 @@
   {
    "id": "heardlabs/heard",
    "reasons": [
-    "+1.085 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+989 sao nhưng chỉ +2 fork trong cùng kỳ"
    ]
   },
   {
    "id": "browser-use/jev-ultrafast",
    "reasons": [
     "rất ít người đóng góp (2) so với tốc độ tăng sao"
-   ]
-  },
-  {
-   "id": "Niko1221/Strata",
-   "reasons": [
-    "+974 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1359,12 +1263,6 @@
    "id": "google-research/harness2",
    "reasons": [
     "rất ít người đóng góp (11) so với tốc độ tăng sao"
-   ]
-  },
-  {
-   "id": "jesdga95/basalt",
-   "reasons": [
-    "+335 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1500,18 +1398,6 @@
    ]
   },
   {
-   "id": "AgenticOrgLab/ExecOrchestra",
-   "reasons": [
-    "+1.980 sao nhưng chỉ +3 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "EunChae1110/mmforge-platform",
-   "reasons": [
-    "+314 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "ShutongLiang/Neural-State-OS",
    "reasons": [
     "+471 sao nhưng chỉ +0 fork trong cùng kỳ"
@@ -1532,7 +1418,7 @@
   {
    "id": "scottsturrock/mate-wayland-desktop",
    "reasons": [
-    "repo mới với 1.276 sao nhưng gần như không có fork (4) và chưa có issue nào"
+    "repo mới với 1.275 sao nhưng gần như không có fork (4) và chưa có issue nào"
    ]
   },
   {
@@ -1610,13 +1496,13 @@
   {
    "id": "genalyu/office-cursor",
    "reasons": [
-    "repo mới với 489 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 490 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "wzc520pyfm/open-intelligent-ui",
    "reasons": [
-    "repo mới với 652 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 664 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1634,7 +1520,7 @@
   {
    "id": "MobiusQuant/MobiusDM-Console",
    "reasons": [
-    "+410 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+435 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -1741,39 +1627,26 @@
    ]
   },
   {
-   "cluster": "campaign-2026-11-29-1080",
-   "reason": "Một trong 48 repo khác tên do 48 tài khoản tạo gần như cùng lúc, cùng khoảng 1.080–1.135 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
+   "cluster": "campaign-2026-11-29-1091",
+   "reason": "Một trong 32 repo khác tên do 32 tài khoản tạo gần như cùng lúc, cùng khoảng 1.091–1.135 sao nhưng không có fork/issue — dấu hiệu chiến dịch sao ảo. Tự động loại khỏi xếp hạng.",
    "repos": [
     "Nest5599/windows-pdf-editor",
     "Soren6346/gta4-complete-edition-fixes",
-    "soren92/gta-classic-fixes-windows",
-    "Void0852/universal-game-upscaler",
-    "Wolf4377/directx-game-enhancer",
-    "Pixel20646/vulkan-directx-compatibility-layer",
     "raven8546/directdraw-compatibility-wrapper",
     "Orixnova3899/windows-screen-upscaler",
     "Ivory-73/cyberpunk-2077-modding-framework",
-    "plume133/titanfall-2-northstar-client",
     "Forge2104/subnautica-multiplayer-mod",
     "teakcode837/skyrim-together-multiplayer",
     "Orixnova0688/terraria-mod-loader-windows",
     "Luna44493/dwarf-fortress-tools",
     "indigo621/kerbal-mod-manager",
     "Delta-0126/unity-game-modding-framework",
-    "elkar5334/thunderstore-mod-manager",
     "nova70-svg/windows-game-mod-manager",
-    "Flintcode12-gif/windows-game-modlist-installer",
     "Ivory153/path-of-exile-build-planner",
-    "willow58-lab/path-of-exile-price-checker",
-    "Nova0684/ffxiv-windows-launcher",
-    "Glyph209/multiworld-game-randomizer-windows",
-    "Zero-978/open-source-rts-game-engine",
     "Moth34342/openjk-star-wars-jedi-engine",
     "pixel273594/dungeon-keeper-open-source-rts",
     "Willow-01409/windows-handheld-gaming-companion",
     "elkar116/windows-gamepad-xinput-emulator",
-    "zero3664/steam-library-manager",
-    "rust504/pc-game-save-backup-manager",
     "rust923/windows-game-benchmark-frametime-analyzer",
     "quartzdev-13/universal-rgb-controller",
     "wispbyte-28/mesh-network-vpn-windows",
@@ -1782,16 +1655,13 @@
     "peak21/openttd-transport-tycoon-simulation",
     "willowlab1083/roblox-enhanced-launcher",
     "Dev0518-eng/bee-swarm-macro-windows",
-    "flux-3073/lua-code-formatter-windows",
     "umbra527/windows-multi-store-game-launcher",
     "vigil-47/unified-game-library-launcher",
     "xeno131747/unreal-engine-archive-explorer",
     "zephyr-85/windows-dlss-fsr-xess-manager",
-    "nova3168-design/windows-gpu-frame-performance-monitor",
     "rowanbyte83/windows-volume-mixer",
     "Wispbyte8777/unreal-engine-lua-modding-toolkit",
-    "loop474/league-of-legends-client-toolkit",
-    "neo5415/riot-game-offline-presence-manager"
+    "loop474/league-of-legends-client-toolkit"
    ]
   }
  ]
