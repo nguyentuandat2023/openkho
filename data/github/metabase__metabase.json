@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-14T05:07:19.147Z",
+ "fetched_at": "2026-12-14T22:36:31.372Z",
  "meta": {
   "name": "metabase",
   "owner": "metabase",
@@ -42,14 +42,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 50926,
-  "forks": 7132,
+  "stars": 50940,
+  "forks": 7137,
   "watchers": 671,
-  "open_issues": 4607,
+  "open_issues": 4608,
   "open_prs": null,
   "created_at": "2015-02-02T19:25:47Z",
-  "pushed_at": "2026-12-14T04:57:51Z",
-  "updated_at": "2026-12-14T04:53:43Z",
+  "pushed_at": "2026-12-14T22:36:20Z",
+  "updated_at": "2026-12-14T20:27:30Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -58,13 +58,13 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 2647191,
+  "size_kb": 2651292,
   "og_image": "https://opengraph.githubassets.com/1/metabase/metabase",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 6002,
+  "length": 6006,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
@@ -78,15 +78,15 @@
    "usage": null,
    "features": {
     "title": "Key Features",
-    "html": "<ul>\n<li><a href=\"https://www.metabase.com/docs/latest/getting-started/setting-up-metabase\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Set up in five minutes</a> (we're not kidding), or have us <a href=\"https://www.metabase.com/cloud\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">host Metabase for you</a> so you don't even need to think about it.</li>\n<li>Let anyone on your team <a href=\"https://www.metabase.com/docs/latest/questions/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ask questions</a> without knowing SQL.</li>\n<li>Use the <a href=\"https://www.metabase.com/docs/latest/questions/native-editor/writing-sql\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">SQL editor</a> for more complex queries.</li>\n<li>Ask AI: <a href=\"https://www.metabase.com/docs/latest/ai/metabot\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Metabot</a> gives you answers you can trust, helps you write queries, and more. Or build your own <a href=\"https://www.metabase.com/docs/latest/ai/agent-api\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AI agent</a> to query your data.</li>\n<li>Build handsome, interactive <a href=\"https://www.metabase.com/docs/latest/dashboards/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">dashboards</a> with filters, auto-refresh, fullscreen, custom click behavior, and more.</li>\n<li>Use <a href=\"https://www.metabase.com/docs/latest/documents/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">documents</a> for long-form data analysis, and invite people to comment.</li>\n<li><a href=\"https://www.metabase.com/docs/latest/data-modeling/transforms/transforms-overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Transform</a> raw data into analytics-ready tables, track down broken dependencies, and define canonical metrics in Metabase's <a href=\"https://www.metabase.com/docs/latest/data-modeling/data-studio\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Data Studio</a>.</li>\n<li>Set up <a href=\"https://www.metabase.com/docs/latest/questions/alerts\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">alerts on your data</a>, or schedule <a href=\"https://www.metabase.com/docs/latest/dashboards/subscriptions\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">dashboard subscriptions</a> to email, Slack, or even a webhook.</li>\n<li>Curate content in a <a href=\"https://www.metabase.com/docs/latest/data-modeling/semantic-layer/library\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Library</a>, and <a href=\"https://www.metabase.com/docs/latest/data-modeling/semantic-layer/remote-sync\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">version your work with Git</a>.</li>\n<li><a href=\"https://www.metabase.com/docs/latest/embedding/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Embed Metabase in your app</a>, with components for charts, dashboards, data browser, AI chat, and more. You can even put <a href=\"https://www.metabase.com/docs/latest/embedding/full-app-embedding\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">an entire Metabase</a> in your app.</li>\n<li>Set granular <a href=\"https://www.metabase.com/docs/latest/permissions/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">permissions</a> that work for both internal teams and embedded analytics, whether you co-locate your customer data, or give each customer their own database.</li>\n<li>Dark mode, content translations, and way more stuff than we can list here.</li>\n</ul>\n<p>Take a <a href=\"https://www.metabase.com/learn/metabase-basics/overview/tour-of-metabase\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">tour of Metabase</a>.</p>",
+    "html": "<ul>\n<li><a href=\"https://www.metabase.com/docs/latest/getting-started/setting-up-metabase\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Set up in five minutes</a> (we're not kidding), or have us <a href=\"https://www.metabase.com/cloud\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">host Metabase for you</a> so you don't even need to think about it.</li>\n<li>Let anyone on your team <a href=\"https://www.metabase.com/docs/latest/questions/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ask questions</a> without knowing SQL.</li>\n<li>Use the <a href=\"https://www.metabase.com/docs/latest/questions/native-editor/writing-sql\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">SQL editor</a> for more complex queries.</li>\n<li>Ask AI: <a href=\"https://www.metabase.com/docs/latest/ai/metabot\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Metabot</a> gives you answers you can trust, helps you write queries, and more. Or build your own <a href=\"https://www.metabase.com/docs/latest/ai/agent-api\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AI agent</a> to query your data.</li>\n<li>Build handsome, interactive <a href=\"https://www.metabase.com/docs/latest/dashboards/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">dashboards</a> with filters, auto-refresh, fullscreen, custom click behavior, and more.</li>\n<li>Use <a href=\"https://www.metabase.com/docs/latest/documents/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">documents</a> for long-form data analysis, and invite people to comment.</li>\n<li><a href=\"https://www.metabase.com/docs/latest/data-modeling/transforms/transforms-overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Transform</a> raw data into analytics-ready tables, track down broken dependencies, and define canonical metrics in Metabase's <a href=\"https://www.metabase.com/docs/latest/data-modeling/data-studio\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Data Studio</a>.</li>\n<li>Set up <a href=\"https://www.metabase.com/docs/latest/questions/alerts\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">alerts on your data</a>, or schedule <a href=\"https://www.metabase.com/docs/latest/dashboards/subscriptions\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">dashboard subscriptions</a> to email, Slack, or even a webhook.</li>\n<li>Curate content in a <a href=\"https://www.metabase.com/docs/latest/data-modeling/semantic-layer/library\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Library</a>, and <a href=\"https://www.metabase.com/docs/latest/data-modeling/semantic-layer/git-integration\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">version your work with Git</a>.</li>\n<li><a href=\"https://www.metabase.com/docs/latest/embedding/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Embed Metabase in your app</a>, with components for charts, dashboards, data browser, AI chat, and more. You can even put <a href=\"https://www.metabase.com/docs/latest/embedding/full-app-embedding\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">an entire Metabase</a> in your app.</li>\n<li>Set granular <a href=\"https://www.metabase.com/docs/latest/permissions/introduction\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">permissions</a> that work for both internal teams and embedded analytics, whether you co-locate your customer data, or give each customer their own database.</li>\n<li>Dark mode, content translations, and way more stuff than we can list here.</li>\n</ul>\n<p>Take a <a href=\"https://www.metabase.com/learn/metabase-basics/overview/tour-of-metabase\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">tour of Metabase</a>.</p>",
     "truncated": false,
-    "chars": 2465
+    "chars": 2469
    }
   },
   "headings": 13,
   "processor": 4,
-  "fetched_at": "2026-12-09T16:45:34.472Z",
-  "checked_at": "2026-12-14T05:10:23.497Z"
+  "fetched_at": "2026-12-14T22:39:28.963Z",
+  "checked_at": "2026-12-14T22:39:28.963Z"
  },
  "contributors": {
   "count": 535,
@@ -94,5 +94,5 @@
   "anon": true,
   "fetched_at": "2026-12-09T16:45:47.130Z"
  },
- "details_checked_at": "2026-12-14T05:10:23.497Z"
+ "details_checked_at": "2026-12-14T22:39:28.963Z"
 }

@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-14T05:09:06.777Z",
+ "fetched_at": "2026-12-14T22:38:16.608Z",
  "meta": {
   "name": "nocodb",
   "owner": "nocodb",
@@ -38,14 +38,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 65735,
-  "forks": 5150,
+  "stars": 65743,
+  "forks": 5151,
   "watchers": 397,
-  "open_issues": 226,
+  "open_issues": 225,
   "open_prs": null,
   "created_at": "2017-10-29T18:51:48Z",
-  "pushed_at": "2026-12-14T05:08:18Z",
-  "updated_at": "2026-12-14T02:00:32Z",
+  "pushed_at": "2026-12-14T15:43:45Z",
+  "updated_at": "2026-12-14T22:34:45Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -54,35 +54,35 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 1536857,
+  "size_kb": 1540185,
   "og_image": "https://opengraph.githubassets.com/1/nocodb/nocodb",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 8622,
+  "length": 12242,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
   "sections": {
    "install": {
     "title": "Installation",
-    "html": "<h4>Docker with SQLite</h4>\n<pre><code class=\"language-bash\">docker run -d \\\n  --name noco \\\n  -v \"$(pwd)\"/nocodb:/usr/app/data/ \\\n  -p 8080:8080 \\\n  nocodb/nocodb:latest\n</code></pre>\n<h4>Docker with PG</h4>\n<pre><code class=\"language-bash\">docker run -d \\\n  --name noco \\\n  -v \"$(pwd)\"/nocodb:/usr/app/data/ \\\n  -p 8080:8080 \\\n  -e NC_DB=\"pg://host.docker.internal:5432?u=root&amp;p=password&amp;d=d1\" \\\n  -e NC_AUTH_JWT_SECRET=\"569a1821-0a93-45e8-87ab-eb857f20a010\" \\\n  nocodb/nocodb:latest\n</code></pre>\n<h4>Auto-upstall</h4>\n<p>Auto-upstall is a single command that sets up NocoDB on a server for production usage.\nBehind the scenes it auto-generates docker-compose for you.</p>\n<pre><code class=\"language-bash\">bash &lt;(curl -sSL http://install.nocodb.com/noco.sh) &lt;(mktemp)\n</code></pre>\n<p>Auto-upstall does the following: 🕊</p>\n<ul>\n<li>🐳 Automatically installs all pre-requisites like docker, docker-compose</li>\n<li>🚀 Automatically installs NocoDB with PostgreSQL, Redis, Traefik gateway using Docker Compose. 🐘 🗄️ 🌐</li>\n<li>🔄 Automatically upgrades NocoDB to the latest version when you run the command again.</li>\n<li>🔒 Automatically setups SSL and also renews it. Needs a domain or subdomain as input while installation.</li>\n</ul>\n<blockquote>\n<p>install.nocodb.com/noco.sh script can be found <a href=\"https://raw.githubusercontent.com/nocodb/nocodb/develop/docker-compose/1_Auto_Upstall/noco.sh\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">here in our github</a></p>\n</blockquote>\n<h4>Other Methods</h4>\n<blockquote>\n<p>Prebuilt binaries are no longer published. The <code>get.nocodb.com</code> download links have been discontinued; please use one of the Docker based methods above instead.</p>\n</blockquote>\n<p>For more installation methods such as Docker Compose, Kubernetes and Helm, please refer to <a href=\"https://nocodb.com/docs/self-hosting\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">our docs</a></p>\n<blockquote>\n<p>When running locally access nocodb by visiting: <a href=\"http://localhost:8080/dashboard\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">http://localhost:8080/dashboard</a></p>\n</blockquote>",
+    "html": "<p>To try NocoDB without installing anything, <a href=\"https://www.nocodb.com\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">start for free on NocoDB Cloud</a>.</p>\n<h4>One command, your servers</h4>\n<p>Auto-upstall sets up NocoDB on a Linux server for production use. It installs Docker if it is missing and generates a Docker Compose stack with PostgreSQL and Redis.</p>\n<pre><code class=\"language-bash\">bash &lt;(curl -sSL https://install.nocodb.com/noco.sh) --quick\n</code></pre>\n<p>That starts NocoDB on port 8080 with no questions asked. For HTTPS on your own domain, with a Let's Encrypt certificate that renews itself:</p>\n<pre><code class=\"language-bash\">bash &lt;(curl -sSL https://install.nocodb.com/noco.sh) --quick \\\n  --domain=nocodb.example.com --acme-email=ops@example.com\n</code></pre>\n<p>Leave out <code>--quick</code> and the installer asks for a domain and whether to use the bundled PostgreSQL and Redis or ones you already run. Run the command again later to upgrade. The script and all of its flags are in <a href=\"https://github.com/nocodb/nocodb/blob/develop/docker-compose/1_Auto_Upstall\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">docker-compose/1_Auto_Upstall</a>, and ready-made Compose files for managed databases, custom certificates and private CAs are in <a href=\"https://github.com/nocodb/nocodb/blob/develop/docker-compose/examples\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">docker-compose/examples</a>.</p>\n<h4>Docker with SQLite</h4>\n<pre><code class=\"language-bash\">docker run -d \\\n  --name noco \\\n  -v \"$(pwd)\"/nocodb:/usr/app/data/ \\\n  -p 8080:8080 \\\n  nocodb/nocodb:latest\n</code></pre>\n<h4>Docker with PostgreSQL</h4>\n<pre><code class=\"language-bash\">docker run -d \\\n  --name noco \\\n  -v \"$(pwd)\"/nocodb:/usr/app/data/ \\\n  -p 8080:8080 \\\n  -e NC_DB=\"pg://host.docker.internal:5432?u=root&amp;p=password&amp;d=d1\" \\\n  -e NC_AUTH_JWT_SECRET=\"569a1821-0a93-45e8-87ab-eb857f20a010\" \\\n  nocodb/nocodb:latest\n</code></pre>\n<h4>Other Methods</h4>\n<blockquote>\n<p>Prebuilt binaries are no longer published. The <code>get.nocodb.com</code> download links have been discontinued; please use one of the Docker based methods above instead.</p>\n</blockquote>\n<p>For more installation methods such as Docker Compose, Kubernetes and Helm, please refer to <a href=\"https://nocodb.com/docs/self-hosting\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">our docs</a></p>\n<blockquote>\n<p>When running locally access nocodb by visiting: <a href=\"http://localhost:8080/dashboard\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">http://localhost:8080/dashboard</a></p>\n</blockquote>",
     "truncated": false,
-    "chars": 1687
+    "chars": 1946
    },
    "usage": null,
    "features": {
     "title": "Features",
-    "html": "<h5>Rich Spreadsheet Interface</h5>\n<ul>\n<li>⚡  Basic Operations: Create, Read, Update and Delete Tables, Columns, and Rows</li>\n<li>⚡  Fields Operations: Sort, Filter, Group, Hide / Unhide Columns</li>\n<li>⚡  Multiple Views Types: Grid (By default), Gallery, Form, Kanban and Calendar View</li>\n<li>⚡  View Permissions Types: Collaborative Views, &amp; Locked Views</li>\n<li>⚡  Share Bases / Views: either Public or Private (with Password Protected)</li>\n<li>⚡  Variant Cell Types: ID, Links, Lookup, Rollup, SingleLineText, Attachment, Currency, Formula, User, etc</li>\n<li>⚡  Access Control with Roles: Fine-grained Access Control at different levels</li>\n<li>⚡  and more ...</li>\n</ul>\n<h5>App Store for Workflow Automations</h5>\n<p>We provide different integrations in three main categories. See <a href=\"https://docs.nocodb.com/account-settings/oss-specific-details/#app-store\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">App Store</a> for details.</p>\n<ul>\n<li>⚡  Chat: Slack, Discord, Mattermost, and etc</li>\n<li>⚡  Email: AWS SES, SMTP, MailerSend, and etc</li>\n<li>⚡  Storage: AWS S3, Google Cloud Storage, Minio, and etc</li>\n</ul>\n<h5>Programmatic Access</h5>\n<p>We provide the following ways to let users programmatically invoke actions. You can use a token (either JWT or Social Auth) to sign your requests for authorization to NocoDB.</p>\n<ul>\n<li>⚡  REST APIs</li>\n<li>⚡  NocoDB SDK</li>\n</ul>",
+    "html": "<h5>Database</h5>\n<ul>\n<li><strong>Views.</strong> Grid, gallery, form, kanban, calendar, map, list, timeline and Gantt, each with its own filters, sorts, grouping and hidden fields. Lock a view, or share it publicly with an optional password.</li>\n<li><strong>Field types.</strong> Text, long and rich text, numbers, currency, percent, duration, rating, dates, single and multi select, attachments, users, checkbox, email, phone, URL, JSON, barcode and QR code.</li>\n<li><strong>Relations.</strong> Link records across tables, then pull values through with lookups and summarise them with rollups and formulas.</li>\n<li><strong>Computed fields.</strong> Formulas with a library of functions, buttons that open a URL or fire a webhook, and created and last-modified stamps on every record.</li>\n<li><strong>Spreadsheet editing.</strong> Copy and paste ranges, drag to fill, update many records at once, undo and redo, and see totals at the foot of every column.</li>\n<li><strong>Forms.</strong> Share a form to collect records, prefill it from a link, or switch to survey mode to ask one question at a time.</li>\n<li><strong>Roles.</strong> Owner, creator, editor, commenter and viewer, set per base.</li>\n<li><strong>Collaboration.</strong> Comments on records, a history of who changed what, and notifications.</li>\n<li><strong>Sharing.</strong> Share a whole base or a single view with a public link, and download any view as CSV or Excel.</li>\n<li><strong>Import.</strong> Bring data in from Airtable, CSV, Excel or JSON.</li>\n<li><strong>Schema tools.</strong> A relationship diagram of every table, and one-click duplication of tables and bases.</li>\n<li><strong>Everyday comfort.</strong> Search within a view, jump anywhere with the command palette, and work in light or dark mode in 40 languages.</li>\n</ul>\n<h5>Internal apps</h5>\n<ul>\n<li><strong>Interfaces.</strong> Build pages on top of your tables for each team that uses them, and choose who sees what.</li>\n<li><strong>Dashboards.</strong> Number tiles and bar, line, pie and donut charts that read live from your records.</li>\n<li><strong>Docs.</strong> Write documents alongside the tables they describe.</li>\n</ul>\n<h5>Your own database</h5>\n<ul>\n<li>Connect PostgreSQL, MySQL, SQL Server or Oracle as a data source and work on the live tables alongside the ones NocoDB manages.</li>\n</ul>\n<h5>Automations and integrations</h5>\n<ul>\n<li><strong>Workflows and scripts.</strong> Chain triggers and actions without code, or write a script when you need more control.</li>\n<li><strong>Webhooks</strong> on record insert, update and delete.</li>\n<li><strong>Chat:</strong> Slack, Discord, Mattermost, Microsoft Teams, Twilio and WhatsApp.</li>\n<li><strong>Email:</strong> SMTP, AWS SES and MailerSend.</li>\n<li><strong>Storage:</strong> AWS S3, Google Cloud Storage, MinIO, Cloudflare R2, Backblaze B2 and other S3-compatible services.</li>\n</ul>\n<h5>APIs and AI agents</h5>\n<ul>\n<li><strong>NocoAI.</strong> Describe what you need in plain words and it builds the tables, workflows and dashboards, asking before anything destructive.</li>\n<li><strong>MCP server</strong> so Claude, Cursor and other AI agents can read and write your bases.</li>\n<li><strong>REST APIs</strong> for every table, with generated Swagger documentation and API tokens.</li>\n<li><strong>NocoDB SDK</strong> for JavaScript and TypeScript.</li>\n</ul>\n<h5>Security and administration</h5>\n<ul>\n<li><strong>Permissions.</strong> Table, field and row-level permissions on top of roles.</li>\n<li><strong>SSO and audit logs.</strong> Single sign-on, and a log of who did what.</li>\n</ul>\n<h5>Mobile apps (coming soon)</h5>\n<p>NocoDB is coming soon to iOS and Android: every view, every record and NocoAI in your pocket, on NocoDB Cloud or your own server.</p>\n<img src=\"https://raw.githubusercontent.com/nocodb/nocodb/develop/markdown/readme/assets/mobile.png\" alt=\"NocoDB on two phones, showing a kanban board and a grid view. Coming soon to iOS and Android.\" loading=\"lazy\" decoding=\"async\" width=\"720\" />",
     "truncated": false,
-    "chars": 1301
+    "chars": 3334
    }
   },
-  "headings": 16,
+  "headings": 22,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:27.684Z",
-  "checked_at": "2026-12-14T05:10:27.862Z"
+  "fetched_at": "2026-12-14T22:39:32.900Z",
+  "checked_at": "2026-12-14T22:39:32.900Z"
  },
  "contributors": {
   "count": 366,
@@ -90,5 +90,5 @@
   "anon": true,
   "fetched_at": "2026-12-09T16:45:55.110Z"
  },
- "details_checked_at": "2026-12-14T05:10:27.862Z"
+ "details_checked_at": "2026-12-14T22:39:32.900Z"
 }

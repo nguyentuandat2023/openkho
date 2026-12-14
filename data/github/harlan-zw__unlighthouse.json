@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-14T05:08:48.280Z",
+ "fetched_at": "2026-12-14T22:37:56.830Z",
  "meta": {
   "name": "unlighthouse",
   "owner": "harlan-zw",
@@ -16,7 +16,7 @@
   "homepage": "https://unlighthouse.dev",
   "html_url": "https://github.com/harlan-zw/unlighthouse",
   "default_branch": "main",
-  "language": "JavaScript",
+  "language": "TypeScript",
   "languages": null,
   "topics": [
    "google-lighthouse",
@@ -27,14 +27,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 4996,
+  "stars": 4999,
   "forks": 192,
   "watchers": 22,
-  "open_issues": 26,
+  "open_issues": 24,
   "open_prs": null,
   "created_at": "2021-10-31T07:14:30Z",
-  "pushed_at": "2026-12-14T04:52:12Z",
-  "updated_at": "2026-12-14T00:32:33Z",
+  "pushed_at": "2026-12-14T12:40:00Z",
+  "updated_at": "2026-12-14T19:22:52Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -43,30 +43,30 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 38113,
+  "size_kb": 39026,
   "og_image": "https://opengraph.githubassets.com/1/harlan-zw/unlighthouse",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 3268,
+  "length": 5182,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
-    "title": "Getting Started",
-    "html": "<p>Install instructions for all integrations can be found on the <a href=\"https://unlighthouse.dev/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">docs</a> site.</p>\n<p>Need a hand? Join the <a href=\"https://discord.gg/275MBUBvgP\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Discord</a> for one-on-one help.</p>\n<h5>gitignore</h5>\n<p>Unlighthouse will save your reports in <code>outputDir</code>,\nit's recommended you .gitignore these files.</p>\n<pre><code class=\"language-shell\">.unlighthouse\n</code></pre>\n<h6>Debugging</h6>\n<p>If you run into any issues with Unlighthouse, the first step should be to re-run the scan with debugging enabled.</p>\n<pre><code class=\"language-bash\"># NPM\nnpx unlighthouse --site unlighthouse.dev --debug\n# or PNPM\npnpm dlx unlighthouse --site unlighthouse.dev --debug\n</code></pre>",
+    "title": "Quickstart",
+    "html": "<h5>Interactive CLI and dashboard</h5>\n<p>Run a scan and open the local dashboard:</p>\n<pre><code class=\"language-bash\">npx unlighthouse@beta --site https://example.com\n# or pnpm\npnpm dlx unlighthouse@beta --site https://example.com\n</code></pre>\n<h5>CI runner</h5>\n<p>Install the package in your project and run <code>unlighthouse-ci</code> to enforce score budgets and export reports:</p>\n<pre><code class=\"language-bash\">pnpm add -D unlighthouse@beta\npnpm exec unlighthouse-ci --site https://example.com --budget 80 --reporter json\n</code></pre>\n<h5>MCP server for AI agents</h5>\n<p>Add the local stdio MCP server (<code>unlighthouse-mcp</code>) to Claude Code or another MCP client:</p>\n<pre><code class=\"language-bash\">claude mcp add unlighthouse -- npx -y -p unlighthouse@beta unlighthouse-mcp --site https://example.com\n</code></pre>\n<h5>Agent Skill</h5>\n<p>Generate an Agent Skill for this package with <a href=\"https://github.com/harlan-zw/skilld\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">skilld</a>:</p>\n<pre><code class=\"language-bash\">npx skilld add unlighthouse\n</code></pre>",
     "truncated": false,
-    "chars": 594
+    "chars": 841
    },
    "usage": null,
    "features": null
   },
-  "headings": 8,
+  "headings": 13,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:26.893Z",
-  "checked_at": "2026-12-14T05:10:27.000Z"
+  "fetched_at": "2026-12-14T22:39:32.228Z",
+  "checked_at": "2026-12-14T22:39:32.228Z"
  },
  "contributors": {
   "count": 29,
@@ -74,5 +74,5 @@
   "anon": true,
   "fetched_at": "2026-12-09T16:45:53.424Z"
  },
- "details_checked_at": "2026-12-14T05:10:27.000Z"
+ "details_checked_at": "2026-12-14T22:39:32.228Z"
 }
