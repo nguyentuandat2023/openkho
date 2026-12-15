@@ -6,13 +6,13 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-14T22:35:20.945Z",
+ "fetched_at": "2026-12-15T16:51:21.720Z",
  "meta": {
   "name": "sim",
   "owner": "simstudioai",
   "owner_type": "Organization",
   "avatar_url": "https://avatars.githubusercontent.com/u/199344406?v=4",
-  "description": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
+  "description": "Translate company workflows into background agents. 280+ integrations, durable execution, and observability.",
   "homepage": "https://www.sim.ai",
   "html_url": "https://github.com/simstudioai/sim",
   "default_branch": "main",
@@ -27,16 +27,17 @@
    "anthropic",
    "artificial-intelligence",
    "automation",
-   "chatbot",
+   "background-agents",
    "deepseek",
    "gemini",
-   "low-code",
+   "mcp",
    "nextjs",
-   "no-code",
+   "observability",
    "openai",
    "rag",
    "react",
-   "typescript"
+   "typescript",
+   "workflow-automation"
   ],
   "license": {
    "spdx": "Apache-2.0",
@@ -45,11 +46,11 @@
   "stars": 30317,
   "forks": 3956,
   "watchers": 125,
-  "open_issues": 416,
+  "open_issues": 353,
   "open_prs": null,
   "created_at": "2025-01-05T22:47:49Z",
-  "pushed_at": "2026-12-14T22:33:38Z",
-  "updated_at": "2026-12-14T21:07:37Z",
+  "pushed_at": "2026-12-15T10:24:40Z",
+  "updated_at": "2026-12-15T15:55:06Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -58,7 +59,7 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 849611,
+  "size_kb": 847652,
   "og_image": "https://opengraph.githubassets.com/1/simstudioai/sim",
   "custom_og_image": false
  },
@@ -86,13 +87,13 @@
   "headings": 12,
   "processor": 4,
   "fetched_at": "2026-12-14T22:39:26.390Z",
-  "checked_at": "2026-12-14T22:39:26.390Z"
+  "checked_at": "2026-12-15T16:55:37.960Z"
  },
  "contributors": {
-  "count": 66,
+  "count": 67,
   "capped": false,
   "anon": true,
-  "fetched_at": "2026-12-08T04:31:51.655Z"
+  "fetched_at": "2026-12-15T16:55:49.712Z"
  },
- "details_checked_at": "2026-12-14T22:39:26.390Z"
+ "details_checked_at": "2026-12-15T16:55:37.960Z"
 }
