@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-15T16:53:05.810Z",
+ "fetched_at": "2026-12-16T08:08:07.492Z",
  "meta": {
   "name": "darktable",
   "owner": "darktable-org",
@@ -23,14 +23,14 @@
    "spdx": "GPL-3.0",
    "name": "GNU General Public License v3.0"
   },
-  "stars": 13628,
+  "stars": 13633,
   "forks": 1549,
   "watchers": 171,
-  "open_issues": 645,
+  "open_issues": 647,
   "open_prs": null,
   "created_at": "2012-03-21T21:53:04Z",
-  "pushed_at": "2026-12-15T06:41:07Z",
-  "updated_at": "2026-12-15T14:13:56Z",
+  "pushed_at": "2026-12-16T00:34:10Z",
+  "updated_at": "2026-12-16T04:05:49Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -39,13 +39,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 1389327,
+  "size_kb": 1391062,
   "og_image": "https://opengraph.githubassets.com/1/darktable-org/darktable",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 25325,
+  "length": 19786,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
@@ -58,21 +58,21 @@
    },
    "usage": {
     "title": "Using",
-    "html": "<h6>Test/unstable version</h6>\n<p>To use a test version of darktable without damaging your regular/stable version's files and database, start darktable in a terminal with:</p>\n<pre><code class=\"language-bash\">/opt/darktable-test/bin/darktable --configdir \"~/.config/darktable-test\"\n</code></pre>\n<p>and ensure that you set the option \"create XMP files\" to \"never\" in preferences -&gt; storage -&gt; XMP sidecar files. This way,\nyour regular/stable version will save its configuration files in <code>~/.config/darktable</code>, as usual,\nthe test/unstable one will save in <code>~/.config/darktable-test</code>, and the two versions will not produce database conflicts.</p>\n<h6>Regular/stable version</h6>\n<p>Simply launch it from your desktop application menu or, from a terminal, run <code>darktable</code> or <code>/opt/darktable/bin/darktable</code>. If the installation did not create a launcher in your applications menu, run:</p>\n<pre><code class=\"language-bash\">sudo ln -s /opt/darktable/share/applications/org.darktable.darktable.desktop /usr/share/applications/org.darktable.darktable.desktop\n</code></pre>\n<p>You may find darktable configuration files in <code>~/.config/darktable</code>.\nIf you experience crashes at startup, try launching darktable from a terminal with OpenCL disabled using <code>darktable --disable-opencl</code>.</p>",
+    "html": "<h5>Test/unstable version</h5>\n<p>To use a test version of darktable without damaging your regular/stable version's files and database some precautions are required, see the <a href=\"https://docs.darktable.org/usermanual/development/en/special-topics/test-environment/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">guide in the manual</a>.</p>\n<h5>Regular/stable version</h5>\n<p>Simply launch it from your desktop application menu or, for Linux, from a terminal, run <code>darktable</code> or <code>/opt/darktable/bin/darktable</code>. If the installation did not create a launcher in your applications menu see the explanations <a href=\"https://github.com/darktable-org/darktable#system-integration--fixing-missing-icon-on-wayland\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">above</a>.</p>\n<p>You may find darktable configuration files in the <a href=\"https://docs.darktable.org/usermanual/stable/en/preferences-settings/config-directory/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">configuration directory</a> specific to your OS.</p>\n<p>If you experience crashes at startup, try launching darktable from a terminal with OpenCL disabled using <code>darktable --disable-opencl</code>.</p>",
     "truncated": false,
-    "chars": 1181
+    "chars": 921
    },
    "features": {
     "title": "AI features (optional)",
-    "html": "<p>Darktable includes optional AI-powered features such as object masks, denoise and upscale.\nThese require building with <code>-DUSE_AI=ON</code> (off by default), or <code>--enable-ai</code> when building\nwith the build helper script <code>build.sh</code>. AI features are disabled by default in preferences\nand must be enabled by the user. Models are downloaded from the AI tab in preferences\n(default repository: <a href=\"https://github.com/darktable-org/darktable-ai\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">darktable-org/darktable-ai</a>).</p>\n<p><strong>CPU inference</strong> is bundled and works out of the box - no additional software is needed.\nOn macOS (Apple Silicon), CoreML acceleration and on Windows, DirectML GPU acceleration\nare also bundled by default. Processing on CPU is slower than GPU but requires no\nspecial hardware.</p>\n<p><strong>GPU acceleration</strong> significantly speeds up AI inference but requires installing a\nGPU-enabled build of <a href=\"https://onnxruntime.ai/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ONNX Runtime</a> separately:</p>\n<ul>\n<li><strong>NVIDIA (CUDA):</strong> Linux and Windows.<ul>\n<li>Supported NVIDIA GPU with up-to-date drivers (Maxwell or newer)</li>\n<li><a href=\"https://developer.nvidia.com/cuda-12-0-0-download-archive\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">CUDA Toolkit 12</a> or <a href=\"https://developer.nvidia.com/cuda-13-0-0-download-archive\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">CUDA Toolkit 13</a></li>\n<li><a href=\"https://developer.nvidia.com/cudnn-downloads\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">cuDNN 9.x</a></li>\n</ul>\n</li>\n<li><strong>AMD (ROCm):</strong> Linux only.<ul>\n<li>Supported AMD GPU with up-to-date drivers (RDNA2/CDNA or newer), see <a href=\"https://rocm.docs.amd.com/en/latest/compatibility/compatibility-matrix.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">compatibility matrix</a></li>\n<li><a href=\"https://rocm.docs.amd.com/projects/install-on-linux/en/latest/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ROCm 6+</a></li>\n<li><a href=\"https://rocm.docs.amd.com/projects/AMDMIGraphX/en/latest/install/install-migraphx.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">MIGraphX</a> (may require separate install, e.g. <code>apt install migraphx migraphx-dev</code> on Ubuntu)</li>\n</ul>\n</li>\n<li><strong>Intel (OpenVINO):</strong> Linux and Windows.<ul>\n<li>Supported Intel GPU with up-to-date drivers (integrated Gen9+, discrete Arc, or NPU Meteor Lake+)</li>\n<li><a href=\"https://www.intel.com/content/www/us/en/developer/articles/tool/opencl-drivers.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Intel OpenCL</a> or/and <a href=\"https://www.intel.com/content/www/us/en/docs/dpcpp-cpp-compiler/developer-guide-reference/2025-2/intel-oneapi-level-zero.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Level Zero runtime</a> (included with drivers on Windows; on Linux may need <code>intel-opencl-icd</code> or <code>level-zero</code>)</li>\n<li>On Windows, requires <a href=\"https://docs.openvino.ai/2026/get-started/install-openvino/install-openvino-windows.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">OpenVINO Toolkit</a> installation</li>\n</ul>\n</li>\n<li><strong>Windows (DirectML):</strong> bundled, works with any DirectX 12 compatible GPU (NVIDIA, AMD, Intel).\nNo extra install needed.<ul>\n<li>Windows 10 1903+ (DirectML is a system component)</li>\n</ul>\n</li>\n<li><strong>macOS (CoreML):</strong> bundled, uses Apple Neural Engine automatically.\nNo extra install needed.<ul>\n<li>macOS 11+ (Big Sur)</li>\n<li>Apple Silicon (M1+)</li>\n</ul>\n</li>\n</ul>\n<p><strong>GPU memory:</strong> 4 GB VRAM minimum. If GPU inference fails (out of memory, unsupported op,\nEP crash), darktable automatically retries on CPU and continues.</p>\n<p><strong>AMD first-run latency:</strong> on AMD GPUs the first inference per model is significantly\nslower because ROCm/MIGraphX compiles the model graph on the fly. The compiled graph\nis cached, so subsequent runs of the same model are fast.</p>\n<p>To enable GPU acceleration, run one of the install scripts:</p>\n<p>Linux:</p>\n<pre><code class=\"language-bash\">curl -fsSL https://raw.githubusercontent.com/darktable-org/darktable/HEAD/tools/ai/install-ort-gpu.sh | bash\n</code></pre>\n<p>Windows (PowerShell):</p>\n<pre><code class=\"language-powershell\">irm https://raw.githubusercontent.com/darktable-org/darktable/HEAD/tools/ai/install-ort-gpu.ps1 | iex\n</code></pre>\n<p>Then point darktable at the installed library via the <strong>AI</strong> tab in preferences\n(click <strong>detect</strong>). See <a href=\"https://github.com/darktable-org/darktable/blob/master/tools/ai/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">tools/ai/README.md</a> for flags,\nprerequisites, manual install, and troubleshooting. Verify the active provider\nwith <code>darktable -d ai</code>.</p>",
+    "html": "<p>darktable includes optional AI features such as object masks, denoise and upscale. They are included in all\nofficial builds (Windows installer, macOS disk image, AppImage) and in the <a href=\"https://flathub.org/en/apps/org.darktable.Darktable\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Flatpak</a>, but are disabled by default.\nEnable them and download models in the <a href=\"https://docs.darktable.org/usermanual/stable/en/preferences-settings/ai/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AI preferences</a>.</p>\n<p>When building yourself, enable them with <code>-DUSE_AI=ON</code>, or <code>--enable-ai</code> with <code>build.sh</code>.</p>\n<p>Inference runs on the CPU without additional software, and DirectML on Windows and CoreML on macOS are bundled.\nFor GPU acceleration on Linux and Windows (NVIDIA, AMD, Intel), see <a href=\"https://docs.darktable.org/usermanual/stable/en/special-topics/ai/gpu-acceleration/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">GPU acceleration</a>\nin the user manual.</p>",
     "truncated": false,
-    "chars": 3642
+    "chars": 806
    }
   },
-  "headings": 41,
+  "headings": 36,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:24.591Z",
-  "checked_at": "2026-12-15T16:55:42.151Z"
+  "fetched_at": "2026-12-16T08:10:49.495Z",
+  "checked_at": "2026-12-16T08:10:49.495Z"
  },
  "contributors": {
   "count": 753,
@@ -80,5 +80,5 @@
   "anon": true,
   "fetched_at": "2026-12-09T16:45:48.914Z"
  },
- "details_checked_at": "2026-12-15T16:55:42.151Z"
+ "details_checked_at": "2026-12-16T08:10:49.495Z"
 }

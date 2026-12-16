@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-15T16:51:21.720Z",
+ "fetched_at": "2026-12-16T08:06:20.978Z",
  "meta": {
   "name": "sim",
   "owner": "simstudioai",
@@ -43,14 +43,14 @@
    "spdx": "Apache-2.0",
    "name": "Apache License 2.0"
   },
-  "stars": 30317,
-  "forks": 3956,
+  "stars": 30320,
+  "forks": 3960,
   "watchers": 125,
-  "open_issues": 353,
+  "open_issues": 369,
   "open_prs": null,
   "created_at": "2025-01-05T22:47:49Z",
-  "pushed_at": "2026-12-15T10:24:40Z",
-  "updated_at": "2026-12-15T15:55:06Z",
+  "pushed_at": "2026-12-16T08:02:55Z",
+  "updated_at": "2026-12-16T07:45:26Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -59,35 +59,30 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 847652,
+  "size_kb": 868225,
   "og_image": "https://opengraph.githubassets.com/1/simstudioai/sim",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 7670,
+  "length": 7250,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Quickstart",
-    "html": "<h5>Cloud-hosted: <a href=\"https://sim.ai\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">sim.ai</a></h5>\n<h5>Self-hosted</h5>\n<pre><code class=\"language-bash\">npx sim-setup\n</code></pre>\n<h5>Desktop: <a href=\"https://sim.ai/api/desktop/update/download\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">macOS</a></h5>\n<p>macOS 12+, Apple Silicon and Intel. See the <a href=\"https://docs.sim.ai/desktop\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">desktop docs</a> to point it at a self-hosted deployment.</p>\n<p>\n  <img src=\"https://raw.githubusercontent.com/simstudioai/sim/main/apps/sim/public/static/readme-platform.png\" alt=\"The Sim platform — chat on the left, the visual workflow builder on the right\" loading=\"lazy\" decoding=\"async\" width=\"100%\" />\n</p>",
+    "html": "<h5>Sim Cloud</h5>\n<p>Open <a href=\"https://sim.ai\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">sim.ai</a> and sign up. Nothing to install.</p>\n<h5>Self-hosted</h5>\n<pre><code class=\"language-bash\">npx sim-setup\n</code></pre>\n<p>Needs <a href=\"https://nodejs.org/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Node.js 20+</a> and <a href=\"https://www.docker.com/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Docker</a>. See <a href=\"https://github.com/simstudioai/sim#self-hosting\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Self-hosting</a> for what it sets up.</p>\n<h5>Desktop app</h5>\n<p><a href=\"https://sim.ai/api/desktop/update/download\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Download Sim for macOS</a>: macOS 12+, Apple Silicon and Intel. To use it with a self-hosted Sim, see the <a href=\"https://docs.sim.ai/desktop\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">desktop docs</a>.</p>\n<h5>Your first agent</h5>\n<p>Open Chat and say what should run on its own:</p>\n<ul>\n<li>\"When a new lead signs up, enrich it with company data and post it to #sales.\"</li>\n<li>\"Every Monday, summarize last week's Zendesk tickets by theme in #support.\"</li>\n<li>\"When a deal closes in Salesforce, create its onboarding project in Linear.\"</li>\n</ul>\n<p>Sim builds each one as a workflow that you can change in the visual builder or in code.</p>",
     "truncated": false,
-    "chars": 470
+    "chars": 869
    },
    "usage": null,
-   "features": {
-    "title": "Capabilities",
-    "html": "<ul>\n<li>Connect 280+ integrations (5,800+ actions, 530+ triggers) and every major LLM</li>\n<li>Add Slack, Notion, HubSpot, Salesforce, databases, and more</li>\n<li>Build agents visually, conversationally, or with code</li>\n<li>Ingest files, knowledge bases, and structured table data</li>\n<li>Monitor runs, logs, schedules, and workflow activity</li>\n</ul>",
-    "truncated": false,
-    "chars": 315
-   }
+   "features": null
   },
-  "headings": 12,
+  "headings": 17,
   "processor": 4,
-  "fetched_at": "2026-12-14T22:39:26.390Z",
-  "checked_at": "2026-12-15T16:55:37.960Z"
+  "fetched_at": "2026-12-16T08:10:44.739Z",
+  "checked_at": "2026-12-16T08:10:44.739Z"
  },
  "contributors": {
   "count": 67,
@@ -95,5 +90,5 @@
   "anon": true,
   "fetched_at": "2026-12-15T16:55:49.712Z"
  },
- "details_checked_at": "2026-12-15T16:55:37.960Z"
+ "details_checked_at": "2026-12-16T08:10:44.739Z"
 }
