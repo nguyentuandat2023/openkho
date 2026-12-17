@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-17T14:31:30.263Z",
+ "fetched_at": "2026-12-17T23:41:55.924Z",
  "meta": {
   "name": "Figma-Context-MCP",
   "owner": "GLips",
@@ -29,14 +29,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 16455,
-  "forks": 1313,
-  "watchers": 61,
-  "open_issues": 35,
+  "stars": 16458,
+  "forks": 1315,
+  "watchers": 60,
+  "open_issues": 2,
   "open_prs": null,
   "created_at": "2025-02-13T02:55:06Z",
-  "pushed_at": "2026-12-08T06:30:42Z",
-  "updated_at": "2026-12-17T08:54:55Z",
+  "pushed_at": "2026-12-17T20:58:48Z",
+  "updated_at": "2026-12-17T21:45:22Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -45,13 +45,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 5773,
+  "size_kb": 5779,
   "og_image": "https://opengraph.githubassets.com/1/GLips/Figma-Context-MCP",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 4182,
+  "length": 4358,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [
@@ -64,17 +64,17 @@
   "sections": {
    "install": {
     "title": "Getting Started",
-    "html": "<p>Many code editors and other AI clients use a configuration file to manage MCP servers.</p>\n<p>The <code>figma-developer-mcp</code> server can be configured by adding the following to your configuration file.</p>\n<blockquote>\n<p>NOTE: You will need to create a Figma access token to use this server. Instructions on how to create a Figma API access token can be found <a href=\"https://help.figma.com/hc/en-us/articles/8085703771159-Manage-personal-access-tokens\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">here</a>.</p>\n</blockquote>\n<h5>MacOS / Linux</h5>\n<pre><code class=\"language-json\">{\n  \"mcpServers\": {\n    \"Framelink MCP for Figma\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"figma-developer-mcp\", \"--figma-api-key=YOUR-KEY\", \"--stdio\"]\n    }\n  }\n}\n</code></pre>\n<h5>Windows</h5>\n<pre><code class=\"language-json\">{\n  \"mcpServers\": {\n    \"Framelink MCP for Figma\": {\n      \"command\": \"cmd\",\n      \"args\": [\"/c\", \"npx\", \"-y\", \"figma-developer-mcp\", \"--figma-api-key=YOUR-KEY\", \"--stdio\"]\n    }\n  }\n}\n</code></pre>\n<p>Or you can set <code>FIGMA_API_KEY</code> and <code>PORT</code> in the <code>env</code> field.</p>\n<p>If you need more information on how to configure the Framelink MCP for Figma, see the <a href=\"https://www.framelink.ai/docs/quickstart?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Framelink docs</a>.</p>",
+    "html": "<p>Many code editors and other AI clients use a configuration file to manage MCP servers.</p>\n<p>The <code>figma-developer-mcp</code> server can be configured by adding the following to your configuration file.</p>\n<blockquote>\n<p>NOTE: You will need to create a Figma access token to use this server. Instructions on how to create a Figma API access token can be found <a href=\"https://help.figma.com/hc/en-us/articles/8085703771159-Manage-personal-access-tokens\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">here</a>.</p>\n</blockquote>\n<h5>MacOS / Linux</h5>\n<pre><code class=\"language-json\">{\n  \"mcpServers\": {\n    \"Framelink MCP for Figma\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"figma-developer-mcp\", \"--stdio\"],\n      \"env\": {\n        \"FIGMA_API_KEY\": \"YOUR-KEY\"\n      }\n    }\n  }\n}\n</code></pre>\n<h5>Windows</h5>\n<pre><code class=\"language-json\">{\n  \"mcpServers\": {\n    \"Framelink MCP for Figma\": {\n      \"command\": \"cmd\",\n      \"args\": [\"/c\", \"npx\", \"-y\", \"figma-developer-mcp\", \"--stdio\"],\n      \"env\": {\n        \"FIGMA_API_KEY\": \"YOUR-KEY\"\n      }\n    }\n  }\n}\n</code></pre>\n<p>The token goes in <code>env</code> rather than <code>args</code> so it doesn't show up in process listings. The server also reads <code>--figma-api-key</code> if your client can't set environment variables.</p>\n<p>If you need more information on how to configure the Framelink MCP for Figma, see the <a href=\"https://www.framelink.ai/docs/quickstart?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=readme\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Framelink docs</a>.</p>",
     "truncated": false,
-    "chars": 1113
+    "chars": 1289
    },
    "usage": null,
    "features": null
   },
   "headings": 8,
   "processor": 4,
-  "fetched_at": "2026-11-17T11:56:27.489Z",
-  "checked_at": "2026-12-17T14:33:04.080Z"
+  "fetched_at": "2026-12-17T23:43:19.658Z",
+  "checked_at": "2026-12-17T23:43:19.658Z"
  },
  "contributors": {
   "count": 30,
@@ -82,5 +82,5 @@
   "anon": true,
   "fetched_at": "2026-12-16T19:04:15.074Z"
  },
- "details_checked_at": "2026-12-17T14:33:04.080Z"
+ "details_checked_at": "2026-12-17T23:43:19.658Z"
 }
