@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-18T11:25:04.631Z",
+ "fetched_at": "2026-12-18T17:46:16.990Z",
  "meta": {
   "name": "ultimatevocalremovergui",
   "owner": "Anjok07",
@@ -36,14 +36,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 28088,
-  "forks": 2169,
-  "watchers": 211,
+  "stars": 28101,
+  "forks": 2170,
+  "watchers": 213,
   "open_issues": 1628,
   "open_prs": null,
   "created_at": "2020-07-20T21:29:01Z",
-  "pushed_at": "2026-12-16T01:11:35Z",
-  "updated_at": "2026-12-18T11:24:17Z",
+  "pushed_at": "2026-12-18T11:47:18Z",
+  "updated_at": "2026-12-18T17:24:30Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -52,30 +52,30 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 568719,
+  "size_kb": 576138,
   "og_image": "https://opengraph.githubassets.com/1/Anjok07/ultimatevocalremovergui",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 11212,
+  "length": 15416,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
-    "title": "Download for Windows",
-    "html": "<p>UVR6 needs a 64-bit version of Windows 10 or Windows 11. All downloads are on the <a href=\"https://github.com/Anjok07/ultimatevocalremovergui/releases/latest\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">release page</a>. Pick the installer that matches your graphics card:</p>\n<table>\n<thead>\n<tr>\n<th>Installer</th>\n<th>Graphics Cards</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>UVR6</strong></td>\n<td>NVIDIA GeForce GTX 900 series up to RTX 40 series. Also the one to pick if your computer has no supported graphics card. UVR then runs on the processor.</td>\n</tr>\n<tr>\n<td><strong>UVR6 for RTX 50 Series</strong></td>\n<td>NVIDIA GeForce RTX 50 series</td>\n</tr>\n<tr>\n<td><strong>UVR6 for AMD Radeon</strong></td>\n<td>AMD Radeon RX 7000 and RX 9000 series</td>\n</tr>\n<tr>\n<td><strong>UVR6 DirectML</strong></td>\n<td>Older AMD Radeon cards (RX 400 up to RX 6000 series) and Intel Arc</td>\n</tr>\n</tbody></table>\n<p>Please Note:</p>\n<ul>\n<li>If you pick an installer that doesn't match your card, Setup tells you which one does before anything is installed.</li>\n<li>One model comes with every installer, so you can separate a song right away. You download the others you want from the Download Center inside UVR6, so plan for extra disk space.</li>\n<li>Please only download UVR from this page or from <a href=\"https://ultimatevocalremover.com\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ultimatevocalremover.com</a>. Those are the only official downloads.</li>\n</ul>\n<h5>Mac and Linux</h5>\n<ul>\n<li><strong>Windows:</strong> available now.</li>\n<li><strong>Mac:</strong> follows shortly after.</li>\n<li><strong>Linux:</strong> coming after the Mac version.</li>\n</ul>\n<h5>Looking for UVR5?</h5>\n<p>UVR v5.6 is still available for anyone who wants to keep using it. You can have UVR5 and UVR6 installed side by side. Installing UVR6 does not remove or change UVR5.</p>\n<ul>\n<li><a href=\"https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">UVR v5.6 downloads for Windows, Mac and Linux</a></li>\n<li><a href=\"https://github.com/Anjok07/ultimatevocalremovergui/tree/uvr5\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">UVR v5.6 source code</a></li>\n</ul>",
+    "title": "Download",
+    "html": "<p>All downloads are on the <a href=\"https://github.com/Anjok07/ultimatevocalremovergui/releases/latest\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">release page</a>.</p>\n<h5>Windows</h5>\n<p>UVR6 needs a 64-bit version of Windows 10 or Windows 11. Pick the installer that matches your graphics card:</p>\n<table>\n<thead>\n<tr>\n<th>Installer</th>\n<th>Graphics Cards</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>UVR6</strong></td>\n<td>NVIDIA GeForce GTX 900 series up to RTX 40 series. Also the one to pick if your computer has no supported graphics card. UVR then runs on the processor.</td>\n</tr>\n<tr>\n<td><strong>UVR6 for RTX 50 Series</strong></td>\n<td>NVIDIA GeForce RTX 50 series</td>\n</tr>\n<tr>\n<td><strong>UVR6 for AMD Radeon</strong></td>\n<td>AMD Radeon RX 7000 and RX 9000 series</td>\n</tr>\n<tr>\n<td><strong>UVR6 DirectML</strong></td>\n<td>Older AMD Radeon cards (RX 400 up to RX 6000 series) and Intel Arc, on Windows 10 version 2004 or newer</td>\n</tr>\n</tbody></table>\n<p>Please Note:</p>\n<ul>\n<li>If you pick an installer that doesn't match your card, Setup tells you which one does before anything is installed.</li>\n<li>One model comes with every installer, so you can separate a song right away. You download the others you want from the Download Center inside UVR6, so plan for extra disk space.</li>\n<li>Please only download UVR from this page or from one of our official websites: <a href=\"https://uvr6.ai\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">uvr6.ai</a>, <a href=\"https://ultimatevocalremover.com\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ultimatevocalremover.com</a> and <a href=\"https://ultimatevocalremover.ai\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ultimatevocalremover.ai</a>. Those are the only official downloads.</li>\n</ul>\n<h5>Mac</h5>\n<p>UVR6 for Mac comes as two apps. Pick the one that matches your Mac:</p>\n<table>\n<thead>\n<tr>\n<th>Download</th>\n<th>Macs</th>\n<th>macOS</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>UVR6 for Apple Silicon</strong> (the arm64 file)</td>\n<td>Macs with an M1 chip or newer</td>\n<td>Ventura 13.4 or newer</td>\n</tr>\n<tr>\n<td><strong>UVR6 for Intel</strong> (the x86_64 file)</td>\n<td>Macs with an Intel processor</td>\n<td>Monterey 12 or newer</td>\n</tr>\n</tbody></table>\n<p>macOS stops UVR6 the first time you open it, because it isn't signed with Apple yet. <a href=\"https://github.com/Anjok07/ultimatevocalremovergui/blob/master/docs/INSTALLATION.md#mac\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">How to open it</a>.</p>\n<h5>Linux</h5>\n<p>Coming after the Mac version.</p>\n<h5>Looking for UVR5?</h5>\n<p>UVR v5.6 is still available for anyone who wants to keep using it. You can have UVR5 and UVR6 installed side by side. Installing UVR6 does not remove or change UVR5.</p>\n<ul>\n<li><a href=\"https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">UVR v5.6 downloads for Windows, Mac and Linux</a></li>\n<li><a href=\"https://github.com/Anjok07/ultimatevocalremovergui/tree/uvr5\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">UVR v5.6 source code</a></li>\n</ul>",
     "truncated": false,
-    "chars": 1640
+    "chars": 2177
    },
    "usage": null,
    "features": null
   },
-  "headings": 12,
+  "headings": 16,
   "processor": 4,
-  "fetched_at": "2026-12-11T15:07:36.156Z",
-  "checked_at": "2026-12-18T11:29:20.960Z"
+  "fetched_at": "2026-12-18T17:50:58.400Z",
+  "checked_at": "2026-12-18T17:50:58.400Z"
  },
  "contributors": {
   "count": 8,
@@ -83,5 +83,5 @@
   "anon": true,
   "fetched_at": "2026-12-15T16:55:49.138Z"
  },
- "details_checked_at": "2026-12-18T11:29:20.960Z"
+ "details_checked_at": "2026-12-18T17:50:58.400Z"
 }
