@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-21T05:37:56.508Z",
+ "fetched_at": "2026-12-21T15:13:47.125Z",
  "meta": {
   "name": "meilisearch",
   "owner": "meilisearch",
@@ -44,14 +44,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 60272,
-  "forks": 2826,
+  "stars": 60277,
+  "forks": 2829,
   "watchers": 291,
   "open_issues": 322,
   "open_prs": null,
   "created_at": "2018-04-23T11:45:28Z",
-  "pushed_at": "2026-12-20T19:11:14Z",
-  "updated_at": "2026-12-21T03:55:13Z",
+  "pushed_at": "2026-12-21T13:32:48Z",
+  "updated_at": "2026-12-21T14:17:47Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,22 +60,22 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 93365,
+  "size_kb": 93367,
   "og_image": "https://opengraph.githubassets.com/1/meilisearch/meilisearch",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 26972,
+  "length": 27395,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
   "sections": {
    "install": {
     "title": "Quick start",
-    "html": "<h5>1. Get a Meilisearch instance</h5>\n<p><strong>Option A: Meilisearch Cloud (recommended).</strong> No install. <a href=\"https://cloud.meilisearch.com/register?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Start a 14-day trial</a>, then create a project and pick a region. Your project URL and API keys are on the project settings page.</p>\n<p><strong>Option B: Self-host.</strong> Run the open-source engine locally with Docker:</p>\n<pre><code class=\"language-sh\">docker run -it --rm \\\n  -p 7700:7700 \\\n  -v $(pwd)/meili_data:/meili_data \\\n  getmeili/meilisearch:latest\n</code></pre>\n<p>Prefer a binary? Run:</p>\n<pre><code class=\"language-sh\">curl -L https://install.meilisearch.com | sh\n./meilisearch\n</code></pre>\n<p>More options: <a href=\"https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">install Meilisearch locally</a>.</p>\n<h5>2. Add documents</h5>\n<pre><code class=\"language-sh\">curl -X POST \"https://ms-url-example.meilisearch.io/indexes/movies/documents\" \\\n  -H 'Content-Type: application/json' \\\n  -H \"Authorization: Bearer apiKey\" \\\n  --data-binary '[\n    { \"id\": 1, \"title\": \"Carol\", \"genres\": [\"Romance\", \"Drama\"] },\n    { \"id\": 2, \"title\": \"Wonder Woman\", \"genres\": [\"Action\", \"Adventure\"] },\n    { \"id\": 3, \"title\": \"Life of Pi\", \"genres\": [\"Adventure\", \"Drama\"] }\n  ]'\n</code></pre>\n<h5>3. Search, typo included</h5>\n<pre><code class=\"language-sh\">curl -X POST \"https://ms-url-example.meilisearch.io/indexes/movies/search\" \\\n  -H 'Content-Type: application/json' \\\n  -H \"Authorization: Bearer apiKey\" \\\n  --data-binary '{ \"q\": \"wondre woman\" }'\n</code></pre>\n<p>Meilisearch returns <em>Wonder Woman</em> despite the typo. Indexing is asynchronous, so if the search comes back empty, wait a moment and retry.</p>\n<p>Next steps: follow a 5-minute quick start for <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/javascript?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">JavaScript</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/python?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Python</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/php?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PHP</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/ruby?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Ruby</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/go?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Go</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/rust?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Rust</a>, or <a href=\"https://www.meilisearch.com/docs/getting_started/instant_meilisearch/react?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">React</a>, or follow the <a href=\"https://www.meilisearch.com/docs/getting_started/first_project?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Cloud getting started guide</a>.</p>",
+    "html": "<h5>1. Get a Meilisearch instance</h5>\n<p><strong>Option A: Meilisearch Cloud (recommended).</strong> No install. <a href=\"https://cloud.meilisearch.com/register?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Start a 14-day trial</a>, then create a project and pick a region. Your project URL and API keys are on the project settings page. From the terminal, <code>meili trial start</code> creates your account and a trial project in one command: see the <a href=\"https://www.meilisearch.com/docs/getting_started/cli?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">CLI quick start</a>.</p>\n<p><strong>Option B: Self-host.</strong> Run the open-source engine locally with Docker:</p>\n<pre><code class=\"language-sh\">docker run -it --rm \\\n  -p 7700:7700 \\\n  -v $(pwd)/meili_data:/meili_data \\\n  getmeili/meilisearch:latest\n</code></pre>\n<p>Prefer a binary? Run:</p>\n<pre><code class=\"language-sh\">curl -L https://install.meilisearch.com | sh\n./meilisearch\n</code></pre>\n<p>More options: <a href=\"https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">install Meilisearch locally</a>.</p>\n<h5>2. Add documents</h5>\n<pre><code class=\"language-sh\">curl -X POST \"https://ms-url-example.meilisearch.io/indexes/movies/documents\" \\\n  -H 'Content-Type: application/json' \\\n  -H \"Authorization: Bearer apiKey\" \\\n  --data-binary '[\n    { \"id\": 1, \"title\": \"Carol\", \"genres\": [\"Romance\", \"Drama\"] },\n    { \"id\": 2, \"title\": \"Wonder Woman\", \"genres\": [\"Action\", \"Adventure\"] },\n    { \"id\": 3, \"title\": \"Life of Pi\", \"genres\": [\"Adventure\", \"Drama\"] }\n  ]'\n</code></pre>\n<h5>3. Search, typo included</h5>\n<pre><code class=\"language-sh\">curl -X POST \"https://ms-url-example.meilisearch.io/indexes/movies/search\" \\\n  -H 'Content-Type: application/json' \\\n  -H \"Authorization: Bearer apiKey\" \\\n  --data-binary '{ \"q\": \"wondre woman\" }'\n</code></pre>\n<p>Meilisearch returns <em>Wonder Woman</em> despite the typo. Indexing is asynchronous, so if the search comes back empty, wait a moment and retry.</p>\n<p>Next steps: follow a 5-minute quick start for <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/javascript?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">JavaScript</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/python?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Python</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/php?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PHP</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/ruby?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Ruby</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/go?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Go</a>, <a href=\"https://www.meilisearch.com/docs/getting_started/sdks/rust?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Rust</a>, or <a href=\"https://www.meilisearch.com/docs/getting_started/instant_meilisearch/react?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">React</a>, or follow the <a href=\"https://www.meilisearch.com/docs/getting_started/first_project?utm_campaign=oss&amp;utm_source=github&amp;utm_medium=meilisearch&amp;utm_content=quick-start\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Cloud getting started guide</a>.</p>",
     "truncated": false,
-    "chars": 2976
+    "chars": 3235
    },
    "usage": {
     "title": "Examples",
@@ -92,8 +92,8 @@
   },
   "headings": 21,
   "processor": 4,
-  "fetched_at": "2026-11-18T11:46:11.093Z",
-  "checked_at": "2026-12-21T05:40:38.902Z"
+  "fetched_at": "2026-12-21T15:16:31.446Z",
+  "checked_at": "2026-12-21T15:16:31.446Z"
  },
  "contributors": {
   "count": 262,
@@ -101,5 +101,5 @@
   "anon": true,
   "fetched_at": "2026-12-16T19:04:10.096Z"
  },
- "details_checked_at": "2026-12-21T05:40:38.902Z"
+ "details_checked_at": "2026-12-21T15:16:31.446Z"
 }
