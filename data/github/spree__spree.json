@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-21T15:14:26.517Z",
+ "fetched_at": "2026-12-21T22:43:12.081Z",
  "meta": {
   "name": "spree",
   "owner": "spree",
@@ -45,12 +45,12 @@
    "name": "BSD 3-Clause \"New\" or \"Revised\" License"
   },
   "stars": 15900,
-  "forks": 5331,
+  "forks": 5332,
   "watchers": 78,
-  "open_issues": 236,
+  "open_issues": 234,
   "open_prs": null,
   "created_at": "2008-03-10T14:45:35Z",
-  "pushed_at": "2026-12-21T15:08:15Z",
+  "pushed_at": "2026-12-21T20:20:24Z",
   "updated_at": "2026-12-21T10:54:37Z",
   "archived": false,
   "disabled": false,
@@ -60,22 +60,22 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 403036,
+  "size_kb": 399713,
   "og_image": "https://opengraph.githubassets.com/1/spree/spree",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 16994,
+  "length": 17736,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Getting Started",
-    "html": "<h5>Try it in a sandbox</h5>\n<p>The fastest way to see Spree is a <a href=\"https://console.spree.sh\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">free sandbox</a>: a hosted store with the admin dashboard and APIs, ready in your browser. Nothing to install — sign in, click <strong>Create store</strong>, and explore.</p>\n<h5>Install locally</h5>\n<p>Copy and paste the following command to your terminal to set up Spree locally in 5 minutes:</p>\n<pre><code class=\"language-bash\">npx create-spree-app@latest my-store\n</code></pre>\n<p>This sets up the Spree backend, the React Admin Dashboard, and optionally the <a href=\"https://github.com/spree/storefront\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Next.js storefront</a> in a monorepo. The storefront is built with Next.js 16, React 19, Tailwind CSS 4, and TypeScript. Admin dashboard uses Vite and TanStack.</p>\n<p>You need Node.js 24+, Git and Docker running. The backend runs as a Docker image, and you can configure it entirely with <a href=\"https://spreecommerce.org/docs/developer/deployment/environment_variables\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">environment variables</a>. Learn more in the <a href=\"https://spreecommerce.org/docs/developer/getting-started/quickstart\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">installation docs</a>.</p>\n<h5>Agentic Development</h5>\n<p>Spree comes with <a href=\"https://github.com/spree/agent-skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">agent skills</a>, which teach Claude Code, Codex, Cursor, Copilot and 60+ other tools Spree's conventions, customization patterns and upgrade flows. It also connects Claude Code, Cursor and VS Code to the <a href=\"https://spreecommerce.org/docs/developer/agentic/mcp\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">documentation MCP server</a>, so your agent can search the latest docs. This is automatically set up for you when you run <code>npx create-spree-app</code> and can be added to existing projects with <code>spree add ai</code>. See the <a href=\"https://spreecommerce.org/docs/developer/agentic/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Agentic Development docs</a> for more details.</p>",
+    "html": "<h5>Try it in a sandbox</h5>\n<p>The fastest way to see Spree is a <a href=\"https://console.spree.sh\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">free sandbox</a>: a hosted store with the admin dashboard and APIs, ready in your browser. Nothing to install — sign in, click <strong>Create store</strong>, and explore.</p>\n<h5>Install locally</h5>\n<p>Copy and paste the following command to your terminal to set up Spree locally in 5 minutes:</p>\n<pre><code class=\"language-bash\">npx create-spree-app@latest my-store\n</code></pre>\n<p>This sets up the Spree backend, the React Admin Dashboard, and optionally the <a href=\"https://github.com/spree/storefront\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Next.js storefront</a> in a monorepo. The storefront is built with Next.js 16, React 19, Tailwind CSS 4, and TypeScript. Admin dashboard uses Vite and TanStack.</p>\n<p>You need Node.js 24+, Git and Docker running. The backend runs as a Docker image, and you can configure it entirely with <a href=\"https://spreecommerce.org/docs/developer/deployment/environment_variables\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">environment variables</a>. Learn more in the <a href=\"https://spreecommerce.org/docs/developer/getting-started/quickstart\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">installation docs</a>.</p>\n<h5>Headless and language-agnostic</h5>\n<p>Spree runs as one Docker container: the REST APIs, the admin dashboard, the seller panel and background jobs. It needs only a database, with PostgreSQL recommended. You configure it with environment variables, migrations run on startup, and you upgrade by pulling a new image.</p>\n<p>Everything else talks to Spree over its APIs, so you build in the language you already use. Use the TypeScript SDKs, call the REST APIs from any stack, extend the admin dashboard with React, and pick any frontend, or none. See <a href=\"https://spreecommerce.org/docs/developer/deployment/quickstart#what-skills-you-need\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">what skills you need</a>.</p>\n<h5>Agentic Development</h5>\n<p>Spree comes with <a href=\"https://github.com/spree/agent-skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">agent skills</a>, which teach Claude Code, Codex, Cursor, Copilot and 60+ other tools Spree's conventions, customization patterns and upgrade flows. It also connects Claude Code, Cursor and VS Code to the <a href=\"https://spreecommerce.org/docs/developer/agentic/mcp\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">documentation MCP server</a>, so your agent can search the latest docs. This is automatically set up for you when you run <code>npx create-spree-app</code> and can be added to existing projects with <code>spree add ai</code>. See the <a href=\"https://spreecommerce.org/docs/developer/agentic/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Agentic Development docs</a> for more details.</p>",
     "truncated": false,
-    "chars": 1666
+    "chars": 2317
    },
    "usage": null,
    "features": {
@@ -85,10 +85,10 @@
     "chars": 7339
    }
   },
-  "headings": 15,
+  "headings": 16,
   "processor": 4,
-  "fetched_at": "2026-12-14T22:39:31.069Z",
-  "checked_at": "2026-12-21T15:16:33.113Z"
+  "fetched_at": "2026-12-21T22:45:26.727Z",
+  "checked_at": "2026-12-21T22:45:26.727Z"
  },
  "contributors": {
   "count": 1255,
@@ -96,5 +96,5 @@
   "anon": true,
   "fetched_at": "2026-12-16T19:04:13.483Z"
  },
- "details_checked_at": "2026-12-21T15:16:33.113Z"
+ "details_checked_at": "2026-12-21T22:45:26.727Z"
 }
