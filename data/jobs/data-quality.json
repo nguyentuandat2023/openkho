@@ -1,18 +1,16 @@
 {
- "computed_at": "2026-12-22T19:31:16.513Z",
+ "computed_at": "2026-12-22T23:53:20.614Z",
  "curated_missing_github_id": [],
- "missing_contributors": 2385,
+ "missing_contributors": 2387,
  "stale_over_48h": [
   "arpanjot-coding/Datly",
   "arpanjot-coding/AVault",
-  "linknimiball1974/ai-texture-forge",
   "tyr0nsur/Darner",
   "ReTerryDavis/ReVIctory",
   "lobomfz/VIctory-xmem",
   "paipiange/uncensored-nsfw-ai-zh",
   "VGLALALA/ReVictory-RDNA",
   "Oiltheexemplify/ai-crypto-signals",
-  "larpcity/larp",
   "DelusionalWizard/Delusion",
   "liebridunin1973/meshmuse",
   "larpcity/larpcity-neo",
@@ -20,13 +18,13 @@
   "MeshInfiltratorGuide/Lossless-Scaling-2026",
   "GTA-6-PC-Version-Port/.github",
   "sahenjp/RustXNG",
-  "MemoryRookTunnel/Lossless-Scaling-Desktop",
   "philschmidd/veyra-wallet",
   "anissasandi17/NSFW-AI-Image-Generator",
   "kellypramod08/streamelements-ultra",
   "pridesupplieradjust/Lossless-Scaling-2026",
   "heartchameleonneedle/Lossless-Scaling-2026",
-  "Dreamulworship/Lossless-Scaling-2026"
+  "Dreamulworship/Lossless-Scaling-2026",
+  "UrbanChameleon/Lossless-Scaling-2026"
  ],
  "low_quality_coverage": 0,
  "insufficient_trending": 0,
@@ -38,16 +36,6 @@
   },
   {
    "id": "arpanjot-coding/AVault",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "linknimiball1974/ai-texture-forge",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "DarenHsin308365/virtual-card-usdt-claude-code-autonomous-agents-vcc",
    "origin": "radar",
    "status": "not_found"
   },
@@ -78,11 +66,6 @@
   },
   {
    "id": "Oiltheexemplify/ai-crypto-signals",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "larpcity/larp",
    "origin": "radar",
    "status": "not_found"
   },
@@ -148,11 +131,6 @@
   },
   {
    "id": "sahenjp/RustXNG",
-   "origin": "radar",
-   "status": "not_found"
-  },
-  {
-   "id": "MemoryRookTunnel/Lossless-Scaling-Desktop",
    "origin": "radar",
    "status": "not_found"
   },
@@ -462,10 +440,6 @@
    "to": "BioVista-ai/free-face-recognition"
   },
   {
-   "from": "gamingwithhomie/larp",
-   "to": "larpcity/larp"
-  },
-  {
    "from": "DelusionalWizard/DelusionFix",
    "to": "DelusionalWizard/Delusion"
   },
@@ -486,43 +460,43 @@
   {
    "id": "Significant-Gravitas/AutoGPT",
    "reasons": [
-    "+541 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+546 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "firecrawl/firecrawl",
    "reasons": [
-    "+2.348 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+2.368 sao nhưng chỉ +5 fork trong cùng kỳ"
    ]
   },
   {
    "id": "pytorch/pytorch",
    "reasons": [
-    "+434 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+438 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "supabase/supabase",
    "reasons": [
-    "+316 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+318 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "fastapi/fastapi",
    "reasons": [
-    "+607 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+606 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "astral-sh/uv",
    "reasons": [
-    "+382 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+375 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "flutter/flutter",
    "reasons": [
-    "+321 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+323 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -540,13 +514,13 @@
   {
    "id": "Stirling-Tools/Stirling-PDF",
    "reasons": [
-    "+570 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+565 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "vercel/next.js",
    "reasons": [
-    "+527 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+532 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -558,7 +532,7 @@
   {
    "id": "shadcn-ui/ui",
    "reasons": [
-    "+644 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+639 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -570,19 +544,25 @@
   {
    "id": "rust-lang/rust",
    "reasons": [
-    "+501 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+494 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "torvalds/linux",
    "reasons": [
-    "+785 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+804 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "junegunn/fzf",
    "reasons": [
     "+707 sao nhưng chỉ +0 fork trong cùng kỳ"
+   ]
+  },
+  {
+   "id": "microsoft/TypeScript",
+   "reasons": [
+    "+300 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -594,13 +574,13 @@
   {
    "id": "freeCodeCamp/freeCodeCamp",
    "reasons": [
-    "+1.012 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.009 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "ant-design/ant-design",
    "reasons": [
-    "+376 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+377 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -612,19 +592,19 @@
   {
    "id": "storybookjs/storybook",
    "reasons": [
-    "+384 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+385 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "sveltejs/svelte",
    "reasons": [
-    "+422 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+423 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Genymobile/scrcpy",
    "reasons": [
-    "+687 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+683 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -634,15 +614,9 @@
    ]
   },
   {
-   "id": "Snailclimb/JavaGuide",
-   "reasons": [
-    "+300 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "florinpop17/app-ideas",
    "reasons": [
-    "+336 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+334 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -670,12 +644,6 @@
    ]
   },
   {
-   "id": "harvard-edge/cs249r_book",
-   "reasons": [
-    "+300 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
    "id": "DigitalPlatDev/FreeDomain",
    "reasons": [
     "rất ít người đóng góp (2) so với tốc độ tăng sao"
@@ -684,25 +652,19 @@
   {
    "id": "anthropics/claude-code",
    "reasons": [
-    "+762 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+758 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "x1xhlol/system-prompts-and-models-of-ai-tools",
    "reasons": [
-    "+450 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+447 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "DayuanJiang/next-ai-draw-io",
    "reasons": [
     "+544 sao nhưng chỉ +0 fork trong cùng kỳ"
-   ]
-  },
-  {
-   "id": "asgeirtj/system_prompts_leaks",
-   "reasons": [
-    "+335 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -714,13 +676,13 @@
   {
    "id": "koala73/worldmonitor",
    "reasons": [
-    "+1.070 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.055 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "vercel-labs/agent-browser",
    "reasons": [
-    "+361 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+357 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -738,31 +700,31 @@
   {
    "id": "AlexsJones/llmfit",
    "reasons": [
-    "+730 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+716 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "cathrynlavery/diagram-design",
    "reasons": [
-    "+1.290 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+1.280 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "alibaba/open-code-review",
    "reasons": [
-    "+460 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+501 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "aakarim/OpenLore",
    "reasons": [
-    "+314 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+309 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "skyelan1999/aide",
    "reasons": [
-    "+381 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+374 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -882,19 +844,13 @@
   {
    "id": "XinaTian/MROffice",
    "reasons": [
-    "+2.811 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+470 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
    "id": "Eynnzerr/TelemetryCleaner",
    "reasons": [
     "rất ít người đóng góp (4) so với tốc độ tăng sao"
-   ]
-  },
-  {
-   "id": "ZiChuanLan/freebie-radar",
-   "reasons": [
-    "rất ít người đóng góp (9) so với tốc độ tăng sao"
    ]
   },
   {
@@ -942,7 +898,7 @@
   {
    "id": "IA-pour-adultes/ai-best-video-tool",
    "reasons": [
-    "+683 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "+665 sao nhưng chỉ +0 fork trong cùng kỳ"
    ]
   },
   {
@@ -978,7 +934,7 @@
   {
    "id": "loperdev/wingsuit",
    "reasons": [
-    "repo mới với 563 sao nhưng gần như không có fork (2) và chưa có issue nào"
+    "repo mới với 564 sao nhưng gần như không có fork (2) và chưa có issue nào"
    ]
   },
   {
@@ -1194,7 +1150,7 @@
   {
    "id": "hightech04/toon-boom-harmony-24-essentials",
    "reasons": [
-    "+395 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 395 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1296,7 +1252,7 @@
   {
    "id": "HungEvans90/toon-boom-harmony-24-premium",
    "reasons": [
-    "+391 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 391 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1494,7 +1450,7 @@
   {
    "id": "zhi-studio/toon-boom-storyboard-pro-24",
    "reasons": [
-    "+396 sao nhưng chỉ +0 fork trong cùng kỳ"
+    "repo mới với 396 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
@@ -1518,7 +1474,7 @@
   {
    "id": "arkanapatrick/AI-Waifu-Generator",
    "reasons": [
-    "repo mới với 1.294 sao nhưng gần như không có fork (1) và chưa có issue nào"
+    "repo mới với 1.295 sao nhưng gần như không có fork (1) và chưa có issue nào"
    ]
   },
   {
@@ -1530,31 +1486,31 @@
   {
    "id": "julianpatrick73/Anime-AI-Image-Video-Generator",
    "reasons": [
-    "repo mới với 2.232 sao nhưng gần như không có fork (5) và chưa có issue nào"
+    "repo mới với 2.234 sao nhưng gần như không có fork (5) và chưa có issue nào"
    ]
   },
   {
    "id": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
    "reasons": [
-    "repo mới với 573 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 581 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   },
   {
    "id": "Taichu-AI/ZDTaichu5.1-4B",
    "reasons": [
-    "+451 sao nhưng chỉ +1 fork trong cùng kỳ"
+    "+452 sao nhưng chỉ +1 fork trong cùng kỳ"
    ]
   },
   {
    "id": "stefaniaeth2/uncensored-ai-photo-video-generator",
    "reasons": [
-    "repo mới với 1.446 sao nhưng gần như không có fork (2) và chưa có issue nào"
+    "repo mới với 1.447 sao nhưng gần như không có fork (2) và chưa có issue nào"
    ]
   },
   {
    "id": "cicinauramaya/NemesIIS-Mitigation",
    "reasons": [
-    "repo mới với 483 sao nhưng gần như không có fork (0) và chưa có issue nào"
+    "repo mới với 489 sao nhưng gần như không có fork (0) và chưa có issue nào"
    ]
   }
  ],
