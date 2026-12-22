@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-21T22:40:48.353Z",
+ "fetched_at": "2026-12-22T11:33:22.314Z",
  "meta": {
   "name": "VoiceStudio",
   "owner": "debpalash",
@@ -43,14 +43,14 @@
    "spdx": "AGPL-3.0",
    "name": "GNU Affero General Public License v3.0"
   },
-  "stars": 133055,
-  "forks": 14957,
+  "stars": 133855,
+  "forks": 15023,
   "watchers": 442,
-  "open_issues": 81,
+  "open_issues": 19,
   "open_prs": null,
   "created_at": "2026-04-09T21:40:26Z",
-  "pushed_at": "2026-12-21T22:07:41Z",
-  "updated_at": "2026-12-21T22:39:36Z",
+  "pushed_at": "2026-12-22T10:00:18Z",
+  "updated_at": "2026-12-22T11:30:53Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -59,13 +59,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 240622,
+  "size_kb": 255971,
   "og_image": "https://opengraph.githubassets.com/1/debpalash/VoiceStudio",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 32010,
+  "length": 32623,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [
@@ -88,9 +88,9 @@
   "sections": {
    "install": {
     "title": "Get started",
-    "html": "<p>Install using the options above. Then open <strong>Voice cloning</strong>, pick a voice or add a clean reference recording, type your text and generate. The app asks before it downloads any model.</p>\n<details>\n<summary><strong>More install options</strong>: a specific version, current main, uninstall, from source, with a coding agent</summary><pre><code class=\"language-sh\">curl -fsSL https://voicestudio.sh/install | sh -s -- --version X.Y.Z   # a specific release\ncurl -fsSL https://voicestudio.sh/install | sh -s -- --main            # build current main\ncurl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall       # remove the app, keep your data\n</code></pre>\n<p>If <code>voicestudio.sh</code> is unreachable, run the script straight from the repository:\n<code>curl -fsSL https://raw.githubusercontent.com/debpalash/VoiceStudio/main/scripts/install.sh | sh</code>.\nPrerequisites and behavior: <a href=\"https://github.com/debpalash/VoiceStudio/blob/main/docs/install/script.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">installer guide</a>.</p>\n<p><strong>From source</strong></p>\n<pre><code class=\"language-bash\">git clone https://github.com/debpalash/VoiceStudio.git\ncd VoiceStudio\nbun run dev\n</code></pre>\n<p><code>bun run dev</code> installs the JavaScript dependencies and, when using a supported\nlocal backend, the Python dependencies before launching Electron. Run\n<code>bun run setup:api</code> directly when you only need to rebuild the Python environment.</p>\n<p>See <a href=\"https://github.com/debpalash/VoiceStudio/blob/main/electron/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Electron setup</a>.</p>\n<p><strong>With a coding agent</strong> (Claude Code, Codex, Cursor, …), paste:</p>\n<pre><code class=\"language-text\">Install the VoiceStudio app on this device and verify it works, following\nhttps://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md\n</code></pre>\n<p>Upgrading from 0.5.3 or older (the Tauri app)? <a href=\"https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-migration.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Install the new app separately</a>.</p>\n</details>",
+    "html": "<p>Install using the options above. Then open <strong>Voice cloning</strong>, pick a voice or add a clean reference recording, type your text and generate. The app asks before it downloads any model.</p>\n<p>For inline reactions such as laughter and whispers, choose Fish Audio Drama 3. VoiceStudio suggests one model file based on dedicated GPU memory and can run on CPU with smaller GPUs. Review the Fish Audio Community License before use.</p>\n<details>\n<summary><strong>More install options</strong>: a specific version, current main, uninstall, from source, with a coding agent</summary><pre><code class=\"language-sh\">curl -fsSL https://voicestudio.sh/install | sh -s -- --version X.Y.Z   # a specific release\ncurl -fsSL https://voicestudio.sh/install | sh -s -- --main            # build current main\ncurl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall       # remove the app, keep your data\n</code></pre>\n<p>If <code>voicestudio.sh</code> is unreachable, run the script straight from the repository:\n<code>curl -fsSL https://raw.githubusercontent.com/debpalash/VoiceStudio/main/scripts/install.sh | sh</code>.\nPrerequisites and behavior: <a href=\"https://github.com/debpalash/VoiceStudio/blob/main/docs/install/script.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">installer guide</a>.</p>\n<p><strong>From source</strong></p>\n<pre><code class=\"language-bash\">git clone https://github.com/debpalash/VoiceStudio.git\ncd VoiceStudio\nbun run dev\n</code></pre>\n<p><code>bun run dev</code> installs the JavaScript dependencies and, when using a supported\nlocal backend, the Python dependencies before launching Electron. Run\n<code>bun run setup:api</code> directly when you only need to rebuild the Python environment.</p>\n<p>See <a href=\"https://github.com/debpalash/VoiceStudio/blob/main/electron/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Electron setup</a>.</p>\n<p><strong>With a coding agent</strong> (Claude Code, Codex, Cursor, …), paste:</p>\n<pre><code class=\"language-text\">Install the VoiceStudio app on this device and verify it works, following\nhttps://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md\n</code></pre>\n<p>Upgrading from 0.5.3 or older (the Tauri app)? <a href=\"https://github.com/debpalash/VoiceStudio/blob/main/docs/electron-migration.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Install the new app separately</a>.</p>\n</details>",
     "truncated": false,
-    "chars": 1620
+    "chars": 1856
    },
    "usage": {
     "title": "Community tutorials",
@@ -102,8 +102,8 @@
   },
   "headings": 12,
   "processor": 4,
-  "fetched_at": "2026-12-18T17:50:58.514Z",
-  "checked_at": "2026-12-21T22:45:21.609Z"
+  "fetched_at": "2026-12-22T11:37:28.722Z",
+  "checked_at": "2026-12-22T11:37:28.722Z"
  },
  "contributors": {
   "count": 182,
@@ -111,5 +111,5 @@
   "anon": true,
   "fetched_at": "2026-12-15T16:55:51.213Z"
  },
- "details_checked_at": "2026-12-21T22:45:21.609Z"
+ "details_checked_at": "2026-12-22T11:37:28.722Z"
 }
