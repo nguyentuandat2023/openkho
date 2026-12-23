@@ -1,6 +1,6 @@
 {
- "started_at": "2026-12-22T19:21:59.162Z",
- "finished_at": "2026-12-22T19:29:31.800Z",
+ "started_at": "2026-12-23T05:56:54.717Z",
+ "finished_at": "2026-12-23T06:03:34.528Z",
  "mode": "full",
  "token": true,
  "totals": {
@@ -20,82 +20,82 @@
  ],
  "unverified": [],
  "errors": [],
- "snapshots": 195,
+ "snapshots": 233,
  "rate_limit": {
+  "core": {
+   "limit": 5000,
+   "remaining": 4992,
+   "reset": 1798009403000
+  },
   "search": {
    "limit": 30,
    "remaining": 30,
-   "reset": 1797967831000
-  },
-  "core": {
-   "limit": 5000,
-   "remaining": 4315,
-   "reset": 1797970695000
+   "reset": 1798005874000
   },
   "graphql": {
    "limit": 5000,
-   "remaining": 4917,
-   "reset": 1797970975000
+   "remaining": 4896,
+   "reset": 1798009021000
   },
   "integration_manifest": {
    "limit": 5000,
    "remaining": 5000,
-   "reset": 1797971371000
+   "reset": 1798009414000
   },
   "source_import": {
    "limit": 100,
    "remaining": 100,
-   "reset": 1797967831000
+   "reset": 1798005874000
   },
   "code_scanning_autofix": {
    "limit": 10,
    "remaining": 10,
-   "reset": 1797967831000
+   "reset": 1798005874000
   },
   "actions_runner_registration": {
    "limit": 10000,
    "remaining": 10000,
-   "reset": 1797971371000
+   "reset": 1798009414000
   },
   "scim": {
    "limit": 15000,
    "remaining": 15000,
-   "reset": 1797971371000
+   "reset": 1798009414000
   },
   "dependency_snapshots": {
    "limit": 100,
    "remaining": 100,
-   "reset": 1797967831000
+   "reset": 1798005874000
   },
   "dependency_sbom": {
    "limit": 100,
    "remaining": 100,
-   "reset": 1797967831000
+   "reset": 1798005874000
   },
   "audit_log": {
    "limit": 1750,
    "remaining": 1750,
-   "reset": 1797971371000
+   "reset": 1798009414000
   },
   "audit_log_streaming": {
    "limit": 15,
    "remaining": 15,
-   "reset": 1797971371000
+   "reset": 1798009414000
   },
   "code_search": {
    "limit": 10,
    "remaining": 10,
-   "reset": 1797967831000
+   "reset": 1798005874000
   },
   "copilot_usage_records": {
    "limit": 1750,
    "remaining": 1750,
-   "reset": 1797971371000
+   "reset": 1798009414000
   },
   "enterprise_token_inventory": {
    "limit": 1750,
    "remaining": 1750,
-   "reset": 1797971371000
+   "reset": 1798009414000
   }
  }
 }
