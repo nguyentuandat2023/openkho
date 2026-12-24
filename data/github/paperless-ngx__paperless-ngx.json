@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-23T20:05:08.110Z",
+ "fetched_at": "2026-12-24T07:30:47.871Z",
  "meta": {
   "name": "paperless-ngx",
   "owner": "paperless-ngx",
@@ -30,20 +30,23 @@
    "machine-learning",
    "ocr",
    "optical-character-recognition",
+   "paperless",
+   "paperless-ai",
+   "paperless-ngx",
    "pdf"
   ],
   "license": {
    "spdx": "GPL-3.0",
    "name": "GNU General Public License v3.0"
   },
-  "stars": 49602,
-  "forks": 3576,
+  "stars": 49626,
+  "forks": 3580,
   "watchers": 163,
-  "open_issues": 5,
+  "open_issues": 8,
   "open_prs": null,
   "created_at": "2022-02-12T21:56:52Z",
-  "pushed_at": "2026-12-23T12:16:22Z",
-  "updated_at": "2026-12-23T19:58:56Z",
+  "pushed_at": "2026-12-24T07:20:47Z",
+  "updated_at": "2026-12-24T07:25:16Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -52,7 +55,7 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 245353,
+  "size_kb": 245657,
   "og_image": "https://opengraph.githubassets.com/1/paperless-ngx/paperless-ngx",
   "custom_og_image": false
  },
@@ -80,7 +83,7 @@
   "headings": 11,
   "processor": 4,
   "fetched_at": "2026-11-17T11:56:28.942Z",
-  "checked_at": "2026-12-23T20:06:12.061Z"
+  "checked_at": "2026-12-24T07:31:47.328Z"
  },
  "contributors": {
   "count": 467,
@@ -88,5 +91,5 @@
   "anon": true,
   "fetched_at": "2026-12-18T11:29:31.345Z"
  },
- "details_checked_at": "2026-12-23T20:06:12.061Z"
+ "details_checked_at": "2026-12-24T07:31:47.328Z"
 }
