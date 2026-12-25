@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-25T09:01:53.100Z",
+ "fetched_at": "2026-12-25T16:36:54.912Z",
  "meta": {
   "name": "MoneyPrinterV2",
   "owner": "FujiwaraChoki",
@@ -32,14 +32,14 @@
    "spdx": "AGPL-3.0",
    "name": "GNU Affero General Public License v3.0"
   },
-  "stars": 32777,
+  "stars": 32781,
   "forks": 3487,
   "watchers": 249,
-  "open_issues": 99,
+  "open_issues": 98,
   "open_prs": null,
   "created_at": "2024-02-12T11:20:42Z",
-  "pushed_at": "2026-12-25T00:07:27Z",
-  "updated_at": "2026-12-25T07:27:44Z",
+  "pushed_at": "2026-12-25T09:47:35Z",
+  "updated_at": "2026-12-25T15:36:14Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -48,22 +48,22 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": true,
-  "size_kb": 14204,
+  "size_kb": 18584,
   "og_image": "https://opengraph.githubassets.com/1/FujiwaraChoki/MoneyPrinterV2",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 7910,
+  "length": 9559,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
   "sections": {
    "install": {
-    "title": "Get started",
-    "html": "<p><strong>On your computer, for free.</strong> You need Python 3.12, a service for texts such as your ChatGPT plan, and one for pictures such as Pexels, which is free.</p>\n<pre><code class=\"language-bash\">git clone https://github.com/FujiwaraChoki/MoneyPrinterV2.git\ncd MoneyPrinterV2\nbash scripts/setup_local.sh\nsource venv/bin/activate\npython src/cli.py dashboard\n</code></pre>\n<p>This is for macOS and Linux. On Windows, follow <a href=\"https://github.com/FujiwaraChoki/MoneyPrinterV2#windows-or-by-hand\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">these steps</a>. There is also a <a href=\"https://github.com/FujiwaraChoki/MoneyPrinterV2/blob/main/docs/Docker.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Docker image</a>.</p>\n<p><strong>In your browser, without installing anything.</strong> <a href=\"https://mp.yves.computer\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">mp.yves.computer</a> is the hosted version, for $29 a month plus tax. Texts, photos and voices are included, you need no API keys. It makes Shorts for you to download, and does not upload them. You can also <a href=\"https://github.com/FujiwaraChoki/MoneyPrinterV2/blob/main/docs/Hosting.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">host it yourself</a>.</p>",
+    "title": "Installation",
+    "html": "<h5>Requirements</h5>\n<ul>\n<li><strong>Python 3.12.</strong> Python 3.13 and newer do not work, because KittenTTS depends on packages that cannot be installed there.</li>\n<li>One service for texts and one for pictures, see <a href=\"https://github.com/FujiwaraChoki/MoneyPrinterV2#choose-your-services\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">above</a>.</li>\n<li>To publish: <a href=\"https://www.mozilla.org/firefox/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Firefox</a> with a profile that is logged in to YouTube or X.</li>\n<li>For outreach only: <a href=\"https://go.dev/dl/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Go</a>.</li>\n</ul>\n<p>FFmpeg comes with the Python packages, and ImageMagick is not needed.</p>\n<h5>macOS and Linux</h5>\n<p><code>bash scripts/setup_local.sh</code> creates <code>venv/</code> and <code>config.json</code>, installs everything and checks your setup.</p>\n<h5>Windows, or by hand</h5>\n<pre><code class=\"language-powershell\"># Windows (PowerShell)\ngit clone https://github.com/FujiwaraChoki/MoneyPrinterV2.git\ncd MoneyPrinterV2\npy -3.12 -m venv venv\n.\\venv\\Scripts\\activate\ncopy config.example.json config.json\npython -m pip install -r requirements.txt\npython scripts/preflight_local.py\n</code></pre>\n<pre><code class=\"language-bash\"># macOS and Linux\npython3.12 -m venv venv\nsource venv/bin/activate\ncp config.example.json config.json\npython -m pip install -r requirements.txt\npython scripts/preflight_local.py\n</code></pre>\n<h5>Your first Short</h5>\n<ol>\n<li>Start the dashboard with <code>python src/cli.py dashboard</code>.</li>\n<li>Press <strong>Continue with ChatGPT</strong>, or choose another service for texts in <strong>Settings</strong>. Choose the one for pictures there too, then press <strong>Check setup</strong>.</li>\n<li>Add a YouTube account under <strong>Accounts</strong>. It only needs a Firefox profile to publish.</li>\n<li>Open <strong>New Short</strong> and enter a topic.</li>\n</ol>",
     "truncated": false,
-    "chars": 782
+    "chars": 1448
    },
    "usage": {
     "title": "Commands",
@@ -73,10 +73,10 @@
    },
    "features": null
   },
-  "headings": 14,
+  "headings": 16,
   "processor": 4,
-  "fetched_at": "2026-12-25T01:29:33.073Z",
-  "checked_at": "2026-12-25T09:05:35.159Z"
+  "fetched_at": "2026-12-25T16:40:55.089Z",
+  "checked_at": "2026-12-25T16:40:55.089Z"
  },
  "contributors": {
   "count": 12,
@@ -84,5 +84,5 @@
   "anon": true,
   "fetched_at": "2026-12-22T19:18:29.175Z"
  },
- "details_checked_at": "2026-12-25T09:05:35.159Z"
+ "details_checked_at": "2026-12-25T16:40:55.089Z"
 }

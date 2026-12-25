@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-25T09:03:20.671Z",
+ "fetched_at": "2026-12-25T16:38:27.953Z",
  "meta": {
   "name": "vtracer",
   "owner": "visioncortex",
@@ -28,14 +28,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 7861,
+  "stars": 7866,
   "forks": 544,
   "watchers": 68,
   "open_issues": 15,
   "open_prs": null,
   "created_at": "2020-10-23T03:58:35Z",
-  "pushed_at": "2026-12-23T12:21:36Z",
-  "updated_at": "2026-12-25T08:26:29Z",
+  "pushed_at": "2026-12-25T16:07:06Z",
+  "updated_at": "2026-12-25T14:38:33Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -44,13 +44,13 @@
   "has_issues": false,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 41529,
+  "size_kb": 41335,
   "og_image": "https://opengraph.githubassets.com/1/visioncortex/vtracer",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 11784,
+  "length": 11917,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
@@ -58,16 +58,16 @@
    "install": null,
    "usage": {
     "title": "Usage",
-    "html": "<pre><code class=\"language-sh\"># simplest form\n./vtracer input.jpg output.svg\n\n# black &amp; white line art\n./vtracer input.jpg output.svg --preset bw\n\n# scanned/photographed line art with uneven lighting\n./vtracer scan.jpg output.svg --clustering bw --adaptive\n\n# seam-free mosaic (gapless tessellation)\n./vtracer input.jpg output.svg --hierarchical cutout\n\n# watershed region forming, cut to taste\n./vtracer photo.jpg output.svg --clustering watershed --watershed-detail 192\n\n# constrain to a fixed palette\n./vtracer input.jpg output.svg --palette '#1b1b1b,#e0c088,#5a7d3c,#8fb0d0'\n</code></pre>\n<p>Full options:</p>\n<pre><code class=\"language-sh\">Usage: vtracer [OPTIONS] [INPUT] [OUTPUT]\n\nArguments:\n  [INPUT]   Input raster image (positional; or use --input)\n  [OUTPUT]  Output SVG (positional; or use --output)\n\nOptions:\n  -i, --input &lt;INPUT&gt;                        Path to the input raster image\n  -o, --output &lt;OUTPUT&gt;                      Path to the output SVG\n      --preset &lt;PRESET&gt;                      Start from a preset: bw, poster, photo\n      --clustering &lt;CLUSTERING&gt;              Region forming: `color-cluster` (default), `bw`, `watershed`\n      --hierarchical &lt;HIERARCHICAL&gt;          Clustering: `stacked` (default) or `cutout` (seam-free mosaic)\n  -m, --mode &lt;MODE&gt;                          Curve-fitting mode: `pixel`, `polygon`, `spline`\n  -f, --filter-speckle &lt;FILTER_SPECKLE&gt;      Discard patches smaller than X px in size (0..=128)\n  -p, --color-precision &lt;COLOR_PRECISION&gt;    Significant bits per RGB channel (1..=8)\n  -g, --gradient-step &lt;GRADIENT_STEP&gt;        Color difference between gradient layers (0..=255)\n      --simplify &lt;TOLERANCE&gt;                 Simplify curves: fewest cubics within this tolerance in px (try 1–2.5)\n      --path-precision &lt;PATH_PRECISION&gt;      Decimal places to use in path coordinates\n      --palette &lt;PALETTE&gt;                    Fixed palette: comma-separated hex colors, e.g. '#112233,#445566'\n      --palette-file &lt;PALETTE_FILE&gt;          Fixed palette from a file (hex colors, comma/newline separated)\n      --max-colors &lt;MAX_COLORS&gt;              Auto-quantize to at most N colors\n      --optimize &lt;OPTIMIZE&gt;                  Output optimization: 0 = off, 1 = quantize+cleanup, 2 = + shorthands\n      --threshold &lt;THRESHOLD&gt;                Binary mode: fixed threshold 0..=255 (foreground below it)\n      --adaptive                             Binary mode: Bradley–Roth adaptive threshold (uneven lighting)\n      --adaptive-window &lt;ADAPTIVE_WINDOW&gt;    Adaptive window size in px (0 = auto); implies --adaptive\n      --adaptive-t &lt;ADAPTIVE_T&gt;              Adaptive sensitivity: % below local mean (default 15)\n      --watershed-detail &lt;WATERSHED_DETAIL&gt;  Watershed: hierarchy cut level (default 128; higher = more regions, uncapped)\n  -h, --help                                 Print help\n  -V, --version                              Print version\n</code></pre>\n<p>The spline fine-tuning flags <code>--corner-threshold &lt;0..=180&gt;</code>,\n<code>--segment-length &lt;3.5..=10&gt;</code>, and <code>--splice-threshold &lt;0..=180&gt;</code> are still\naccepted but hidden from <code>--help</code>: their defaults (60 / 4 / 45) serve\nvirtually every conversion, and <code>--simplify</code> is the knob that actually moves\noutput size and smoothness.</p>",
+    "html": "<pre><code class=\"language-sh\"># simplest form\n./vtracer input.jpg output.svg\n\n# black &amp; white line art\n./vtracer input.jpg output.svg --preset bw\n\n# scanned/photographed line art with uneven lighting\n./vtracer scan.jpg output.svg --clustering bw --adaptive\n\n# line drawing to centreline strokes instead of outlines\n./vtracer drawing.jpg output.svg --clustering bw --mode lineart\n\n# seam-free mosaic (gapless tessellation)\n./vtracer input.jpg output.svg --hierarchical cutout\n\n# watershed region forming, cut to taste\n./vtracer photo.jpg output.svg --clustering watershed --watershed-detail 192\n\n# constrain to a fixed palette\n./vtracer input.jpg output.svg --palette '#1b1b1b,#e0c088,#5a7d3c,#8fb0d0'\n</code></pre>\n<p>Full options:</p>\n<pre><code class=\"language-sh\">Usage: vtracer [OPTIONS] [INPUT] [OUTPUT]\n\nArguments:\n  [INPUT]   Input raster image (positional; or use --input)\n  [OUTPUT]  Output SVG (positional; or use --output)\n\nOptions:\n  -i, --input &lt;INPUT&gt;                        Path to the input raster image\n  -o, --output &lt;OUTPUT&gt;                      Path to the output SVG\n      --preset &lt;PRESET&gt;                      Start from a preset: bw, poster, photo\n      --clustering &lt;CLUSTERING&gt;              Region forming: `color-cluster` (default), `bw`, `watershed`\n      --hierarchical &lt;HIERARCHICAL&gt;          Clustering: `stacked` (default) or `cutout` (seam-free mosaic)\n  -m, --mode &lt;MODE&gt;                          Curve-fitting mode: `pixel`, `polygon`, `spline`, `lineart`\n  -f, --filter-speckle &lt;FILTER_SPECKLE&gt;      Discard patches smaller than X px in size (0..=128)\n  -p, --color-precision &lt;COLOR_PRECISION&gt;    Significant bits per RGB channel (1..=8)\n  -g, --gradient-step &lt;GRADIENT_STEP&gt;        Color difference between gradient layers (0..=255)\n      --simplify &lt;TOLERANCE&gt;                 Simplify curves: fewest cubics within this tolerance in px (try 1–2.5)\n      --path-precision &lt;PATH_PRECISION&gt;      Decimal places to use in path coordinates\n      --palette &lt;PALETTE&gt;                    Fixed palette: comma-separated hex colors, e.g. '#112233,#445566'\n      --palette-file &lt;PALETTE_FILE&gt;          Fixed palette from a file (hex colors, comma/newline separated)\n      --max-colors &lt;MAX_COLORS&gt;              Auto-quantize to at most N colors\n      --optimize &lt;OPTIMIZE&gt;                  Output optimization: 0 = off, 1 = quantize+cleanup, 2 = + shorthands\n      --threshold &lt;THRESHOLD&gt;                Binary mode: fixed threshold 0..=255 (foreground below it)\n      --adaptive                             Binary mode: Bradley–Roth adaptive threshold (uneven lighting)\n      --adaptive-window &lt;ADAPTIVE_WINDOW&gt;    Adaptive window size in px (0 = auto); implies --adaptive\n      --adaptive-t &lt;ADAPTIVE_T&gt;              Adaptive sensitivity: % below local mean (default 15)\n      --watershed-detail &lt;WATERSHED_DETAIL&gt;  Watershed: hierarchy cut level (default 128; higher = more regions, uncapped)\n  -h, --help                                 Print help\n  -V, --version                              Print version\n</code></pre>\n<p>The spline fine-tuning flags <code>--corner-threshold &lt;0..=180&gt;</code>,\n<code>--segment-length &lt;3.5..=10&gt;</code>, and <code>--splice-threshold &lt;0..=180&gt;</code> are still\naccepted but hidden from <code>--help</code>: their defaults (60 / 4 / 45) serve\nvirtually every conversion, and <code>--simplify</code> is the knob that actually moves\noutput size and smoothness.</p>",
     "truncated": false,
-    "chars": 3161
+    "chars": 3294
    },
    "features": null
   },
   "headings": 11,
   "processor": 4,
-  "fetched_at": "2026-12-23T13:51:14.457Z",
-  "checked_at": "2026-12-25T09:05:38.437Z"
+  "fetched_at": "2026-12-25T16:40:58.968Z",
+  "checked_at": "2026-12-25T16:40:58.968Z"
  },
  "contributors": {
   "count": 10,
@@ -75,5 +75,5 @@
   "anon": true,
   "fetched_at": "2026-12-23T20:06:18.094Z"
  },
- "details_checked_at": "2026-12-25T09:05:38.437Z"
+ "details_checked_at": "2026-12-25T16:40:58.968Z"
 }
