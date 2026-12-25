@@ -2,133 +2,6 @@
  "version": 1,
  "runs": [
   {
-   "id": "2026-11-25T22-30-39-048Z_rank",
-   "job": "rank",
-   "trigger": "sau discover",
-   "status": "success",
-   "started_at": "2026-11-25T22:30:39.048Z",
-   "host": "runnervm0hi8g",
-   "pid": 2534,
-   "log_file": ".cache/jobs/logs/2026-11-25T22-30-39-048Z_rank.log",
-   "finished_at": "2026-11-25T22:30:42.667Z",
-   "duration_ms": 3619,
-   "attempts": 1,
-   "error": null,
-   "summary": "Trending 7 ngày: 2431 repo · 815 hidden gem · 600 trang radar",
-   "stats": {
-    "repos": 3340,
-    "curated": 340,
-    "radar": 3000,
-    "with_trending": {
-     "d1": 2289,
-     "d7": 2431,
-     "d30": 372
-    },
-    "growth_methods": {
-     "d1:snapshots": 2365,
-     "d7:snapshots": 2400,
-     "d30:none": 2625,
-     "d1:none": 970,
-     "d7:none": 644,
-     "d7:created_in_window": 296,
-     "d30:created_in_window": 715,
-     "d1:created_in_window": 5
-    },
-    "gems": 815,
-    "suppressed": 271,
-    "anomalies": 163,
-    "published_total": 600,
-    "published_added": 0,
-    "published_removed": 0,
-    "history_points": 3340
-   },
-   "changed": true,
-   "log_tail": [
-    "[05:30:39] ▶ Bắt đầu job \"rank\" (kích hoạt: sau discover, lượt 2026-11-25T22-30-39-048Z_rank)",
-    "[05:30:42] Xếp hạng: 3340 repo · có Trending 24h/7d/30d: 2289/2431/372 · Hidden Gem 815 · trang radar 600 (+0/−0)"
-   ],
-   "next_due_at": "2026-11-26T22:30:39.048Z"
-  },
-  {
-   "id": "2026-11-25T22-30-42-689Z_refresh",
-   "job": "refresh",
-   "trigger": "actions",
-   "status": "success",
-   "started_at": "2026-11-25T22:30:42.689Z",
-   "host": "runnervm0hi8g",
-   "pid": 2534,
-   "log_file": ".cache/jobs/logs/2026-11-25T22-30-42-689Z_refresh.log",
-   "chained": {
-    "id": "2026-11-25T22-38-47-520Z_rank",
-    "status": "success",
-    "summary": "Trending 7 ngày: 2428 repo · 814 hidden gem · 600 trang radar"
-   },
-   "finished_at": "2026-11-25T22:38:51.046Z",
-   "duration_ms": 488357,
-   "attempts": 1,
-   "error": null,
-   "summary": "catalog 340 repo, radar 1121 repo, 60 feed commit, 60 README",
-   "stats": {
-    "catalog": {
-     "totals": {
-      "ok": 337,
-      "not_found": 1,
-      "archived": 2
-     },
-     "renamed": 0,
-     "deleted": 1,
-     "errors": 0,
-     "snapshots": 234
-    },
-    "radar": {
-     "due": 1134,
-     "refreshed": 1121,
-     "batches": 33,
-     "missing": 13,
-     "resolved_missing": 11
-    },
-    "commit_feeds": 60,
-    "releases": 40,
-    "readme": 60,
-    "stargazer_samples": 0,
-    "contributors": 0,
-    "snapshot_files": 2,
-    "rate_limit": {
-     "core": 4590,
-     "search": 27
-    }
-   },
-   "changed": true,
-   "log_tail": [
-    "[05:37:10]   Chi tiết 125/339",
-    "[05:37:11]   Chi tiết 150/339",
-    "[05:37:12]   Chi tiết 175/339",
-    "[05:37:13]   Chi tiết 200/339",
-    "[05:37:14]   Chi tiết 225/339",
-    "[05:37:15]   Chi tiết 250/339",
-    "[05:37:15]   Chi tiết 275/339",
-    "[05:37:16]   Chi tiết 300/339",
-    "[05:37:17]   Chi tiết 325/339",
-    "[05:37:18]   Chi tiết 339/339",
-    "[05:37:18] Catalog xong sau 396 giây: ok=337 · not_found=1 · archived=2",
-    "[05:37:28]   Radar: 350/1134 · search còn 20/phút",
-    "[05:37:39]   Radar: 700/1134 · search còn 10/phút",
-    "[05:37:51]   Radar: 1050/1134 · search còn 0/phút",
-    "[05:38:22] Radar: cập nhật 1121/1134 repo (33 lô)",
-    "[05:38:22]   ✖ nataphong-lab/Open-Source-Face-Recognition-Ultimate: không còn truy cập được (404 — đã xóa hoặc chuyển riêng tư)",
-    "[05:38:23]   ✖ Zettrox/ztrx: không còn truy cập được (404 — đã xóa hoặc chuyển riêng tư)",
-    "[05:38:23]   ✖ rowanbyte3329/stardew-valley-mod-manager: không còn truy cập được (404 — đã xóa hoặc chuyển riêng tư)",
-    "[05:38:23]   ✖ eastspaper6-cmyk/ninjatrader-bot: không còn truy cập được (404 — đã xóa hoặc chuyển riêng tư)",
-    "[05:38:24]   ✖ zgraham1981/Stablecoin-Payment-Gateway: không còn truy cập được (404 — đã xóa hoặc chuyển riêng tư)",
-    "[05:38:28]   Feed commit: 60/60 repo",
-    "[05:38:38]   Bản phát hành: 40/40 repo",
-    "[05:38:39]   README: 60 lấy được, 0 repo không có README (60 ứng viên)",
-    "[05:38:47]   Mẫu stargazer: 0/48 repo · core còn 4590",
-    "[05:38:47] ↳ Xếp hạng lại sau khi dữ liệu thay đổi"
-   ],
-   "next_due_at": "2026-11-26T04:30:42.689Z"
-  },
-  {
    "id": "2026-11-25T22-38-47-520Z_rank",
    "job": "rank",
    "trigger": "sau refresh",
@@ -28414,6 +28287,255 @@
     "[23:42:55] Xếp hạng: 3340 repo · có Trending 24h/7d/30d: 1889/2134/2266 · Hidden Gem 1397 · trang radar 600 (+0/−0)"
    ],
    "next_due_at": "2026-12-26T16:42:51.011Z"
+  },
+  {
+   "id": "2026-12-25T21-57-03-420Z_discover",
+   "job": "discover",
+   "trigger": "actions",
+   "status": "success",
+   "started_at": "2026-12-25T21:57:03.421Z",
+   "host": "runnervmee2he",
+   "pid": 2431,
+   "log_file": ".cache/jobs/logs/2026-12-25T21-57-03-420Z_discover.log",
+   "chained": {
+    "id": "2026-12-25T21-58-12-280Z_rank",
+    "status": "success",
+    "summary": "Trending 7 ngày: 2133 repo · 1393 hidden gem · 600 trang radar"
+   },
+   "finished_at": "2026-12-25T21:58:16.962Z",
+   "duration_ms": 73541,
+   "attempts": 1,
+   "error": null,
+   "summary": "826 repo mới, 1929 cập nhật, radar 3000",
+   "stats": {
+    "queries": 30,
+    "query_errors": 0,
+    "items": 2990,
+    "new": 826,
+    "updated": 1929,
+    "renamed": 0,
+    "curated_seen": 235,
+    "excluded": 0,
+    "snapshots": 2990,
+    "by_group": {
+     "new7": {
+      "found": 100,
+      "new": 7,
+      "total": 2347
+     },
+     "new30": {
+      "found": 200,
+      "new": 1,
+      "total": 5305
+     },
+     "new90": {
+      "found": 200,
+      "new": 0,
+      "total": 4710
+     },
+     "popular": {
+      "found": 200,
+      "new": 1,
+      "total": 2332
+     },
+     "young_active": {
+      "found": 100,
+      "new": 16,
+      "total": 3828
+     },
+     "topic:ai-agents": {
+      "found": 100,
+      "new": 32,
+      "total": 1260
+     },
+     "gem:ai-agents": {
+      "found": 100,
+      "new": 8,
+      "total": 3370
+     },
+     "topic:agents": {
+      "found": 100,
+      "new": 62,
+      "total": 407
+     },
+     "gem:agents": {
+      "found": 100,
+      "new": 5,
+      "total": 603
+     },
+     "topic:generative-ai": {
+      "found": 100,
+      "new": 61,
+      "total": 216
+     },
+     "gem:generative-ai": {
+      "found": 100,
+      "new": 47,
+      "total": 261
+     },
+     "topic:rag": {
+      "found": 100,
+      "new": 54,
+      "total": 344
+     },
+     "gem:rag": {
+      "found": 100,
+      "new": 21,
+      "total": 566
+     },
+     "topic:mcp": {
+      "found": 100,
+      "new": 15,
+      "total": 1299
+     },
+     "gem:mcp": {
+      "found": 100,
+      "new": 2,
+      "total": 3392
+     },
+     "topic:machine-learning": {
+      "found": 100,
+      "new": 62,
+      "total": 761
+     },
+     "gem:machine-learning": {
+      "found": 100,
+      "new": 54,
+      "total": 334
+     },
+     "topic:deep-learning": {
+      "found": 100,
+      "new": 43,
+      "total": 526
+     },
+     "gem:deep-learning": {
+      "found": 100,
+      "new": 50,
+      "total": 210
+     },
+     "topic:automation": {
+      "found": 100,
+      "new": 70,
+      "total": 476
+     },
+     "gem:automation": {
+      "found": 100,
+      "new": 19,
+      "total": 808
+     },
+     "topic:workflow-automation": {
+      "found": 90,
+      "new": 36,
+      "total": 90
+     },
+     "gem:workflow-automation": {
+      "found": 100,
+      "new": 52,
+      "total": 169
+     },
+     "topic:developer-tools": {
+      "found": 100,
+      "new": 47,
+      "total": 595
+     },
+     "gem:developer-tools": {
+      "found": 100,
+      "new": 5,
+      "total": 1977
+     },
+     "topic:cli": {
+      "found": 100,
+      "new": 47,
+      "total": 1066
+     },
+     "gem:cli": {
+      "found": 100,
+      "new": 9,
+      "total": 1747
+     }
+    },
+    "dropped": 826,
+    "readme_fetched": 60,
+    "radar_total": 3000
+   },
+   "changed": true,
+   "log_tail": [
+    "[04:57:23]   gem:ai-agents          trang 1: 100 repo (tổng khớp 3.370) · search còn 20/phút",
+    "[04:57:25]   topic:agents           trang 1: 100 repo (tổng khớp 407) · search còn 19/phút",
+    "[04:57:28]   gem:agents             trang 1: 100 repo (tổng khớp 603) · search còn 18/phút",
+    "[04:57:30]   topic:generative-ai    trang 1: 100 repo (tổng khớp 216) · search còn 17/phút",
+    "[04:57:32]   gem:generative-ai      trang 1: 100 repo (tổng khớp 261) · search còn 16/phút",
+    "[04:57:34]   topic:rag              trang 1: 100 repo (tổng khớp 344) · search còn 15/phút",
+    "[04:57:37]   gem:rag                trang 1: 100 repo (tổng khớp 566) · search còn 14/phút",
+    "[04:57:39]   topic:mcp              trang 1: 100 repo (tổng khớp 1.299) · search còn 13/phút",
+    "[04:57:41]   gem:mcp                trang 1: 100 repo (tổng khớp 3.392) · search còn 12/phút",
+    "[04:57:44]   topic:machine-learning trang 1: 100 repo (tổng khớp 761) · search còn 11/phút",
+    "[04:57:46]   gem:machine-learning   trang 1: 100 repo (tổng khớp 334) · search còn 10/phút",
+    "[04:57:49]   topic:deep-learning    trang 1: 100 repo (tổng khớp 526) · search còn 9/phút",
+    "[04:57:51]   gem:deep-learning      trang 1: 100 repo (tổng khớp 210) · search còn 8/phút",
+    "[04:57:53]   topic:automation       trang 1: 100 repo (tổng khớp 476) · search còn 7/phút",
+    "[04:57:55]   gem:automation         trang 1: 100 repo (tổng khớp 808) · search còn 6/phút",
+    "[04:57:57]   topic:workflow-automation trang 1:  90 repo (tổng khớp 90) · search còn 5/phút",
+    "[04:57:59]   gem:workflow-automation trang 1: 100 repo (tổng khớp 169) · search còn 4/phút",
+    "[04:58:01]   topic:developer-tools  trang 1: 100 repo (tổng khớp 595) · search còn 3/phút",
+    "[04:58:03]   gem:developer-tools    trang 1: 100 repo (tổng khớp 1.977) · search còn 2/phút",
+    "[04:58:06]   topic:cli              trang 1: 100 repo (tổng khớp 1.066) · search còn 1/phút",
+    "[04:58:08]   gem:cli                trang 1: 100 repo (tổng khớp 1.747) · search còn 29/phút",
+    "[04:58:08]   Radar vượt giới hạn 3000 → bỏ 826 repo ít giá trị nhất",
+    "[04:58:12]   README: 60 lấy được, 0 repo không có README (60 ứng viên)",
+    "[04:58:12] Khám phá xong: 826 repo mới · 1929 cập nhật · 235 thuộc catalog · radar có 3000 repo",
+    "[04:58:12] ↳ Xếp hạng lại sau khi dữ liệu thay đổi"
+   ],
+   "next_due_at": "2026-12-26T00:57:03.421Z"
+  },
+  {
+   "id": "2026-12-25T21-58-12-280Z_rank",
+   "job": "rank",
+   "trigger": "sau discover",
+   "status": "success",
+   "started_at": "2026-12-25T21:58:12.280Z",
+   "host": "runnervmee2he",
+   "pid": 2431,
+   "log_file": ".cache/jobs/logs/2026-12-25T21-58-12-280Z_rank.log",
+   "finished_at": "2026-12-25T21:58:16.950Z",
+   "duration_ms": 4670,
+   "attempts": 1,
+   "error": null,
+   "summary": "Trending 7 ngày: 2133 repo · 1393 hidden gem · 600 trang radar",
+   "stats": {
+    "repos": 3340,
+    "curated": 340,
+    "radar": 3000,
+    "with_trending": {
+     "d1": 1978,
+     "d7": 2133,
+     "d30": 2287
+    },
+    "growth_methods": {
+     "d1:snapshots": 2000,
+     "d7:snapshots": 2066,
+     "d30:snapshots": 1708,
+     "d30:none": 888,
+     "d1:none": 1323,
+     "d7:none": 1146,
+     "d30:created_in_window": 744,
+     "d7:created_in_window": 128,
+     "d1:created_in_window": 17
+    },
+    "gems": 1393,
+    "suppressed": 162,
+    "anomalies": 188,
+    "published_total": 600,
+    "published_added": 0,
+    "published_removed": 0,
+    "history_points": 3340
+   },
+   "changed": true,
+   "log_tail": [
+    "[04:58:12] ▶ Bắt đầu job \"rank\" (kích hoạt: sau discover, lượt 2026-12-25T21-58-12-280Z_rank)",
+    "[04:58:16] Xếp hạng: 3340 repo · có Trending 24h/7d/30d: 1978/2133/2287 · Hidden Gem 1393 · trang radar 600 (+0/−0)"
+   ],
+   "next_due_at": "2026-12-26T21:58:12.280Z"
   }
  ]
 }
