@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-24T15:46:53.230Z",
+ "fetched_at": "2026-12-25T01:26:02.323Z",
  "meta": {
   "name": "ComfyUI",
   "owner": "Comfy-Org",
@@ -30,14 +30,14 @@
    "spdx": "GPL-3.0",
    "name": "GNU General Public License v3.0"
   },
-  "stars": 152846,
-  "forks": 18457,
-  "watchers": 933,
-  "open_issues": 5946,
+  "stars": 152887,
+  "forks": 18465,
+  "watchers": 932,
+  "open_issues": 5950,
   "open_prs": null,
   "created_at": "2023-01-17T03:15:56Z",
-  "pushed_at": "2026-12-24T14:05:14Z",
-  "updated_at": "2026-12-24T15:45:40Z",
+  "pushed_at": "2026-12-25T01:02:44Z",
+  "updated_at": "2026-12-25T01:19:42Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -46,13 +46,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 112640,
+  "size_kb": 112780,
   "og_image": "https://opengraph.githubassets.com/1/Comfy-Org/ComfyUI",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 10519,
+  "length": 11310,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
@@ -66,15 +66,15 @@
    "usage": null,
    "features": {
     "title": "Features",
-    "html": "<ul>\n<li>A visual node graph for building and reusing image, video, audio, 3D, and text workflows without code.</li>\n<li>Broad native model support. This is a representative list; browse the <a href=\"https://comfy.org/workflows/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">workflow library</a> for maintained, ready-to-run templates.<ul>\n<li><a href=\"https://comfy.org/workflows/tag/text-to-image/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Image generation</a>: Stable Diffusion 1.5, SDXL, SD3.5, Flux.1, Flux.2, Qwen Image, Z-Image, Hunyuan Image 2.1, HiDream, Lumina Image 2.0, Chroma, Anima, LongCat Image, Ideogram 4, Krea 2, MageFlow, Microsoft Lens, PixelDiT, Kandinsky 5, Ernie Image and Moss Image.</li>\n<li><a href=\"https://comfy.org/workflows/tag/image-edit/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Image editing</a>: Flux Kontext, Flux.2 Klein, Qwen Image Edit, HiDream E1.1 and O1, OmniGen2, Boogu, JoyImage Edit, MageFlow Edit, LongCat Image Edit, Fibo 2.0, Flux 3 image klein.</li>\n<li><a href=\"https://comfy.org/workflows/tag/video-generation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Video generation</a>: Wan 2.1 and 2.2, LTX-Video 2 and 2.3, HunyuanVideo 1.5, Kandinsky 5 Video, CogVideoX, Cosmos Predict2, Bernini-R, SCAIL 2, and Mochi.</li>\n<li><a href=\"https://comfy.org/workflows/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Audio and video generation</a>: MiniMax H3 and LTX-AV.</li>\n<li><a href=\"https://comfy.org/workflows/tag/text-to-audio/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Audio generation</a>: ACE-Step 1.5, Stable Audio 3, MiniMax Music 3 and Yue 2.</li>\n<li><a href=\"https://comfy.org/workflows/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">3D and vision</a>: Hunyuan3D 2.1, TripoSplat, SeedVR2, SUPIR, Depth Anything 3, MoGe, SAM 3 and 3.1, RT-DETRv4, and BiRefNet.</li>\n<li><a href=\"https://comfy.org/workflows/tag/text-generation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Text generation</a>: Gemma 3 and 4, Qwen3, Qwen3.5, and Qwen3-VL, including multimodal inputs.</li>\n</ul>\n</li>\n<li>Efficient local execution with asynchronous queueing, partial graph re-execution, smart VRAM and RAM management, model offloading, and support for quantized models.</li>\n<li>Reusable subgraphs, workflow templates, <a href=\"https://docs.comfy.org/interface/app-mode\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">App Mode</a>, and a <a href=\"https://docs.comfy.org/development/comfyui-server/api-examples\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">local API</a> for integrating workflows into applications.</li>\n<li>Load complete checkpoints or separate diffusion models, VAEs, text encoders, LoRAs, ControlNets, adapters, and upscalers from supported model formats.</li>\n<li>Built-in tools for inpainting, outpainting, reference conditioning, masks and compositing, model merging, upscaling, frame interpolation, segmentation, depth estimation, and media processing.</li>\n<li>Save and load workflows as JSON. You can also drag any image, video, audio, or 3D file made with ComfyUI onto the canvas to get back the full workflow that made it, seeds included.</li>\n<li>Runs fully offline: core does not download anything unless you request it. Use <code>--offline</code> to disable the optional paid <a href=\"https://docs.comfy.org/tutorials/api-nodes/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Comfy API nodes</a> and force all built-in functionality to stay offline, or <code>--disable-partner-nodes</code> to only disable the API nodes.</li>\n<li>Extend ComfyUI with custom nodes, installed and updated through <a href=\"https://github.com/Comfy-Org/ComfyUI/blob/master/docs/installation.md#comfyui-manager\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ComfyUI-Manager</a>.</li>\n<li>Configure additional model locations with <a href=\"https://github.com/Comfy-Org/ComfyUI/blob/master/extra_model_paths.yaml.example\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>extra_model_paths.yaml</code></a>.</li>\n<li>Support for saving and loading high bit depth images and videos: 16 bit PNG images, 32 bit EXR, 10 bit AVIF are supported and more, including HDR.</li>\n</ul>",
+    "html": "<ul>\n<li>A visual node graph for building and reusing image, video, audio, 3D, and text workflows without code.</li>\n<li>Broad native model support. This is a representative list; browse the <a href=\"https://comfy.org/workflows/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">workflow library</a> for maintained, ready-to-run templates.<ul>\n<li><a href=\"https://comfy.org/workflows/tag/text-to-image/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Image generation</a> — Stable Diffusion 1.5, SDXL, SD3.5, Flux.1, Flux.2, Qwen Image, Qwen Image 2.1, Z-Image, Hunyuan Image 2.1, HiDream, Lumina Image 2.0, Chroma, Anima, LongCat Image, Ideogram 4 and 4.6, Krea 2, MageFlow, Microsoft Lens, PixelDiT, Kandinsky 5, Ernie Image, MOSS-Image, Ming-Image, SenseNova U1.5 and U1.6, MiniMax H3 Image.</li>\n<li><a href=\"https://comfy.org/workflows/tag/image-edit/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Image editing</a> — Flux Kontext, Flux.2 Klein, Flux 3 Image Klein, Qwen Image Edit, Qwen Image 2.1, HiDream E1.1 and O1, OmniGen2, Boogu, JoyImage Edit, MageFlow Edit, LongCat Image Edit, Fibo 2.0, MOSS-Image Edit, Ming-Image, SenseNova U1.5 and U1.6, Ideogram 4.6, MiniMax H3 Image.</li>\n<li><a href=\"https://comfy.org/workflows/tag/video-generation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Video generation</a>: Wan 2.1 and 2.2, LTX-Video 2 and 2.3, HunyuanVideo 1.5, Kandinsky 5 Video, CogVideoX, Cosmos Predict2, Bernini-R, SCAIL 2, and PAN2.</li>\n<li><a href=\"https://comfy.org/workflows/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Audio and video generation</a>: MiniMax H3 and LTX-AV.</li>\n<li><a href=\"https://comfy.org/workflows/tag/text-to-audio/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Audio generation</a> — ACE-Step 1.5, ACE Music V1 Flash, Stable Audio 3, MiniMax Music 3, and YuE2.</li>\n<li><a href=\"https://comfy.org/workflows/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Upscaling</a> — SeedVR2, SUPIR, Kandinsky ImageSR 2.0, RelayVSR, and many others provided by the <a href=\"https://github.com/chaiNNer-org/spandrel#single-image-super-resolution\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">spandrel</a> library.</li>\n<li><a href=\"https://comfy.org/workflows/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">3D generation and texturing</a> — Hunyuan3D 2.1, TripoSplat, TRELLIS.2, Pixal3D, SAM 3D Body, Direct3D-V3 and Direct3D-V3-1.1, SDForcer, UltraTex, SUPRA-Tex, <a href=\"https://comfy.org/comfy-tatami/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Comfy Tatami</a>.</li>\n<li><a href=\"https://comfy.org/workflows/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Computer vision</a> — Depth Anything 3, MoGe-1, MoGe-2, MoGe-3, Marigold V2, SAM 3 and 3.1, RT-DETRv4, WeVisOne-VL, BiRefNet, and BiRefNet-v2.</li>\n<li><a href=\"https://comfy.org/workflows/tag/text-generation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Text generation</a> — Gemma 3 and 4, Qwen3 (including Qwen3-1.7B), Qwen3.5, Qwen3.8, Qwen3-VL (including Qwen3-VL-2B) and Muse-Glimmer-1.5-30B. Multimodal models can also accept image, video, or audio inputs.</li>\n</ul>\n</li>\n<li>Efficient local execution with asynchronous queueing, partial graph re-execution, smart VRAM and RAM management, model offloading, and support for quantized models.</li>\n<li>Reusable subgraphs, workflow templates, <a href=\"https://docs.comfy.org/interface/app-mode\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">App Mode</a>, and a <a href=\"https://docs.comfy.org/development/comfyui-server/api-examples\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">local API</a> for integrating workflows into applications.</li>\n<li>Load complete checkpoints or separate diffusion models, VAEs, text encoders, LoRAs, ControlNets, adapters, and upscalers from supported model formats.</li>\n<li>Built-in tools for inpainting, outpainting, reference conditioning, masks and compositing, model merging, upscaling, frame interpolation, segmentation, depth estimation, and media processing.</li>\n<li>Save and load workflows as JSON. You can also drag any image, video, audio, or 3D file made with ComfyUI onto the canvas to get back the full workflow that made it, seeds included.</li>\n<li>Runs fully offline: core does not download anything unless you request it. Use <code>--offline</code> to disable the optional paid <a href=\"https://docs.comfy.org/tutorials/api-nodes/overview\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Comfy API nodes</a> and force all built-in functionality to stay offline, or <code>--disable-partner-nodes</code> to only disable the API nodes.</li>\n<li>Extend ComfyUI with custom nodes, installed and updated through <a href=\"https://github.com/Comfy-Org/ComfyUI/blob/master/docs/installation.md#comfyui-manager\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">ComfyUI-Manager</a>.</li>\n<li>Configure additional model locations with <a href=\"https://github.com/Comfy-Org/ComfyUI/blob/master/extra_model_paths.yaml.example\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>extra_model_paths.yaml</code></a>.</li>\n<li>Support for saving and loading high bit depth images and videos: 16 bit PNG images, 32 bit EXR, 10 bit AVIF are supported and more, including HDR.</li>\n</ul>",
     "truncated": false,
-    "chars": 3149
+    "chars": 3940
    }
   },
   "headings": 10,
   "processor": 4,
-  "fetched_at": "2026-11-30T00:16:25.285Z",
-  "checked_at": "2026-12-24T15:50:30.198Z"
+  "fetched_at": "2026-12-25T01:29:33.589Z",
+  "checked_at": "2026-12-25T01:29:33.589Z"
  },
  "contributors": {
   "count": 369,
@@ -82,5 +82,5 @@
   "anon": true,
   "fetched_at": "2026-12-22T19:18:36.568Z"
  },
- "details_checked_at": "2026-12-24T15:50:30.198Z"
+ "details_checked_at": "2026-12-25T01:29:33.589Z"
 }

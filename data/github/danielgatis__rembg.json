@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-24T15:46:55.606Z",
+ "fetched_at": "2026-12-25T01:26:05.064Z",
  "meta": {
   "name": "rembg",
   "owner": "danielgatis",
@@ -27,14 +27,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 26366,
-  "forks": 2619,
+  "stars": 26371,
+  "forks": 2622,
   "watchers": 167,
   "open_issues": 2,
   "open_prs": null,
   "created_at": "2020-08-10T14:38:24Z",
-  "pushed_at": "2026-12-23T16:13:18Z",
-  "updated_at": "2026-12-24T15:37:02Z",
+  "pushed_at": "2026-12-24T23:21:09Z",
+  "updated_at": "2026-12-25T00:41:57Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -43,22 +43,22 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 90064,
+  "size_kb": 90079,
   "og_image": "https://opengraph.githubassets.com/1/danielgatis/rembg",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 28611,
+  "length": 29698,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
   "sections": {
    "install": {
     "title": "Installation",
-    "html": "<p>Choose <strong>one</strong> of the following backends based on your hardware:</p>\n<h5>CPU support</h5>\n<pre><code class=\"language-bash\">pip install \"rembg[cpu]\" # for library\npip install \"rembg[cpu,cli]\" # for library + cli\n</code></pre>\n<h5>GPU support (NVIDIA/CUDA)</h5>\n<p>First, check if your system supports <code>onnxruntime-gpu</code> by visiting <a href=\"https://onnxruntime.ai/getting-started\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">onnxruntime.ai</a> and reviewing the installation matrix.</p>\n<p>\n  <img src=\"https://raw.githubusercontent.com/danielgatis/rembg/main/onnxruntime-installation-matrix.png\" alt=\"onnxruntime-installation-matrix\" loading=\"lazy\" decoding=\"async\" width=\"400\" />\n</p><p>If your system is compatible, run:</p>\n<pre><code class=\"language-bash\">pip install \"rembg[gpu]\" # for library\npip install \"rembg[gpu,cli]\" # for library + cli\n</code></pre>\n<blockquote>\n<p><strong>Note:</strong> NVIDIA GPUs may require <code>onnxruntime-gpu</code>, CUDA, and <code>cudnn-devel</code>. See <a href=\"https://github.com/danielgatis/rembg/issues/668#issuecomment-2689830314\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">#668</a> for details. If <code>rembg[gpu]</code> doesn't work and you can't install CUDA or <code>cudnn-devel</code>, use <code>rembg[cpu]</code> with <code>onnxruntime</code> instead.</p>\n</blockquote>\n<h5>GPU support (AMD/ROCm)</h5>\n<p>ROCm support requires the <code>onnxruntime-rocm</code> package. Install it by following <a href=\"https://rocm.docs.amd.com/projects/radeon/en/latest/docs/install/native_linux/install-onnx.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AMD's documentation</a>.</p>\n<p>Once <code>onnxruntime-rocm</code> is installed and working, install rembg with ROCm support:</p>\n<pre><code class=\"language-bash\">pip install \"rembg[rocm]\" # for library\npip install \"rembg[rocm,cli]\" # for library + cli\n</code></pre>",
+    "html": "<p>Choose <strong>one</strong> of the following backends based on your hardware:</p>\n<h5>CPU support</h5>\n<pre><code class=\"language-bash\">pip install \"rembg[cpu]\" # for library\npip install \"rembg[cpu,cli]\" # for library + cli\n</code></pre>\n<h5>GPU support (NVIDIA/CUDA)</h5>\n<p>First, check if your system supports <code>onnxruntime-gpu</code> by visiting <a href=\"https://onnxruntime.ai/getting-started\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">onnxruntime.ai</a> and reviewing the installation matrix.</p>\n<p>\n  <img src=\"https://raw.githubusercontent.com/danielgatis/rembg/main/onnxruntime-installation-matrix.png\" alt=\"onnxruntime-installation-matrix\" loading=\"lazy\" decoding=\"async\" width=\"400\" />\n</p><p>If your system is compatible, run:</p>\n<pre><code class=\"language-bash\">pip install \"rembg[gpu]\" # for library\npip install \"rembg[gpu,cli]\" # for library + cli\n</code></pre>\n<blockquote>\n<p><strong>Note:</strong> NVIDIA GPUs may require <code>onnxruntime-gpu</code>, CUDA, and <code>cudnn-devel</code>. See <a href=\"https://github.com/danielgatis/rembg/issues/668#issuecomment-2689830314\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">#668</a> for details. If <code>rembg[gpu]</code> doesn't work and you can't install CUDA or <code>cudnn-devel</code>, use <code>rembg[cpu]</code> with <code>onnxruntime</code> instead.</p>\n</blockquote>\n<h5>GPU support (AMD/ROCm)</h5>\n<p>ROCm support requires the <code>onnxruntime-rocm</code> package. Install it by following <a href=\"https://rocm.docs.amd.com/projects/radeon/en/latest/docs/install/native_linux/install-onnx.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">AMD's documentation</a>.</p>\n<p>Once <code>onnxruntime-rocm</code> is installed and working, install rembg with ROCm support:</p>\n<pre><code class=\"language-bash\">pip install \"rembg[rocm]\" # for library\npip install \"rembg[rocm,cli]\" # for library + cli\n</code></pre>\n<h5>Apple Silicon (CoreML)</h5>\n<p>rembg runs on the CPU on macOS. The <code>onnxruntime</code> macOS wheels also include CoreML, which you can turn on with <code>providers</code>:</p>\n<pre><code class=\"language-python\">from rembg import new_session\n\nsession = new_session(\n    \"isnet-general-use\",\n    providers=[\n        (\"CoreMLExecutionProvider\", {\"ModelCacheDirectory\": \"/path/to/cache\"}),\n        \"CPUExecutionProvider\",\n    ],\n)\n</code></pre>\n<p>Or with the CLI:</p>\n<pre><code class=\"language-shell\">rembg p -m isnet-general-use -x '{\"providers\": [[\"CoreMLExecutionProvider\", {\"ModelCacheDirectory\": \"/path/to/cache\"}], \"CPUExecutionProvider\"]}' path/to/input path/to/output\n</code></pre>\n<p>CoreML compiles the model when the session is created, which takes several seconds. <code>ModelCacheDirectory</code> keeps the result for the next run. onnxruntime never clears that directory, so empty it if you replace a model file.</p>\n<p>It helps <code>isnet-general-use</code> and <code>u2net_human_seg</code> when you process many images. Avoid it with <code>birefnet-general</code>: compiling it can take minutes and a lot of memory. See the <a href=\"https://onnxruntime.ai/docs/execution-providers/CoreML-ExecutionProvider.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">CoreML options</a>.</p>",
     "truncated": false,
-    "chars": 1410
+    "chars": 2497
    },
    "usage": {
     "title": "Usage as a CLI",
@@ -68,10 +68,10 @@
    },
    "features": null
   },
-  "headings": 27,
+  "headings": 28,
   "processor": 4,
-  "fetched_at": "2026-12-13T13:31:06.093Z",
-  "checked_at": "2026-12-24T15:50:30.243Z"
+  "fetched_at": "2026-12-25T01:29:33.790Z",
+  "checked_at": "2026-12-25T01:29:33.790Z"
  },
  "contributors": {
   "count": 106,
@@ -79,5 +79,5 @@
   "anon": true,
   "fetched_at": "2026-12-22T19:18:36.028Z"
  },
- "details_checked_at": "2026-12-24T15:50:30.243Z"
+ "details_checked_at": "2026-12-25T01:29:33.790Z"
 }
