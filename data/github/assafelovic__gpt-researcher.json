@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-26T02:21:23.160Z",
+ "fetched_at": "2026-12-26T09:56:30.753Z",
  "meta": {
   "name": "gpt-researcher",
   "owner": "assafelovic",
@@ -35,14 +35,14 @@
    "spdx": "Apache-2.0",
    "name": "Apache License 2.0"
   },
-  "stars": 31339,
-  "forks": 4374,
+  "stars": 31344,
+  "forks": 4377,
   "watchers": 170,
-  "open_issues": 167,
+  "open_issues": 18,
   "open_prs": null,
   "created_at": "2023-05-12T10:33:54Z",
-  "pushed_at": "2026-12-19T09:31:54Z",
-  "updated_at": "2026-12-26T00:58:34Z",
+  "pushed_at": "2026-12-26T09:55:27Z",
+  "updated_at": "2026-12-26T07:54:03Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -57,7 +57,7 @@
  },
  "readme": {
   "path": "README.md",
-  "length": 19849,
+  "length": 19983,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
@@ -70,9 +70,9 @@
    },
    "usage": {
     "title": "Example Usage",
-    "html": "<pre><code class=\"language-python\">...\nfrom gpt_researcher import GPTResearcher\n\nquery = \"why is Nvidia stock going up?\"\nresearcher = GPTResearcher(query=query)\n# Conduct research on the given query\nresearch_result = await researcher.conduct_research()\n# Write the report\nreport = await researcher.write_report()\n...\n</code></pre>\n<p><strong>For more examples and configurations, please refer to the <a href=\"https://docs.gptr.dev/docs/gpt-researcher/gptr/pip-package\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PIP documentation</a> page.</strong></p>",
+    "html": "<p>With the API keys configured above, save this as <code>research.py</code> and run <code>python research.py</code>.</p>\n<pre><code class=\"language-python\">import asyncio\n\nfrom gpt_researcher import GPTResearcher\n\n\nasync def main():\n    query = \"why is Nvidia stock going up?\"\n    researcher = GPTResearcher(query=query)\n    await researcher.conduct_research()\n    report = await researcher.write_report()\n    print(report)\n\n\nif __name__ == \"__main__\":\n    asyncio.run(main())\n</code></pre>\n<p><strong>For more examples and configurations, please refer to the <a href=\"https://docs.gptr.dev/docs/gpt-researcher/gptr/pip-package\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PIP documentation</a> page.</strong></p>",
     "truncated": false,
-    "chars": 446
+    "chars": 581
    },
    "features": {
     "title": "Features",
@@ -83,8 +83,8 @@
   },
   "headings": 25,
   "processor": 4,
-  "fetched_at": "2026-12-16T19:03:56.791Z",
-  "checked_at": "2026-12-26T02:25:03.069Z"
+  "fetched_at": "2026-12-26T10:00:23.945Z",
+  "checked_at": "2026-12-26T10:00:23.945Z"
  },
  "contributors": {
   "count": 345,
@@ -92,5 +92,5 @@
   "anon": true,
   "fetched_at": "2026-12-22T19:18:30.220Z"
  },
- "details_checked_at": "2026-12-26T02:25:03.069Z"
+ "details_checked_at": "2026-12-26T10:00:23.945Z"
 }
