@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-26T16:26:21.288Z",
+ "fetched_at": "2026-12-27T00:47:08.133Z",
  "meta": {
   "name": "openai-cookbook",
   "owner": "openai",
@@ -20,7 +20,6 @@
   "languages": null,
   "topics": [
    "chatgpt",
-   "gpt-4",
    "openai",
    "openai-api"
   ],
@@ -28,14 +27,14 @@
    "spdx": "MIT",
    "name": "MIT License"
   },
-  "stars": 78753,
-  "forks": 13236,
-  "watchers": 1017,
-  "open_issues": 142,
+  "stars": 78758,
+  "forks": 13237,
+  "watchers": 1014,
+  "open_issues": 83,
   "open_prs": null,
   "created_at": "2022-03-11T02:08:53Z",
-  "pushed_at": "2026-12-26T00:09:58Z",
-  "updated_at": "2026-12-26T15:25:50Z",
+  "pushed_at": "2026-12-27T00:37:12Z",
+  "updated_at": "2026-12-27T00:33:15Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -44,25 +43,30 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 1123050,
+  "size_kb": 1123087,
   "og_image": "https://opengraph.githubassets.com/1/openai/openai-cookbook",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 1735,
+  "length": 2882,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": null,
-   "usage": null,
+   "usage": {
+    "title": "Run a Python example",
+    "html": "<p>Install <a href=\"https://docs.astral.sh/uv/getting-started/installation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">uv</a>. From the repository root, preview a <a href=\"https://github.com/openai/openai-cookbook/blob/main/examples/decisions/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">customer support routing request</a> without an API key.</p>\n<pre><code class=\"language-bash\">uv run --no-env-file --python 3.14 examples/decisions/run_customer_request_routing.py --message \"My new card is late.\"\n</code></pre>\n<p>The command prints the endpoint and JSON request body. Each example documents its own dependencies and any live steps. For live OpenAI API calls, <a href=\"https://platform.openai.com/signup\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">create an API key</a> and set <code>OPENAI_API_KEY</code> in your environment. Use a local <code>.env</code> file only when the example or your development environment loads it.</p>\n<p>See the <a href=\"https://github.com/openai/openai-cookbook/blob/main/CONTRIBUTING.md#prepare-and-validate-your-change\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">contributor guide</a> for Python setup with uv, linting and formatting with Ruff, and type checking with ty.</p>\n<p>For other useful tools, guides and courses, check out these <a href=\"https://developers.openai.com/cookbook/articles/related_resources\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">related resources from around the web</a>.</p>",
+    "truncated": false,
+    "chars": 999
+   },
    "features": null
   },
-  "headings": 2,
+  "headings": 3,
   "processor": 4,
-  "fetched_at": "2026-12-25T16:41:00.439Z",
-  "checked_at": "2026-12-26T16:28:15.501Z"
+  "fetched_at": "2026-12-27T00:48:56.237Z",
+  "checked_at": "2026-12-27T00:48:56.237Z"
  },
  "contributors": {
   "count": 399,
@@ -70,5 +74,5 @@
   "anon": true,
   "fetched_at": "2026-12-23T20:06:20.604Z"
  },
- "details_checked_at": "2026-12-26T16:28:15.502Z"
+ "details_checked_at": "2026-12-27T00:48:56.237Z"
 }
