@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-27T07:14:27.579Z",
+ "fetched_at": "2026-12-27T14:36:11.545Z",
  "meta": {
   "name": "orm",
   "owner": "prisma",
@@ -44,14 +44,14 @@
    "spdx": "Apache-2.0",
    "name": "Apache License 2.0"
   },
-  "stars": 47774,
-  "forks": 2625,
+  "stars": 47776,
+  "forks": 2626,
   "watchers": 329,
-  "open_issues": 2059,
+  "open_issues": 2057,
   "open_prs": null,
   "created_at": "2019-06-20T13:33:47Z",
-  "pushed_at": "2026-12-27T07:14:16Z",
-  "updated_at": "2026-12-27T05:08:26Z",
+  "pushed_at": "2026-12-27T14:17:00Z",
+  "updated_at": "2026-12-27T13:18:15Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,30 +60,30 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 365120,
+  "size_kb": 363955,
   "og_image": "https://opengraph.githubassets.com/1/prisma/orm",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 7923,
+  "length": 7889,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Getting started",
-    "html": "<h5>1. Scaffold a new project</h5>\n<p>The interactive scaffolder picks an app template (Next.js, Hono, Nuxt, Astro, NestJS, SvelteKit, TanStack Start, or Elysia) and wires Prisma 8 in with your chosen database (PostgreSQL or MongoDB):</p>\n<pre><code class=\"language-bash\">npm create prisma\n</code></pre>\n<p>You finish with a runnable app, a starter contract, and the agent skills already installed. See the <a href=\"https://www.prisma.io/docs/prisma-orm/create-prisma\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">create-prisma reference</a> for every template and flag, or follow the <a href=\"https://www.prisma.io/docs/prisma-orm/quickstart/postgresql\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PostgreSQL</a> and <a href=\"https://www.prisma.io/docs/prisma-orm/quickstart/mongodb\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">MongoDB</a> quickstarts.</p>\n<h5>2. Or, add Prisma 8 to an existing project</h5>\n<p>Run this from your repo root:</p>\n<pre><code class=\"language-bash\">npx prisma orm init\n</code></pre>\n<p><code>orm init</code> writes <code>prisma.config.ts</code>, scaffolds a starter contract and <code>db.ts</code> under <code>src/prisma/</code>, installs the runtime, and emits the contract. It does not touch your framework or build setup. Then install the agent skills:</p>\n<pre><code class=\"language-bash\">npx prisma skills sync\n</code></pre>\n<p>See the <a href=\"https://www.prisma.io/docs/cli/orm-init\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>orm init</code></a> and <a href=\"https://www.prisma.io/docs/cli/skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>skills</code></a> CLI references, or the guides for adding Prisma 8 to an existing <a href=\"https://www.prisma.io/docs/prisma-orm/add-to-existing-project/postgresql\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PostgreSQL</a> or <a href=\"https://www.prisma.io/docs/prisma-orm/add-to-existing-project/mongodb\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">MongoDB</a> app.</p>\n<h5>3. Use your AI agent for everything Prisma 8</h5>\n<p>Both installers leave a top-level <strong><code>prisma-8.md</code></strong> primer at your project root for any agent to read first, and install one <strong><code>SKILL.md</code></strong> per workflow into the directories agent runtimes read:</p>\n<ul>\n<li><code>.claude/skills/&lt;skill-name&gt;/SKILL.md</code> — Claude Code</li>\n<li><code>.cursor/skills/&lt;skill-name&gt;/SKILL.md</code> — Cursor</li>\n<li><code>.agents/skills/&lt;skill-name&gt;/SKILL.md</code> — universal location for Copilot Agent and other runtimes</li>\n<li><code>.devin/skills/&lt;skill-name&gt;/SKILL.md</code> — Devin</li>\n</ul>\n<p>Skills ship inside the Prisma packages your project installs, so they always describe the version in use. Your editor's AI assistant auto-loads the right skill when your prompt matches.</p>\n<p>Just describe what you want. For example:</p>\n<blockquote>\n<p><em>\"Add a <code>posts</code> model with a relation to <code>users</code>, then write a query that loads each user's three most recent posts.\"</em></p>\n</blockquote>\n<p>The agent loads the <code>prisma-8</code> skill, opens its contract and queries references, then drives the change end-to-end.</p>\n<p>For the full catalogue and what each skill covers, see <a href=\"https://github.com/prisma/orm/blob/main/skills/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>skills/README.md</code></a>.</p>",
+    "html": "<h5>1. Scaffold a new project</h5>\n<p>The interactive scaffolder picks an app template (Next.js, Hono, Nuxt, Astro, NestJS, SvelteKit, TanStack Start, or Elysia) and wires Prisma 8 in with your chosen database (PostgreSQL or MongoDB):</p>\n<pre><code class=\"language-bash\">npm create prisma\n</code></pre>\n<p>You finish with a runnable app, a starter contract, and the agent skills already installed. See the <a href=\"https://www.prisma.io/docs/prisma-orm/create-prisma\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">create-prisma reference</a> for every template and flag, or follow the <a href=\"https://www.prisma.io/docs/prisma-orm/quickstart/postgresql\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PostgreSQL</a> and <a href=\"https://www.prisma.io/docs/prisma-orm/quickstart/mongodb\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">MongoDB</a> quickstarts.</p>\n<h5>2. Or, add Prisma 8 to an existing project</h5>\n<p>Run this from your repo root:</p>\n<pre><code class=\"language-bash\">npx prisma orm init\n</code></pre>\n<p><code>orm init</code> writes <code>prisma.config.ts</code>, scaffolds a starter contract and <code>db.ts</code> under <code>src/prisma/</code>, installs the runtime, and emits the contract. It does not touch your framework or build setup. Then install the agent skills:</p>\n<pre><code class=\"language-bash\">npx prisma skills sync\n</code></pre>\n<p>See the <a href=\"https://www.prisma.io/docs/cli/orm-init\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>orm init</code></a> and <a href=\"https://www.prisma.io/docs/cli/skills\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>skills</code></a> CLI references, or the guides for adding Prisma 8 to an existing <a href=\"https://www.prisma.io/docs/prisma-orm/add-to-existing-project/postgresql\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PostgreSQL</a> or <a href=\"https://www.prisma.io/docs/prisma-orm/add-to-existing-project/mongodb\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">MongoDB</a> app.</p>\n<h5>3. Use your AI agent for everything Prisma 8</h5>\n<p>Both installers leave a <strong><code>prisma-8.md</code></strong> at your project root, a quick reference for people. The skills are installed into the directories agent runtimes read:</p>\n<ul>\n<li><code>.claude/skills/&lt;skill-name&gt;/SKILL.md</code> — Claude Code</li>\n<li><code>.cursor/skills/&lt;skill-name&gt;/SKILL.md</code> — Cursor</li>\n<li><code>.agents/skills/&lt;skill-name&gt;/SKILL.md</code> — universal location for Copilot Agent and other runtimes</li>\n<li><code>.devin/skills/&lt;skill-name&gt;/SKILL.md</code> — Devin</li>\n</ul>\n<p>Skills ship inside the Prisma packages your project installs, so they always describe the version in use. Your editor's AI assistant auto-loads the right skill when your prompt matches.</p>\n<p>Just describe what you want. For example:</p>\n<blockquote>\n<p><em>\"Add a <code>posts</code> model with a relation to <code>users</code>, then write a query that loads each user's three most recent posts.\"</em></p>\n</blockquote>\n<p>The agent loads the <code>prisma-8</code> skill, opens its contract and queries references, then drives the change end-to-end.</p>\n<p>For the full catalogue and what each skill covers, see <a href=\"https://github.com/prisma/orm/blob/main/skills/README.md\" rel=\"nofollow noopener noreferrer\" target=\"_blank\"><code>skills/README.md</code></a>.</p>",
     "truncated": false,
-    "chars": 2443
+    "chars": 2409
    },
    "usage": null,
    "features": null
   },
   "headings": 11,
   "processor": 4,
-  "fetched_at": "2026-12-23T13:51:13.988Z",
-  "checked_at": "2026-12-27T07:16:53.182Z"
+  "fetched_at": "2026-12-27T14:38:58.005Z",
+  "checked_at": "2026-12-27T14:38:58.005Z"
  },
  "contributors": {
   "count": 53,
@@ -91,5 +91,5 @@
   "anon": true,
   "fetched_at": "2026-12-23T20:06:17.135Z"
  },
- "details_checked_at": "2026-12-27T07:16:53.182Z"
+ "details_checked_at": "2026-12-27T14:38:58.005Z"
 }
