@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-29T01:55:37.113Z",
+ "fetched_at": "2026-12-29T09:34:32.106Z",
  "meta": {
   "name": "airflow",
   "owner": "apache",
@@ -44,14 +44,14 @@
    "spdx": "Apache-2.0",
    "name": "Apache License 2.0"
   },
-  "stars": 48109,
-  "forks": 18795,
+  "stars": 48113,
+  "forks": 18808,
   "watchers": 832,
-  "open_issues": 2578,
+  "open_issues": 2581,
   "open_prs": null,
   "created_at": "2015-04-13T18:04:58Z",
-  "pushed_at": "2026-12-29T01:05:43Z",
-  "updated_at": "2026-12-28T21:46:50Z",
+  "pushed_at": "2026-12-29T09:20:36Z",
+  "updated_at": "2026-12-29T08:14:08Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,30 +60,30 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 886681,
+  "size_kb": 886237,
   "og_image": "https://opengraph.githubassets.com/1/apache/airflow",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 39605,
+  "length": 39625,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
   "sections": {
    "install": {
     "title": "Getting started",
-    "html": "<p>Visit the official Airflow website documentation (latest <strong>stable</strong> release) for help with\n<a href=\"https://airflow.apache.org/docs/apache-airflow/stable/installation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">installing Airflow</a>,\n<a href=\"https://airflow.apache.org/docs/apache-airflow/stable/start.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">getting started</a>, or walking\nthrough a more complete <a href=\"https://airflow.apache.org/docs/apache-airflow/stable/tutorial/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">tutorial</a>.</p>\n<blockquote>\n<p>Note: If you're looking for documentation for the main branch (latest development branch): you can find it on <a href=\"https://s.apache.org/airflow-docs/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">s.apache.org/airflow-docs</a>.</p>\n</blockquote>\n<p>For more information on Airflow Improvement Proposals (AIPs), visit\nthe <a href=\"https://cwiki.apache.org/confluence/display/AIRFLOW/Airflow+Improvement+Proposals\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Airflow Wiki</a>.</p>\n<p>Documentation for dependent projects like provider distributions, Docker image, Helm Chart, you'll find it in <a href=\"https://airflow.apache.org/docs/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">the documentation index</a>.</p>",
+    "html": "<p>Visit the official Airflow website documentation (latest <strong>stable</strong> release) for help with\n<a href=\"https://airflow.apache.org/docs/apache-airflow/stable/installation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">installing Airflow</a>,\n<a href=\"https://airflow.apache.org/docs/apache-airflow/stable/start.html\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">getting started</a>, or walking\nthrough a more complete <a href=\"https://airflow.apache.org/docs/apache-airflow/stable/tutorial/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">tutorial</a>.</p>\n<blockquote>\n<p>Note: If you're looking for documentation for the main branch (latest development branch): you can find it on <a href=\"https://s.apache.org/airflow-docs/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">s.apache.org/airflow-docs</a>.</p>\n</blockquote>\n<p>For more information on Airflow Improvement Proposals (AIPs), visit\nthe <a href=\"https://cwiki.apache.org/confluence/spaces/AIRFLOW/pages/89066602/AIP+-+Airflow+Improvement+Proposals\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Airflow Wiki</a>.</p>\n<p>Documentation for dependent projects like provider distributions, Docker image, Helm Chart, you'll find it in <a href=\"https://airflow.apache.org/docs/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">the documentation index</a>.</p>",
     "truncated": false,
-    "chars": 907
+    "chars": 927
    },
    "usage": null,
    "features": null
   },
   "headings": 26,
   "processor": 4,
-  "fetched_at": "2026-12-11T15:07:40.292Z",
-  "checked_at": "2026-12-29T01:58:37.174Z"
+  "fetched_at": "2026-12-29T09:37:31.443Z",
+  "checked_at": "2026-12-29T09:37:31.443Z"
  },
  "contributors": {
   "count": 4942,
@@ -91,5 +91,5 @@
   "anon": true,
   "fetched_at": "2026-12-23T20:06:16.919Z"
  },
- "details_checked_at": "2026-12-29T01:58:37.174Z"
+ "details_checked_at": "2026-12-29T09:37:31.443Z"
 }

@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-29T01:54:05.985Z",
+ "fetched_at": "2026-12-29T09:33:03.875Z",
  "meta": {
   "name": "dify",
   "owner": "langgenius",
@@ -39,17 +39,17 @@
    "workflow"
   ],
   "license": {
-   "spdx": "NOASSERTION",
-   "name": "Other"
+   "spdx": "Apache-2.0",
+   "name": "Apache License 2.0"
   },
-  "stars": 163885,
-  "forks": 26033,
+  "stars": 163916,
+  "forks": 26037,
   "watchers": 894,
-  "open_issues": 1827,
+  "open_issues": 1830,
   "open_prs": null,
   "created_at": "2023-04-12T07:40:24Z",
-  "pushed_at": "2026-12-29T01:48:35Z",
-  "updated_at": "2026-12-29T01:27:59Z",
+  "pushed_at": "2026-12-29T09:29:26Z",
+  "updated_at": "2026-12-29T09:26:22Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -58,13 +58,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 870560,
+  "size_kb": 872127,
   "og_image": "https://opengraph.githubassets.com/1/langgenius/dify",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 9599,
+  "length": 9575,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
@@ -80,8 +80,8 @@
   },
   "headings": 14,
   "processor": 4,
-  "fetched_at": "2026-12-16T19:03:55.991Z",
-  "checked_at": "2026-12-29T01:58:33.976Z"
+  "fetched_at": "2026-12-29T09:37:28.778Z",
+  "checked_at": "2026-12-29T09:37:28.778Z"
  },
  "contributors": {
   "count": 1703,
@@ -89,5 +89,5 @@
   "anon": true,
   "fetched_at": "2026-12-22T19:18:27.028Z"
  },
- "details_checked_at": "2026-12-29T01:58:33.976Z"
+ "details_checked_at": "2026-12-29T09:37:28.778Z"
 }
