@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-29T09:33:51.068Z",
+ "fetched_at": "2026-12-29T18:02:30.977Z",
  "meta": {
   "name": "krita-ai-diffusion",
   "owner": "Acly",
@@ -27,14 +27,14 @@
    "spdx": "GPL-3.0",
    "name": "GNU General Public License v3.0"
   },
-  "stars": 11139,
+  "stars": 11143,
   "forks": 692,
   "watchers": 89,
-  "open_issues": 88,
+  "open_issues": 78,
   "open_prs": null,
   "created_at": "2023-09-01T22:52:13Z",
-  "pushed_at": "2026-12-28T20:18:29Z",
-  "updated_at": "2026-12-29T01:13:08Z",
+  "pushed_at": "2026-12-29T11:49:45Z",
+  "updated_at": "2026-12-29T16:41:31Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -43,13 +43,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 34409,
+  "size_kb": 34417,
   "og_image": "https://opengraph.githubassets.com/1/Acly/krita-ai-diffusion",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 7159,
+  "length": 6817,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [
@@ -79,15 +79,15 @@
    "usage": null,
    "features": {
     "title": "Features",
-    "html": "<ul>\n<li><strong>Inpainting</strong>: Use selections for generative fill, expand, to add or remove objects</li>\n<li><strong>Live Painting</strong>: Let AI interpret your canvas in real time for immediate feedback. <a href=\"https://youtu.be/AF2VyqSApjA?si=Ve5uQJWcNOATtABU\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Watch Video</a></li>\n<li><strong>Upscaling</strong>: Upscale and enrich images to 4k, 8k and beyond without running out of memory.</li>\n<li><strong>Diffusion Models</strong>: Flux 2, Z-Image, Stable Diffusion 1.5, XL, Illustrious</li>\n<li><strong>Edit Models</strong>: Make modifications to images via text instructions</li>\n<li><strong>ControlNet</strong>: Scribble, Line art, Canny edge, Pose, Depth, Normals, Segmentation, +more</li>\n<li><strong>IP-Adapter</strong>: Reference images, Style and composition transfer, Face swap</li>\n<li><strong>Regions</strong>: Assign individual text descriptions to image areas defined by layers.</li>\n<li><strong>Job Queue</strong>: Queue and cancel generation jobs while working on your image.</li>\n<li><strong>History</strong>: Preview results and browse previous generations and prompts at any time.</li>\n<li><strong>Strong Defaults</strong>: Versatile default style presets allow for a streamlined UI.</li>\n<li><strong>Customization</strong>: Create your own presets - custom checkpoints, LoRA, samplers and more.</li>\n</ul>",
+    "html": "<ul>\n<li><strong>Inpainting</strong>: Use selections for generative fill, expand, to add or remove objects</li>\n<li><strong>Live Painting</strong>: Let AI interpret your canvas in real time for immediate feedback. <a href=\"https://youtu.be/AF2VyqSApjA?si=Ve5uQJWcNOATtABU\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Watch Video</a></li>\n<li><strong>Upscaling</strong>: Upscale and enrich images to 4k, 8k and beyond without running out of memory.</li>\n<li><strong>Diffusion Models</strong>: Krea 2, Flux 2, Z-Image, Stable Diffusion XL, Illustrious</li>\n<li><strong>Edit Models</strong>: Make modifications to images via text instructions</li>\n<li><strong>ControlNet</strong>: Scribble, Line art, Canny edge, Pose, Depth, Normals, Segmentation, +more</li>\n<li><strong>IP-Adapter</strong>: Reference images, Style and composition transfer, Face swap</li>\n<li><strong>Regions</strong>: Assign individual text descriptions to image areas defined by layers.</li>\n<li><strong>Job Queue</strong>: Queue and cancel generation jobs while working on your image.</li>\n<li><strong>History</strong>: Preview results and browse previous generations and prompts at any time.</li>\n<li><strong>Strong Defaults</strong>: Versatile default style presets allow for a streamlined UI.</li>\n<li><strong>Customization</strong>: Create your own presets - custom checkpoints, LoRA, samplers and more.</li>\n</ul>",
     "truncated": false,
-    "chars": 1082
+    "chars": 1085
    }
   },
-  "headings": 11,
+  "headings": 10,
   "processor": 4,
-  "fetched_at": "2026-12-13T13:31:06.364Z",
-  "checked_at": "2026-12-29T09:37:30.164Z"
+  "fetched_at": "2026-12-29T18:06:17.136Z",
+  "checked_at": "2026-12-29T18:06:17.136Z"
  },
  "contributors": {
   "count": 57,
@@ -95,5 +95,5 @@
   "anon": true,
   "fetched_at": "2026-12-23T20:06:14.359Z"
  },
- "details_checked_at": "2026-12-29T09:37:30.164Z"
+ "details_checked_at": "2026-12-29T18:06:17.136Z"
 }
