@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-30T06:19:31.406Z",
+ "fetched_at": "2026-12-30T14:29:01.464Z",
  "meta": {
   "name": "polars",
   "owner": "pola-rs",
@@ -38,8 +38,8 @@
   "open_issues": 3074,
   "open_prs": null,
   "created_at": "2020-05-13T19:45:33Z",
-  "pushed_at": "2026-12-29T21:42:08Z",
-  "updated_at": "2026-12-30T06:10:16Z",
+  "pushed_at": "2026-12-30T13:29:40Z",
+  "updated_at": "2026-12-30T14:28:17Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -48,30 +48,30 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 246297,
+  "size_kb": 245546,
   "og_image": "https://opengraph.githubassets.com/1/pola-rs/polars",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 7202,
+  "length": 7220,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Installation",
-    "html": "<h5>Python</h5>\n<p>Install the latest Polars version with:</p>\n<pre><code class=\"language-sh\">pip install polars\n</code></pre>\n<p>See the <a href=\"https://docs.pola.rs/user-guide/installation/#feature-flags\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">User Guide</a> for more details\non optional dependencies</p>\n<details>\n<summary><b>Compile Polars from source</b></summary><p>If you want a bleeding edge release you should compile Polars from source. Advanced users can also\ncompile for maximum performance for their architecture.</p>\n<p>This can be done by going through the following steps in sequence:</p>\n<ol>\n<li>Install the latest <a href=\"https://www.rust-lang.org/tools/install\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Rust compiler</a></li>\n<li>Install <a href=\"https://maturin.rs/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">maturin</a>: <code>pip install maturin</code></li>\n<li><code>cd py-polars</code> and choose one of the following:<ul>\n<li><code>make build</code>, slow binary with debug assertions and limited symbols, fast compile times</li>\n<li><code>make build-debug</code>, same as <code>make build</code>, but with all symbols, produces large binaries</li>\n<li><code>make build-release</code>, fast binary without debug assertions, minimal debug symbols, long compile\ntimes</li>\n<li><code>make build-nodebug-release</code>, same as build-release but without any debug symbols, slightly\nfaster to compile</li>\n<li><code>make build-debug-release</code>, same as build-release but with full debug symbols, slightly slower\nto compile</li>\n<li><code>make build-dist-release</code>, fastest binary, extreme compile times</li>\n</ul>\n</li>\n</ol>\n<p>By default the binary is compiled with optimizations turned on for a modern CPU. Specify <code>LTS_CPU=1</code>\nwith the command if your CPU is older and does not support e.g. AVX2.</p>\n<p>Note that the Rust crate implementing the Python bindings is called <code>py-polars</code> to distinguish from\nthe wrapped Rust crate <code>polars</code> itself. However, both the Python package and the Python module are\nnamed <code>polars</code>, so you can <code>pip install polars</code> and <code>import polars</code>.</p>\n</details><p>Check the <a href=\"https://docs.pola.rs/user-guide/installation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Installation guide</a> for more advanced\ninstallations. For example when you expect more than 2^32 (~4.2 billion) rows, run on an old CPU\n(e.g. dating from before 2011), or on an <code>x86-64</code> build of Python on Apple Silicon under Rosetta.</p>",
+    "html": "<h5>Python</h5>\n<p>Install the latest Polars version with:</p>\n<pre><code class=\"language-sh\">pip install polars\n</code></pre>\n<p>See the <a href=\"https://docs.polars.io/user-guide/installation/#feature-flags\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">User Guide</a> for more details\non optional dependencies</p>\n<details>\n<summary><b>Compile Polars from source</b></summary><p>If you want a bleeding edge release you should compile Polars from source. Advanced users can also\ncompile for maximum performance for their architecture.</p>\n<p>This can be done by going through the following steps in sequence:</p>\n<ol>\n<li>Install the latest <a href=\"https://www.rust-lang.org/tools/install\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Rust compiler</a></li>\n<li>Install <a href=\"https://maturin.rs/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">maturin</a>: <code>pip install maturin</code></li>\n<li><code>cd py-polars</code> and choose one of the following:<ul>\n<li><code>make build</code>, slow binary with debug assertions and limited symbols, fast compile times</li>\n<li><code>make build-debug</code>, same as <code>make build</code>, but with all symbols, produces large binaries</li>\n<li><code>make build-release</code>, fast binary without debug assertions, minimal debug symbols, long compile\ntimes</li>\n<li><code>make build-nodebug-release</code>, same as build-release but without any debug symbols, slightly\nfaster to compile</li>\n<li><code>make build-debug-release</code>, same as build-release but with full debug symbols, slightly slower\nto compile</li>\n<li><code>make build-dist-release</code>, fastest binary, extreme compile times</li>\n</ul>\n</li>\n</ol>\n<p>By default the binary is compiled with optimizations turned on for a modern CPU. Specify <code>LTS_CPU=1</code>\nwith the command if your CPU is older and does not support e.g. AVX2.</p>\n<p>Note that the Rust crate implementing the Python bindings is called <code>py-polars</code> to distinguish from\nthe wrapped Rust crate <code>polars</code> itself. However, both the Python package and the Python module are\nnamed <code>polars</code>, so you can <code>pip install polars</code> and <code>import polars</code>.</p>\n</details><p>Check the <a href=\"https://docs.polars.io/user-guide/installation/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Installation guide</a> for more advanced\ninstallations. For example when you expect more than 2^32 (~4.2 billion) rows, run on an old CPU\n(e.g. dating from before 2011), or on an <code>x86-64</code> build of Python on Apple Silicon under Rosetta.</p>",
     "truncated": false,
-    "chars": 2043
+    "chars": 2047
    },
    "usage": null,
    "features": null
   },
   "headings": 11,
   "processor": 4,
-  "fetched_at": "2026-11-30T21:38:02.107Z",
-  "checked_at": "2026-12-30T06:22:27.374Z"
+  "fetched_at": "2026-12-30T14:32:06.784Z",
+  "checked_at": "2026-12-30T14:32:06.784Z"
  },
  "contributors": {
   "count": 799,
@@ -79,5 +79,5 @@
   "anon": true,
   "fetched_at": "2026-12-23T20:06:16.377Z"
  },
- "details_checked_at": "2026-12-30T06:22:27.374Z"
+ "details_checked_at": "2026-12-30T14:32:06.784Z"
 }
