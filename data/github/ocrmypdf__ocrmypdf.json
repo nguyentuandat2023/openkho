@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-29T18:02:11.944Z",
+ "fetched_at": "2026-12-30T06:18:39.513Z",
  "meta": {
   "name": "OCRmyPDF",
   "owner": "ocrmypdf",
@@ -29,14 +29,14 @@
    "spdx": "MPL-2.0",
    "name": "Mozilla Public License 2.0"
   },
-  "stars": 35636,
-  "forks": 2539,
+  "stars": 35640,
+  "forks": 2544,
   "watchers": 184,
-  "open_issues": 97,
+  "open_issues": 101,
   "open_prs": null,
   "created_at": "2013-12-20T08:26:28Z",
-  "pushed_at": "2026-12-28T22:27:14Z",
-  "updated_at": "2026-12-29T12:00:02Z",
+  "pushed_at": "2026-12-30T05:23:08Z",
+  "updated_at": "2026-12-30T06:14:51Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -45,13 +45,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": true,
-  "size_kb": 73582,
+  "size_kb": 73845,
   "og_image": "https://opengraph.githubassets.com/1/ocrmypdf/OCRmyPDF",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 9996,
+  "length": 10110,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
@@ -65,15 +65,15 @@
    "usage": null,
    "features": {
     "title": "Main features",
-    "html": "<ul>\n<li>Generates a searchable <a href=\"https://en.wikipedia.org/?title=PDF/A\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PDF/A</a> file from a regular PDF</li>\n<li>Places OCR text accurately below the image to ease copy / paste</li>\n<li>Keeps the exact resolution of the original embedded images</li>\n<li>When possible, inserts OCR information as a \"lossless\" operation without disrupting any other content</li>\n<li>Optimizes PDF images, often producing files smaller than the input file</li>\n<li>If requested, deskews and/or cleans the image before performing OCR</li>\n<li>Validates input and output files</li>\n<li>Distributes work across all available CPU cores</li>\n<li>Uses <a href=\"https://github.com/tesseract-ocr/tesseract\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Tesseract OCR</a> engine to recognize more than <a href=\"https://github.com/tesseract-ocr/tessdata\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">100 languages</a></li>\n<li>Keeps your private data private.</li>\n<li>Scales properly to handle files with thousands of pages.</li>\n<li>Battle-tested on millions of PDFs.</li>\n</ul>\n<img src=\"https://raw.githubusercontent.com/ocrmypdf/OCRmyPDF/main/misc/screencast/demo.svg\" alt=\"Demo of OCRmyPDF in a terminal session\" loading=\"lazy\" decoding=\"async\" /><p>For details: please consult the <a href=\"https://ocrmypdf.readthedocs.io/en/latest/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">documentation</a>.</p>",
+    "html": "<ul>\n<li>Generates a searchable <a href=\"https://en.wikipedia.org/?title=PDF/A\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">PDF/A</a> file from a regular PDF</li>\n<li>Places OCR text accurately below the image to ease copy / paste</li>\n<li>Keeps the exact resolution of the original embedded images</li>\n<li>When possible, inserts OCR information as a \"lossless\" operation without disrupting any other content</li>\n<li>Optimizes PDF images, often producing files smaller than the input file</li>\n<li>If requested, deskews and/or cleans the image before performing OCR</li>\n<li>Validates input and output files</li>\n<li>Distributes work across all available CPU cores</li>\n<li>Uses <a href=\"https://github.com/tesseract-ocr/tesseract\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Tesseract OCR</a> engine to recognize more than <a href=\"https://github.com/tesseract-ocr/tessdata\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">100 languages</a></li>\n<li>Keeps your private data private.</li>\n<li>Scales properly to handle files with thousands of pages.</li>\n<li>Battle-tested on millions of PDFs.</li>\n</ul>\n<img src=\"https://raw.githubusercontent.com/ocrmypdf/OCRmyPDF/main/misc/screencast/demo.svg\" alt=\"Demo: a scanned PDF has no searchable text; running ocrmypdf in a terminal adds a text layer that can be searched, selected and copied in many languages\" loading=\"lazy\" decoding=\"async\" /><p>For details: please consult the <a href=\"https://ocrmypdf.readthedocs.io/en/latest/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">documentation</a>.</p>",
     "truncated": false,
-    "chars": 1023
+    "chars": 1137
    }
   },
   "headings": 12,
   "processor": 4,
-  "fetched_at": "2026-12-25T01:29:33.299Z",
-  "checked_at": "2026-12-29T18:06:16.635Z"
+  "fetched_at": "2026-12-30T06:22:25.483Z",
+  "checked_at": "2026-12-30T06:22:25.483Z"
  },
  "contributors": {
   "count": 162,
@@ -81,5 +81,5 @@
   "anon": true,
   "fetched_at": "2026-12-29T23:33:18.691Z"
  },
- "details_checked_at": "2026-12-29T18:06:16.635Z"
+ "details_checked_at": "2026-12-30T06:22:25.483Z"
 }
