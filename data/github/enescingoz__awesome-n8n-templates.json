@@ -6,17 +6,17 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-30T14:27:43.317Z",
+ "fetched_at": "2026-12-30T23:37:38.442Z",
  "meta": {
   "name": "awesome-n8n-templates",
   "owner": "enescingoz",
   "owner_type": "User",
   "avatar_url": "https://avatars.githubusercontent.com/u/60349121?v=4",
-  "description": "280+ free n8n automation templates — ready-to-use workflows for Gmail, Telegram, Slack, Discord, WhatsApp, Google Drive, Notion, OpenAI, and more. AI agents, RAG   chatbots, email automation, social media, DevOps, and document processing. The largest open-source n8n template collection.",
+  "description": "655 free n8n workflow templates for AI agents, RAG chatbots, Gmail, Google Sheets, Telegram and more. Browse 17 categories, compare triggers and setup requirements, and download JSON files to import into n8n.",
   "homepage": "https://n8n.partnerlinks.io/h1pwwf5m4toe",
   "html_url": "https://github.com/enescingoz/awesome-n8n-templates",
   "default_branch": "main",
-  "language": null,
+  "language": "Python",
   "languages": null,
   "topics": [
    "ai-agents",
@@ -40,14 +40,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 27038,
-  "forks": 6840,
-  "watchers": 330,
-  "open_issues": 285,
+  "stars": 27042,
+  "forks": 6845,
+  "watchers": 324,
+  "open_issues": 5,
   "open_prs": null,
   "created_at": "2025-05-08T18:34:01Z",
-  "pushed_at": "2026-09-12T13:00:32Z",
-  "updated_at": "2026-12-30T14:18:09Z",
+  "pushed_at": "2026-12-30T22:36:47Z",
+  "updated_at": "2026-12-30T22:35:18Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -56,30 +56,35 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": true,
-  "size_kb": 4639,
+  "size_kb": 8853,
   "og_image": "https://opengraph.githubassets.com/1/enescingoz/awesome-n8n-templates",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 114844,
+  "length": 264767,
   "cjk_ratio": 0,
   "docker_mentioned": true,
   "videos": [],
   "sections": {
    "install": {
-    "title": "Quick Start How to Use These Templates",
-    "html": "<ol>\n<li><strong><a href=\"https://n8n.partnerlinks.io/h1pwwf5m4toe\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Sign up for n8n</a></strong> (n8n Cloud trial available)<br />\n* Referral link — this project receives a commission on eligible purchases.</li>\n<li>Download any <code>.json</code> template file from this repository</li>\n<li>In n8n, go to <strong>Workflows → Import from File</strong> and select the JSON</li>\n<li>Configure your credentials for each connected service</li>\n<li>Activate the workflow and start automating!</li>\n</ol>\n<hr />",
+    "title": "Can I use these templates with a self-hosted instance?",
+    "html": "<p>Yes. Both self-hosted n8n and <a href=\"https://n8n.partnerlinks.io/h1pwwf5m4toe\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">n8n Cloud</a> can import workflow JSON. Local filesystem access, shell commands and some community nodes require a compatible self-hosted setup.\n<br />\n* Referral link — this project receives a commission on eligible purchases.</p>",
     "truncated": false,
-    "chars": 440
+    "chars": 316
    },
    "usage": null,
-   "features": null
+   "features": {
+    "title": "What can I build with n8n?",
+    "html": "<p><a href=\"https://n8n.partnerlinks.io/h1pwwf5m4toe\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">n8n</a> connects apps, APIs and databases in visual workflows. A trigger starts a run. Nodes then read, transform or send data. For example, a Gmail trigger can start a classifier that labels each new message.\n<br />\n* Referral link — this project receives a commission on eligible purchases.</p>",
+    "truncated": false,
+    "chars": 352
+   }
   },
-  "headings": 36,
+  "headings": 34,
   "processor": 4,
-  "fetched_at": "2026-11-17T21:01:29.686Z",
-  "checked_at": "2026-12-30T14:32:03.404Z"
+  "fetched_at": "2026-12-30T23:41:56.168Z",
+  "checked_at": "2026-12-30T23:41:56.168Z"
  },
  "contributors": {
   "count": 59,
@@ -87,5 +92,5 @@
   "anon": true,
   "fetched_at": "2026-12-29T23:33:12.933Z"
  },
- "details_checked_at": "2026-12-30T14:32:03.404Z"
+ "details_checked_at": "2026-12-30T23:41:56.168Z"
 }
