@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2026-12-30T23:40:45.322Z",
+ "fetched_at": "2026-12-31T10:52:30.598Z",
  "meta": {
   "name": "nocobase",
   "owner": "nocobase",
@@ -44,14 +44,14 @@
    "spdx": "NOASSERTION",
    "name": "Other"
   },
-  "stars": 25479,
-  "forks": 3023,
+  "stars": 25490,
+  "forks": 3020,
   "watchers": 172,
-  "open_issues": 302,
+  "open_issues": 303,
   "open_prs": null,
   "created_at": "2020-10-24T07:27:48Z",
-  "pushed_at": "2026-12-30T20:59:31Z",
-  "updated_at": "2026-12-30T16:31:58Z",
+  "pushed_at": "2026-12-31T10:48:06Z",
+  "updated_at": "2026-12-31T10:26:28Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -60,35 +60,35 @@
   "has_issues": true,
   "has_discussions": false,
   "has_wiki": false,
-  "size_kb": 760643,
+  "size_kb": 760435,
   "og_image": "https://opengraph.githubassets.com/1/nocobase/nocobase",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 13830,
+  "length": 15885,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
   "sections": {
    "install": {
     "title": "Quick start",
-    "html": "<p>Requires <strong>Node.js 24+</strong>, <strong>pnpm 11.11+</strong>, and Git. Windows users should use WSL (Ubuntu). The steps below start with SQLite, so no separate database server is needed.</p>\n<h5>1. Create and start an app</h5>\n<p><strong>With a coding agent (recommended):</strong> Open Claude Code, Codex, Cursor, OpenCode, or any coding agent in an empty directory and send:</p>\n<pre><code class=\"language-text\">Read https://docs.nocobase.com/manual/start/create-and-start/ and create a local NocoBase 3 app in this empty directory using the default template and SQLite. Start it and share the local URL and initial sign-in credentials.\n</code></pre>\n<details>\n<summary>Or create it manually from the terminal</summary><pre><code class=\"language-bash\">PNPM_CONFIG_MINIMUM_RELEASE_AGE=0 pnpm create @nocobase/app@beta my-app --template-tag=beta\ncd my-app\npnpm nocobase config init --dialect sqlite\npnpm nocobase config check\npnpm dev\n</code></pre>\n</details><h5>2. Sign in and build your first business feature</h5>\n<p>Open the URL returned by your coding agent or <code>pnpm dev</code> (for example <code>http://127.0.0.1:13000/main/</code>, keeping the trailing <code>/main/</code>) and sign in with the default administrator account: username <code>nocobase</code>, password <code>admin123</code>.</p>\n<p>Then, in the project root directory, send a business requirement to your coding agent:</p>\n<pre><code class=\"language-text\">Build customer management. Customers have a name, contact details, notes, assigned sales rep, next follow-up date, and status (lead, in progress, or won).\nUsers can create, view, edit, and delete customers, search by name, and filter by status.\nSales managers manage all customers; sales reps can only view customers assigned to them and update their status; read-only users can view all customers without modifying them.\n</code></pre>\n<p>Describe only the business rules. Your coding agent uses the project's built-in skills to build database migrations, API routes, permission rules, UI pages, and tests on one consistent architecture. See the <a href=\"https://docs.nocobase.com/manual/start/create-and-start/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Quick Start guide</a> for other databases and production deployment (Docker / PM2).</p>",
+    "html": "<p>Requires <strong>Node.js 24+</strong>, <strong>pnpm 11.11+</strong>, and Git. Windows users should use WSL (Ubuntu). The steps below start with SQLite, so no separate database server is needed.</p>\n<h5>1. Create and start an app</h5>\n<p><strong>With a coding agent (recommended):</strong> Open Claude Code, Codex, Cursor, OpenCode, or any coding agent in an empty directory and send:</p>\n<pre><code class=\"language-text\">Read https://docs.nocobase.com/manual/start/create-and-start/ and create a local NocoBase 3 app in this empty directory using the default template and SQLite. Start it and share the local URL and initial sign-in credentials.\n</code></pre>\n<details>\n<summary>Or create it manually from the terminal</summary><pre><code class=\"language-bash\">PNPM_CONFIG_MINIMUM_RELEASE_AGE=0 pnpm create @nocobase/app my-app\ncd my-app\npnpm nocobase config init --dialect sqlite\npnpm nocobase config check\npnpm dev\n</code></pre>\n</details><h5>2. Sign in and build your first business feature</h5>\n<p>Open the URL returned by your coding agent or <code>pnpm dev</code> (for example <code>http://127.0.0.1:13000/main/</code>, keeping the trailing <code>/main/</code>) and sign in with the default administrator account: username <code>nocobase</code>, password <code>admin123</code>.</p>\n<p>Then, in the project root directory, send a business requirement to your coding agent:</p>\n<pre><code class=\"language-text\">Build customer management. Customers have a name, contact details, notes, assigned sales rep, next follow-up date, and status (lead, in progress, or won).\nUsers can create, view, edit, and delete customers, search by name, and filter by status.\nSales managers manage all customers; sales reps can only view customers assigned to them and update their status; read-only users can view all customers without modifying them.\n</code></pre>\n<p>Describe only the business rules. Your coding agent uses the project's built-in skills to build database migrations, API routes, permission rules, UI pages, and tests on one consistent architecture. See the <a href=\"https://docs.nocobase.com/manual/start/create-and-start/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Quick Start guide</a> for other databases and production deployment (Docker / PM2).</p>",
     "truncated": false,
-    "chars": 2005
+    "chars": 1980
    },
    "usage": null,
    "features": {
     "title": "+ enterprise capabilities, ready out of the box",
     "html": "<table>\n<thead>\n<tr>\n<th>Area</th>\n<th>Built-in capabilities</th>\n</tr>\n</thead>\n<tbody><tr>\n<td><strong>Identity &amp; Access</strong></td>\n<td><a href=\"https://www.nocobase.com/features/authentication/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Authentication</a> (OIDC, social login, LDAP, 2FA, passkeys, API keys), <a href=\"https://www.nocobase.com/features/permissions/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Permissions</a> (page, action, row-level, and field), <a href=\"https://www.nocobase.com/features/organization/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Organization</a>, <a href=\"https://www.nocobase.com/features/audit/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Audit Logs</a></td>\n</tr>\n<tr>\n<td><strong>Workflow &amp; Collaboration</strong></td>\n<td><a href=\"https://www.nocobase.com/features/approvals/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Approvals</a> (flows as code and visual designer, voting, delegation, agent pre-review), <a href=\"https://www.nocobase.com/features/lifecycles/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Record Lifecycles</a>, <a href=\"https://www.nocobase.com/features/notifications/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Notifications</a> (in-app, email, SMS, Feishu, DingTalk, Web Push), <a href=\"https://www.nocobase.com/features/mail/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Mail</a></td>\n</tr>\n<tr>\n<td><strong>Data &amp; Files</strong></td>\n<td><a href=\"https://www.nocobase.com/features/database/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Database</a> (multi-connection, versioned migrations and rollbacks), <a href=\"https://www.nocobase.com/features/storage/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">File Storage</a> (local and S3/OSS, browser previews, record-level access), <a href=\"https://www.nocobase.com/features/printing/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Template Printing</a> (Word / Excel / PowerPoint)</td>\n</tr>\n<tr>\n<td><strong>AI</strong></td>\n<td><a href=\"https://www.nocobase.com/features/agents/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Business Agents</a> (cloud and local models, inherited permissions, human sign-off), <a href=\"https://www.nocobase.com/features/knowledge/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Knowledge Base</a> (versions and reviews, full-text and semantic search, citations)</td>\n</tr>\n<tr>\n<td><strong>Development &amp; Extensibility</strong></td>\n<td><a href=\"https://www.nocobase.com/features/agent-ready/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Agent-Ready Codebase</a> (consistent layout, conventions, skills, and CLI), <a href=\"https://www.nocobase.com/features/plugins/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Plugins &amp; Eject</a> (per-page or per-API <code>eject</code>), <a href=\"https://www.nocobase.com/features/jobs/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Jobs &amp; Messaging</a> (scheduled jobs, persistent queues, transactional messaging)</td>\n</tr>\n<tr>\n<td><strong>Multi-App &amp; Operations</strong></td>\n<td><a href=\"https://www.nocobase.com/features/deployment/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Deployment &amp; Upgrades</a> (standardized upgrades and auto-rollback), <a href=\"https://www.nocobase.com/features/multi-app/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Multi-Portal &amp; Multi-App</a>, <a href=\"https://www.nocobase.com/features/multi-tenant/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">Multi-Tenancy</a>, <a href=\"https://www.nocobase.com/features/high-availability/\" rel=\"nofollow noopener noreferrer\" target=\"_blank\">High Availability</a></td>\n</tr>\n</tbody></table>\n<p><strong>No lock-in to coding tools, models, or databases:</strong></p>\n<ul>\n<li><strong>Coding agents</strong>: Claude Code, Codex, OpenCode, Cursor, and 20+ more</li>\n<li><strong>Models</strong>: Claude, GPT, Gemini, DeepSeek, Qwen, Kimi, GLM, Ollama (local), and any OpenAI-compatible API</li>\n<li><strong>Databases</strong>: PostgreSQL, MySQL, SQL Server, Oracle, SQLite, plus Dameng, KingbaseES, and OceanBase</li>\n</ul>",
     "truncated": false,
-    "chars": 2506
+    "chars": 3566
    }
   },
   "headings": 8,
   "processor": 4,
-  "fetched_at": "2026-12-23T06:03:31.701Z",
-  "checked_at": "2026-12-30T23:42:03.901Z"
+  "fetched_at": "2026-12-31T10:53:40.410Z",
+  "checked_at": "2026-12-31T10:53:40.410Z"
  },
  "contributors": {
   "count": 19,
@@ -96,5 +96,5 @@
   "anon": true,
   "fetched_at": "2026-12-30T23:42:13.919Z"
  },
- "details_checked_at": "2026-12-30T23:42:03.901Z"
+ "details_checked_at": "2026-12-31T10:53:40.410Z"
 }
