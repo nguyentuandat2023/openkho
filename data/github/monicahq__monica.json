@@ -6,7 +6,7 @@
  "status": "ok",
  "renamed_from": null,
  "source": "rest",
- "fetched_at": "2027-01-01T08:16:33.883Z",
+ "fetched_at": "2027-01-01T16:45:17.317Z",
  "meta": {
   "name": "monica",
   "owner": "monicahq",
@@ -31,14 +31,14 @@
    "spdx": "AGPL-3.0",
    "name": "GNU Affero General Public License v3.0"
   },
-  "stars": 26184,
-  "forks": 2696,
-  "watchers": 295,
-  "open_issues": 476,
+  "stars": 26257,
+  "forks": 2697,
+  "watchers": 294,
+  "open_issues": 441,
   "open_prs": null,
   "created_at": "2017-02-17T00:02:58Z",
-  "pushed_at": "2026-12-31T13:41:40Z",
-  "updated_at": "2027-01-01T06:47:43Z",
+  "pushed_at": "2027-01-01T16:39:47Z",
+  "updated_at": "2027-01-01T16:43:58Z",
   "archived": false,
   "disabled": false,
   "is_fork": false,
@@ -47,13 +47,13 @@
   "has_issues": true,
   "has_discussions": true,
   "has_wiki": false,
-  "size_kb": 232962,
+  "size_kb": 237193,
   "og_image": "https://opengraph.githubassets.com/1/monicahq/monica",
   "custom_og_image": false
  },
  "readme": {
   "path": "README.md",
-  "length": 10547,
+  "length": 6281,
   "cjk_ratio": 0,
   "docker_mentioned": false,
   "videos": [],
@@ -62,15 +62,15 @@
    "usage": null,
    "features": {
     "title": "Main features",
-    "html": "<ul>\n<li><strong>Vaults</strong> keep separate parts of your life apart, such as family, friends and work.</li>\n<li><strong>Contacts</strong> hold what you know about each person, laid out by templates you design.</li>\n<li><strong>Life events</strong> are written once and appear both in the journal and in the history of every person\ninvolved.</li>\n<li><strong>Relationships and groups</strong> describe how the people you know are connected.</li>\n<li><strong>Reminders</strong> bring back the dates that matter, by email or through another notification channel.</li>\n<li><strong>Possessions and locations</strong> track the things you own and the places in your life.</li>\n<li><strong>A JSON API and an MCP server</strong> let your own scripts and AI assistants work with your data.</li>\n</ul>",
+    "html": "<ul>\n<li><strong>Vaults</strong> keep separate parts of your life apart, such as family, friends and work.</li>\n<li><strong>Contacts</strong> hold what you know about each person, laid out by templates you design.</li>\n<li><strong>Life events</strong> appear on the vault's timeline and on the timeline of each participant.</li>\n<li><strong>Relationships and groups</strong> describe how the people you know are connected.</li>\n<li><strong>Reminders</strong> bring back the dates that matter, by email or through another notification channel.</li>\n<li><strong>Possessions and locations</strong> track the things you own and the places in your life.</li>\n<li><strong>Knowledge</strong> keeps your notes and lists in folders.</li>\n<li><strong>A JSON API and an MCP server</strong> let your own scripts and AI assistants work with your data.</li>\n</ul>",
     "truncated": false,
-    "chars": 650
+    "chars": 682
    }
   },
-  "headings": 20,
+  "headings": 15,
   "processor": 4,
-  "fetched_at": "2026-11-25T22:37:10.728Z",
-  "checked_at": "2027-01-01T08:19:23.375Z"
+  "fetched_at": "2027-01-01T16:48:12.272Z",
+  "checked_at": "2027-01-01T16:48:12.272Z"
  },
  "contributors": {
   "count": 31,
@@ -78,5 +78,5 @@
   "anon": true,
   "fetched_at": "2026-12-30T23:42:08.192Z"
  },
- "details_checked_at": "2027-01-01T08:19:23.375Z"
+ "details_checked_at": "2027-01-01T16:48:12.272Z"
 }
